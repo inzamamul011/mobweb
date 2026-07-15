@@ -15956,13 +15956,13 @@ class AppData {
     // this.BASE_URL = "https://np.ourbus.in/";
     // this.BASE_URL = "https://orbs-np.ticketsimply.co.in/";
     // this.BASE_URL = location.origin + '/';
-    // this.BASE_URL = "https://www.newdhanibus.com/";
+    // this.BASE_URL = "https://www.shyamolibus.com/";
     //  this.BASE_URL = "https://sppl.ticketsimply.com/";
-    this.BASE_URL = "https://jpsb-qa1.ticketsimply.co.in/";
+    //  this.BASE_URL = "https://hybs-qa5.ticketsimply.co.in/";
     //cbus theme paybitla
     // this.BASE_URL = "https://kvt-qa2.ticketsimply.co.in/";
     // this.BASE_URL = "https://lxmi.ticketsimply.co.in/";
-    // this.BASE_URL = "https://btb-qa1.ticketsimply.co.in/";
+    this.BASE_URL = "https://btb-qa1.ticketsimply.co.in/";
     // this.BASE_URL = "https://mst-mob.ticketsimply.co.in/"
     //  this.BASE_URL = "https://rjto-qa1.ticketsimply.co.in/"
     // this.BASE_URL = "https://www.tsrtconline.site/";
@@ -18935,10 +18935,10 @@ class UtilProvider {
   }
   getValidMsiteFolder(theme) {
     const allowedThemes = ['cbustheme', 'networktheme', 'seabirdTheme', 'shyamolitheme'];
-    // if (theme && allowedThemes.includes(theme)) {
-    //   return theme;
-    // }
-    return 'cbustheme';
+    if (theme && allowedThemes.includes(theme)) {
+      return theme;
+    }
+    return '';
   }
 }
 _UtilProvider = UtilProvider;

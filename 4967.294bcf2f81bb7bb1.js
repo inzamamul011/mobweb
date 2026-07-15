@@ -15177,7 +15177,7 @@ class PaymentDetailsPage {
     }
   }
   getFare() {
-    var _this$reservationData3, _this$reservationData4, _this$reservationData5;
+    var _this$reservationData3, _this$reservationData4, _this$reservationData5, _this$commonStorage$l;
     if (this.inProgress) return;
     // this.inProgress = true;
     let pathForBooking = "res_id=" + this.reservationId;
@@ -15257,16 +15257,15 @@ class PaymentDetailsPage {
     }
     let contactDetail = {};
     const matchedCoupon = this.promoCoupons.find(coupon => coupon.coupon_code === this.coupon_code_name);
-    if (matchedCoupon && this.coupon_code_name) {
-      var _this$commonStorage$l;
-      const personalInfo = ((_this$commonStorage$l = this.commonStorage.localGet('passengerDetails')) === null || _this$commonStorage$l === void 0 ? void 0 : _this$commonStorage$l.contact_detail) || {};
-      contactDetail = {
-        country_code: personalInfo.country_code || '',
-        email: personalInfo.email || '',
-        emergency_name: personalInfo.emergency_name || '',
-        mobile_number: personalInfo.mobile_number || ''
-      };
-    }
+    //  if (matchedCoupon && this.coupon_code_name) {
+    const personalInfo = ((_this$commonStorage$l = this.commonStorage.localGet('passengerDetails')) === null || _this$commonStorage$l === void 0 ? void 0 : _this$commonStorage$l.contact_detail) || {};
+    contactDetail = {
+      country_code: personalInfo.country_code || '',
+      email: personalInfo.email || '',
+      emergency_name: personalInfo.emergency_name || '',
+      mobile_number: personalInfo.mobile_number || ''
+    };
+    //  }
     // let data = {
     //   seat_numbers: seatNumbers,
     //   no_of_seats: this.onwardSeatDetails.length,
@@ -15303,13 +15302,12 @@ class PaymentDetailsPage {
       "use_e_discount": this.e_ticket_discount,
       "priv_card_number": this.privCardNumber,
       "is_cancel_protect": this.checkCancelProtect,
-      "seat_details": this.seatDetails_gender_age
+      "seat_details": this.seatDetails_gender_age,
+      "contact_detail": contactDetail
     };
-    if (promoCoupon != '') {
-      data = Object.assign(data, {
-        "contact_detail": this.passengerDetails.contact_detail
-      });
-    }
+    //  if(promoCoupon != ''){
+    //     data = Object.assign(data, { "contact_detail": this.passengerDetails.contact_detail });
+    // }
     this.inProgress = true;
     this.apiFactory.fareBreakUp(data, pathForBooking).subscribe(res => {
       this.inProgress = false;
