@@ -13558,7 +13558,7 @@ const routes = [{
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(2076), __webpack_require__.e(2927)]).then(__webpack_require__.bind(__webpack_require__, /*! ./otp-login/otp-login.module */ 2927)).then(m => m.OtpLoginPageModule)
 }, {
   path: 'point-transfer',
-  loadChildren: () => __webpack_require__.e(/*! import() */ 4869).then(__webpack_require__.bind(__webpack_require__, /*! ./point-transfer/point-transfer.module */ 44869)).then(m => m.PointTransferPageModule)
+  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(4692), __webpack_require__.e(4869)]).then(__webpack_require__.bind(__webpack_require__, /*! ./point-transfer/point-transfer.module */ 44869)).then(m => m.PointTransferPageModule)
 }, {
   path: 'reset-password',
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(2076), __webpack_require__.e(127)]).then(__webpack_require__.bind(__webpack_require__, /*! ./reset-password/reset-password.module */ 60127)).then(m => m.ResetPasswordPageModule)
@@ -13594,7 +13594,7 @@ const routes = [{
   loadChildren: () => __webpack_require__.e(/*! import() */ 6857).then(__webpack_require__.bind(__webpack_require__, /*! ./confirm-cancellation-component/confirm-cancellation-component.module */ 46857)).then(m => m.ConfirmCancellationComponentPageModule)
 }, {
   path: 'seat-layout',
-  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(5960), __webpack_require__.e(6549), __webpack_require__.e(2076), __webpack_require__.e(659)]).then(__webpack_require__.bind(__webpack_require__, /*! ./seat-layout/seat-layout.module */ 10659)).then(m => m.SeatLayoutPageModule)
+  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(5960), __webpack_require__.e(72), __webpack_require__.e(2076), __webpack_require__.e(659)]).then(__webpack_require__.bind(__webpack_require__, /*! ./seat-layout/seat-layout.module */ 10659)).then(m => m.SeatLayoutPageModule)
 }, {
   path: 'popover',
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(2076), __webpack_require__.e(1743)]).then(__webpack_require__.bind(__webpack_require__, /*! ./popover/popover.module */ 41743)).then(m => m.PopoverPageModule)
@@ -13603,7 +13603,7 @@ const routes = [{
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(32), __webpack_require__.e(2076), __webpack_require__.e(5331)]).then(__webpack_require__.bind(__webpack_require__, /*! ./stage-details/stage-details.module */ 65331)).then(m => m.StageDetailsPageModule)
 }, {
   path: 'passenger-details',
-  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(990), __webpack_require__.e(5960), __webpack_require__.e(8176), __webpack_require__.e(6549), __webpack_require__.e(6250), __webpack_require__.e(2076), __webpack_require__.e(167)]).then(__webpack_require__.bind(__webpack_require__, /*! ./passenger-details/passenger-details.module */ 20167)).then(m => m.PassengerDetailsPageModule)
+  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(990), __webpack_require__.e(5960), __webpack_require__.e(72), __webpack_require__.e(8176), __webpack_require__.e(6250), __webpack_require__.e(2076), __webpack_require__.e(167)]).then(__webpack_require__.bind(__webpack_require__, /*! ./passenger-details/passenger-details.module */ 20167)).then(m => m.PassengerDetailsPageModule)
 }, {
   path: 'snack-preference',
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(6250), __webpack_require__.e(7249)]).then(__webpack_require__.bind(__webpack_require__, /*! ./snack-preference/snack-preference.module */ 67249)).then(m => m.SnackPreferencePageModule)
@@ -13658,6 +13658,12 @@ const routes = [{
 }, {
   path: 'force-update',
   loadChildren: () => __webpack_require__.e(/*! import() */ 6419).then(__webpack_require__.bind(__webpack_require__, /*! ./force-update/force-update.module */ 66419)).then(m => m.ForceUpdatePageModule)
+}, {
+  path: 'phone-booking-lookup',
+  loadChildren: () => __webpack_require__.e(/*! import() */ 3047).then(__webpack_require__.bind(__webpack_require__, /*! ./phone-booking-lookup/phone-booking-lookup.module */ 23047)).then(m => m.PhoneBookingLookupPageModule)
+}, {
+  path: 'pay-phone-booking',
+  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(72), __webpack_require__.e(5111)]).then(__webpack_require__.bind(__webpack_require__, /*! ./pay-phone-booking/pay-phone-booking.module */ 55111)).then(m => m.PayPhoneBookingPageModule)
 }];
 class AppRoutingModule {}
 _AppRoutingModule = AppRoutingModule;
@@ -14516,7 +14522,6 @@ class AppComponent {
           }
         }, err => {
           _this5.loaderService.hideLoadingDefault();
-          _this5.util.showAlert("Error Loading 2", "Something went wrong app data load failed");
         });
       }
     })();
@@ -15324,11 +15329,11 @@ class ApiFactory {
     headers = headers.append('Access-Control-Allow-Origin', '*').append('Access-Control-Allow-Methods', 'POST, GET, OPTIONS, PUT');
     // Add platform-specific User-Agent
     if (this.appData && this.appData.isIOS) {
-      headers = headers.append('User_Agent', 'TsOperatorIOS');
+      headers = headers.append('X-Platform', 'TsOperatorIOS');
     } else if (this.appData && this.appData.isANDROID) {
-      headers = headers.append('User_Agent', 'TsOperatorAndroid');
+      headers = headers.append('X-Platform', 'TsOperatorAndroid');
     } else if (this.appData && this.appData.isWEBAPP) {
-      headers = headers.append('User_Agent', 'TsOperatorMobweb');
+      headers = headers.append('X-Platform', 'TsOperatorMobweb');
     }
     return headers;
   }
@@ -15762,13 +15767,16 @@ class ApiFactory {
     return this.getUrl(this.prepareApi('api/refer_and_earn.json?auth_token=' + this.authenticate.token));
   }
   getSmartMilesData(path) {
-    return this.getUrl(this.prepareApi('api2/smart_transactions.json?', path));
+    return this.getUrl(this.prepareApi('api2/smart_transactions.json?per_page=15&auth_token=' + this.authenticate.token, path));
   }
   smartMilesSendOTP(data) {
     return this.postUrl(this.prepareApi(`api2/send_otp_to_transfer_smart_mile.json?auth_token=${this.authenticate.token}`), data).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res));
   }
   smartMilesVerifyOtp(path) {
     return this.getUrl(this.prepareApi('api2/verify_otp_and_transfer_points.json?', path)).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res));
+  }
+  smartMilesVerifyOtpNew(data) {
+    return this.postUrl(this.prepareApi(`api2/verify_otp_and_transfer_points.json?auth_token=${this.authenticate.token}`), data).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res));
   }
   paymentSuccessCall(pnr, paymentid) {
     return this.getUrl(this.prepareApi('t_tickets/conpay/' + pnr + '?payment_id=' + paymentid + '&is_from_mobile=true')).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res));
@@ -15905,6 +15913,15 @@ class ApiFactory {
     }
     return this.getUrl(this.prepareApi('/t_tickets/conpay/' + orderId)).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res));
   }
+  getNewSmartMilesData(path = '') {
+    return this.getUrl(this.prepareApi('api2/smart_miles_transactions.json?per_page=15&auth_token=' + this.authenticate.token, path ? path : '&page=1&is_active=false&device_id='));
+  }
+  getPhoneBookingDetails(pnrNumber, phoneNumber) {
+    return this.getUrl(this.prepareApi('customer/api/phone_booking_details.json?', 'pnr_number=' + pnrNumber + '&phone_number=' + phoneNumber)).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res));
+  }
+  getTicketDetailsForPhoneBook(pnrNo, phoneNumber, isPhoneBooking) {
+    return this.getUrl(this.prepareApi('customer/api/ticket_details.json?', 'ticket_number=' + pnrNo + '&phone_number=' + phoneNumber + '&is_phone_booking=' + isPhoneBooking));
+  }
 }
 _ApiFactory = ApiFactory;
 _ApiFactory.ɵfac = function ApiFactory_Factory(__ngFactoryType__) {
@@ -15944,33 +15961,33 @@ class AppData {
     this.isIndia = true;
     //At a time one platform needs to be selected
     this.isIOS = false; // For making ios build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
-    this.isANDROID = false; // For making android build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
-    this.isWEBAPP = true; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
+    this.isANDROID = true; // For making android build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
+    this.isWEBAPP = false; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
     //Mobile web or IOS version can change from here
     this.mobileWebVersion = "10.06.26"; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
-    this.iosVersion = "1.9";
-    this.androidVersion = "16.2";
+    this.iosVersion = "19.9";
+    this.androidVersion = "26.2";
     this.IsVideoSplash = false; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
     // this.BASE_URL = location.origin + '/';  // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
     // our bus
     // this.BASE_URL = "https://np.ourbus.in/";
     // this.BASE_URL = "https://orbs-np.ticketsimply.co.in/";
     // this.BASE_URL = location.origin + '/';
-    // this.BASE_URL = "https://www.shyamolibus.com/";
+    // this.BASE_URL = "https://www.newdhanibus.com/";
     //  this.BASE_URL = "https://sppl.ticketsimply.com/";
     //  this.BASE_URL = "https://hybs-qa5.ticketsimply.co.in/";
     //cbus theme paybitla
     // this.BASE_URL = "https://kvt-qa2.ticketsimply.co.in/";
     // this.BASE_URL = "https://lxmi.ticketsimply.co.in/";
-    this.BASE_URL = "https://btb-qa1.ticketsimply.co.in/";
+    // this.BASE_URL = "https://btb-qa1.ticketsimply.co.in/";
     // this.BASE_URL = "https://mst-mob.ticketsimply.co.in/"
-    //  this.BASE_URL = "https://rjto-qa1.ticketsimply.co.in/"
+    this.BASE_URL = "https://sppl-qa1.ticketsimply.co.in/";
     // this.BASE_URL = "https://www.tsrtconline.site/";
     // this.BASE_URL = "https://sppl-mob.ticketsimply.co.in/"; // cbus theme
     // this.BASE_URL = "https://rylr-mob.ticketsimply.co.in/"; // cbus theme
     // this.BASE_URL = "https://mst-mob.ticketsimply.co.in/"; // seabird theme
     // this.BASE_URL = "https://lxmi-mob.ticketsimply.co.in/"; //network theme
-    //  this.BASE_URL = "https://mst-mob.ticketsimply.co.in"
+    // this.BASE_URL = "https://mst-mob.ticketsimply.co.in"
     // this.BASE_URL = "https://www.networktravels.com/";
     // this.BASE_URL ="https://www.tiwaricoach.com/"
     // this.BASE_URL = "https://www.networktravels.com/";
@@ -16963,6 +16980,10 @@ class CommonStorage {
   }
   localHas(name) {
     return localStorage.hasOwnProperty(name);
+  }
+  clear() {
+    localStorage.clear();
+    this.requiredData = {};
   }
 }
 _CommonStorage = CommonStorage;
@@ -18733,7 +18754,7 @@ class UtilProvider {
       }
     }).apply(this, arguments);
   }
-  showAlert(title, msg) {
+  showAlert(title, msg, onOk) {
     var _this2 = this;
     return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
       const alert = yield _this2.alertCtrl.create({
@@ -18742,7 +18763,12 @@ class UtilProvider {
         cssClass: 'custom-alert',
         buttons: [{
           text: 'OK',
-          cssClass: 'alert-ok-button'
+          cssClass: 'alert-ok-button',
+          handler: () => {
+            if (onOk) {
+              onOk();
+            }
+          }
         }]
       });
       const alertElement = document.querySelector('.alert-message');

@@ -1961,6 +1961,26 @@ body.webapp .ios:has(input:focus) ion-content, body.webapp .ios:has(ion-input:fo
     }
   }
 }
+
+ion-modal.auto-height {
+  --height: auto;
+  --width:95%;
+  height: var(--height);
+  --border-radius: 8px;
+  border-radius: var(--border-radius);
+}
+ion-modal.auto-height.bottom {
+  align-items: flex-end;
+}
+ion-modal.auto-height .ion-page {
+  position: relative;
+  display: block;
+  contain: content;
+}
+ion-modal.auto-height .ion-page .inner-content {
+  max-height: 90vh;
+  overflow: auto;
+}
 /*!********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[5].rules[0].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[5].rules[0].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js??ruleSet[1].rules[5].rules[1].use[0]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[5].rules[1].use[1]!./src/theme/variables.scss?ngGlobalStyle ***!
   \********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
@@ -2034,6 +2054,44 @@ body.webapp .ios:has(input:focus) ion-content, body.webapp .ios:has(ion-input:fo
   --ion-color-red-contrast-rgb: 255, 255, 255;
   --ion-color-red-shade: #d12c30;
   --ion-color-red-tint: #ef474b;
+  --primary-dk: #D4860A;
+  --primary-lt: #FFF3DC;
+  --primary-bg: #FFFBF0;
+  --bronze-bg: #C8956A;
+  --bronze-card: #F5E6D8;
+  --bronze-text: #7A4A1E;
+  --silver-bg: #8FA5B8;
+  --silver-card: #E8EFF5;
+  --silver-text: #3D5A6E;
+  --gold-bg: #F5A623;
+  --gold-card: #FFF3DC;
+  --gold-text: #7A4A00;
+  --plat-bg: #2B4A8A;
+  --plat-card: #E8EEF8;
+  --plat-text: #1A2F5E;
+  --active-green: #27AE60;
+  --active-bg: #E8F8EE;
+  --expired-red: #E74C3C;
+  --expired-bg: #FDEDEC;
+  --expiring-org: #E67E22;
+  --expiring-bg: #FEF5EC;
+  --redeemed-pur: #8E44AD;
+  --redeemed-bg: #F5EEF8;
+  --received-blue: #2980B9;
+  --received-bg: #EBF5FB;
+  --white: #FFFFFF;
+  --bg: #F4F4F4;
+  --card-bg: #FFFFFF;
+  --border: #E8E8E8;
+  --text-hd: #1A1A1A;
+  --text-bd: #444444;
+  --text-sm: #888888;
+  --divider: #EFEFEF;
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.08);
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
   --tab-icon-color: #92949c; /* unselected */
   --default_theme_selected-tab-icon-color: #191966; /* selected */
 }

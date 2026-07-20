@@ -1955,7 +1955,7 @@ class StageDetailsPage {
       return;
     }
     this.commonStorage.setItem('boardingStage', stage);
-    this.commonStorage.localSet('boardingTime', stage === null || stage === void 0 ? void 0 : stage.stime);
+    this.commonStorage.localSet('boardingTime', (stage === null || stage === void 0 ? void 0 : stage.stime) || (stage === null || stage === void 0 ? void 0 : stage.time));
     this.selectedBp = stage.name;
     this.BP = stage;
     if (!this.DP) {
@@ -1980,7 +1980,7 @@ class StageDetailsPage {
       return false;
     }
     this.commonStorage.setItem('droppingStage', stage);
-    this.commonStorage.localSet('droppingTime', stage === null || stage === void 0 ? void 0 : stage.stime);
+    this.commonStorage.localSet('droppingTime', (stage === null || stage === void 0 ? void 0 : stage.stime) || (stage === null || stage === void 0 ? void 0 : stage.time));
     const boardingTimeRaw = this.commonStorage.localGet('boardingTime');
     const droppingTimeRaw = this.commonStorage.localGet('droppingTime');
     if (boardingTimeRaw && droppingTimeRaw) {

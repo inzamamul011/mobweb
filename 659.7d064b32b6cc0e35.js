@@ -1,5 +1,41 @@
 (self["webpackChunkapp"] = self["webpackChunkapp"] || []).push([[659],{
 
+/***/ 17500
+/*!**************************************************************************************!*\
+  !*** ./node_modules/@capacitor-community/firebase-analytics/dist/esm/definitions.js ***!
+  \**************************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+
+//# sourceMappingURL=definitions.js.map
+
+/***/ },
+
+/***/ 4970
+/*!********************************************************************************!*\
+  !*** ./node_modules/@capacitor-community/firebase-analytics/dist/esm/index.js ***!
+  \********************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   FirebaseAnalytics: () => (/* binding */ FirebaseAnalytics)
+/* harmony export */ });
+/* harmony import */ var _capacitor_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @capacitor/core */ 15083);
+/* harmony import */ var _definitions__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./definitions */ 17500);
+
+const FirebaseAnalytics = (0,_capacitor_core__WEBPACK_IMPORTED_MODULE_0__.registerPlugin)("FirebaseAnalytics", {
+  web: () => __webpack_require__.e(/*! import() */ 4496).then(__webpack_require__.bind(__webpack_require__, /*! ./web */ 24496)).then(m => new m.FirebaseAnalyticsWeb())
+});
+
+
+//# sourceMappingURL=index.js.map
+
+/***/ },
+
 /***/ 61636
 /*!*********************************************************************!*\
   !*** ./node_modules/@capacitor/geolocation/dist/esm/definitions.js ***!
@@ -2791,11 +2827,23 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 59);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 55);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_1_Template, 2, 2, "span", 56)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_2_Template, 2, 2, "span", 57);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_1_Template, 2, 2, "span", 56)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_2_Template, 2, 2, "span", 57)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_3_Template, 2, 1, "span", 57);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -2804,6 +2852,8 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_2_div_4_Template(rf, ctx) {
@@ -2875,11 +2925,23 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 66);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -2888,6 +2950,8 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_4_div_4_Template(rf, ctx) {
@@ -2959,11 +3023,23 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 75);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -2972,6 +3048,8 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_6_div_4_Template(rf, ctx) {
@@ -3043,11 +3121,23 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 78);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -3056,6 +3146,8 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_8_div_4_Template(rf, ctx) {
@@ -3136,7 +3228,7 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 42);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template, 7, 2, "span", 43)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_2_Template, 6, 2, "span", 44)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template, 7, 2, "span", 45)(4, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_4_Template, 6, 2, "span", 46)(5, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template, 7, 2, "span", 47)(6, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_6_Template, 6, 2, "span", 48)(7, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template, 7, 2, "span", 49)(8, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_8_Template, 6, 2, "span", 50)(9, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_9_Template, 5, 0, "span", 51)(10, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_10_Template, 5, 0, "span", 52)(11, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_11_Template, 5, 0, "span", 53)(12, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_12_Template, 5, 0, "span", 54);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template, 8, 3, "span", 43)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_2_Template, 6, 2, "span", 44)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template, 8, 3, "span", 45)(4, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_4_Template, 6, 2, "span", 46)(5, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template, 8, 3, "span", 47)(6, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_6_Template, 6, 2, "span", 48)(7, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template, 8, 3, "span", 49)(8, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_8_Template, 6, 2, "span", 50)(9, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_9_Template, 5, 0, "span", 51)(10, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_10_Template, 5, 0, "span", 52)(11, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_11_Template, 5, 0, "span", 53)(12, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_1_span_12_Template, 5, 0, "span", 54);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -3198,23 +3290,37 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 102);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_2_div_4_Template(rf, ctx) {
@@ -3288,23 +3394,37 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 116);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_4_div_4_Template(rf, ctx) {
@@ -3378,23 +3498,37 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 121);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_6_div_4_Template(rf, ctx) {
@@ -3468,23 +3602,37 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r6.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r6.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 123);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r6 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r6.is_horizontal))("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r6.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r6.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_8_div_4_Template(rf, ctx) {
@@ -3587,7 +3735,7 @@ function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1
 function GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 89);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template, 4, 12, "span", 90)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_2_Template, 6, 5, "span", 91)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template, 4, 12, "span", 92)(4, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_4_Template, 6, 5, "span", 93)(5, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template, 4, 12, "span", 94)(6, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_6_Template, 6, 5, "span", 95)(7, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template, 4, 12, "span", 96)(8, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_8_Template, 6, 5, "span", 97)(9, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_9_Template, 2, 10, "span", 98)(10, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_10_Template, 4, 3, "span", 99)(11, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_11_Template, 2, 10, "span", 100)(12, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_12_Template, 4, 3, "span", 101);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template, 5, 13, "span", 90)(2, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_2_Template, 6, 5, "span", 91)(3, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template, 5, 13, "span", 92)(4, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_4_Template, 6, 5, "span", 93)(5, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template, 5, 13, "span", 94)(6, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_6_Template, 6, 5, "span", 95)(7, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template, 5, 13, "span", 96)(8, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_8_Template, 6, 5, "span", 97)(9, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_9_Template, 2, 10, "span", 98)(10, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_10_Template, 4, 3, "span", 99)(11, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_11_Template, 2, 10, "span", 100)(12, GridCoachUsingTableComponent_div_1_div_3_tr_5_ng_container_1_td_1_div_1_div_2_div_2_span_12_Template, 4, 3, "span", 101);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -3871,11 +4019,23 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 59);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 55);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_1_Template, 2, 2, "span", 56)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_2_Template, 2, 2, "span", 57);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_1_Template, 2, 2, "span", 56)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_2_Template, 2, 2, "span", 57)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_3_Template, 2, 1, "span", 57);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -3884,6 +4044,8 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_2_div_4_Template(rf, ctx) {
@@ -3955,11 +4117,23 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 66);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -3968,6 +4142,8 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_4_div_4_Template(rf, ctx) {
@@ -4039,11 +4215,23 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 75);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -4052,6 +4240,8 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_6_div_4_Template(rf, ctx) {
@@ -4123,11 +4313,23 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 78);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -4136,6 +4338,8 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_8_div_4_Template(rf, ctx) {
@@ -4216,7 +4420,7 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 42);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template, 7, 2, "span", 43)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_2_Template, 6, 2, "span", 44)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template, 7, 2, "span", 45)(4, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_4_Template, 6, 2, "span", 46)(5, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template, 7, 2, "span", 47)(6, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_6_Template, 6, 2, "span", 48)(7, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template, 7, 2, "span", 49)(8, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_8_Template, 6, 2, "span", 50)(9, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_9_Template, 5, 0, "span", 51)(10, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_10_Template, 5, 0, "span", 52)(11, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_11_Template, 5, 0, "span", 53)(12, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_12_Template, 5, 0, "span", 54);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template, 8, 3, "span", 43)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_2_Template, 6, 2, "span", 44)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template, 8, 3, "span", 45)(4, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_4_Template, 6, 2, "span", 46)(5, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template, 8, 3, "span", 47)(6, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_6_Template, 6, 2, "span", 48)(7, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template, 8, 3, "span", 49)(8, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_8_Template, 6, 2, "span", 50)(9, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_9_Template, 5, 0, "span", 51)(10, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_10_Template, 5, 0, "span", 52)(11, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_11_Template, 5, 0, "span", 53)(12, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_12_Template, 5, 0, "span", 54);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -4278,23 +4482,37 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 102);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_2_div_4_Template(rf, ctx) {
@@ -4368,23 +4586,37 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 116);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_4_div_4_Template(rf, ctx) {
@@ -4458,23 +4690,37 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 121);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_6_div_4_Template(rf, ctx) {
@@ -4548,23 +4794,37 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r12.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r12.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 123);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r12 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](4);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r12.is_horizontal))("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r12.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r12.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_8_div_4_Template(rf, ctx) {
@@ -4667,7 +4927,7 @@ function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1
 function GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 89);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template, 4, 12, "span", 90)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_2_Template, 6, 5, "span", 91)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template, 4, 12, "span", 92)(4, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_4_Template, 6, 5, "span", 93)(5, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template, 4, 12, "span", 94)(6, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_6_Template, 6, 5, "span", 95)(7, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template, 4, 12, "span", 96)(8, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_8_Template, 6, 5, "span", 97)(9, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_9_Template, 2, 10, "span", 98)(10, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_10_Template, 4, 3, "span", 99)(11, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_11_Template, 2, 10, "span", 100)(12, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_12_Template, 4, 3, "span", 101);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template, 5, 13, "span", 90)(2, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_2_Template, 6, 5, "span", 91)(3, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template, 5, 13, "span", 92)(4, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_4_Template, 6, 5, "span", 93)(5, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template, 5, 13, "span", 94)(6, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_6_Template, 6, 5, "span", 95)(7, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template, 5, 13, "span", 96)(8, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_8_Template, 6, 5, "span", 97)(9, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_9_Template, 2, 10, "span", 98)(10, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_10_Template, 4, 3, "span", 99)(11, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_11_Template, 2, 10, "span", 100)(12, GridCoachUsingTableComponent_div_1_div_4_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_12_Template, 4, 3, "span", 101);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -4929,11 +5189,23 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 59);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 55);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_1_Template, 2, 2, "span", 56)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_2_Template, 2, 2, "span", 57);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_1_Template, 2, 2, "span", 56)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_2_Template, 2, 2, "span", 57)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_span_3_Template, 2, 1, "span", 57);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -4942,6 +5214,8 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_2_div_4_Template(rf, ctx) {
@@ -5013,11 +5287,23 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 66);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -5026,6 +5312,8 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_4_div_4_Template(rf, ctx) {
@@ -5097,11 +5385,23 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 75);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -5110,6 +5410,8 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_6_div_4_Template(rf, ctx) {
@@ -5181,11 +5483,23 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 70);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 78);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_2_Template, 2, 2, "span", 68);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span")(4, "span")(5, "span")(6, "span");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_1_Template, 2, 2, "span", 67)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_2_Template, 2, 2, "span", 68)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_span_3_Template, 2, 1, "span", 68);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span")(5, "span")(6, "span")(7, "span");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -5194,6 +5508,8 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_8_div_4_Template(rf, ctx) {
@@ -5274,7 +5590,7 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 42);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template, 7, 2, "span", 43)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_2_Template, 6, 2, "span", 44)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template, 7, 2, "span", 45)(4, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_4_Template, 6, 2, "span", 46)(5, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template, 7, 2, "span", 47)(6, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_6_Template, 6, 2, "span", 48)(7, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template, 7, 2, "span", 49)(8, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_8_Template, 6, 2, "span", 50)(9, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_9_Template, 5, 0, "span", 51)(10, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_10_Template, 5, 0, "span", 52)(11, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_11_Template, 5, 0, "span", 53)(12, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_12_Template, 5, 0, "span", 54);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_1_Template, 8, 3, "span", 43)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_2_Template, 6, 2, "span", 44)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_3_Template, 8, 3, "span", 45)(4, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_4_Template, 6, 2, "span", 46)(5, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_5_Template, 8, 3, "span", 47)(6, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_6_Template, 6, 2, "span", 48)(7, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_7_Template, 8, 3, "span", 49)(8, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_8_Template, 6, 2, "span", 50)(9, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_9_Template, 5, 0, "span", 51)(10, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_10_Template, 5, 0, "span", 52)(11, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_11_Template, 5, 0, "span", 53)(12, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_1_span_12_Template, 5, 0, "span", 54);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -5336,23 +5652,37 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 59);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 102);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_span_3_Template, 2, 1, "span", 57);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_2_div_4_Template(rf, ctx) {
@@ -5426,23 +5756,37 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 116);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_4_div_4_Template(rf, ctx) {
@@ -5516,23 +5860,37 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 121);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_6_div_4_Template(rf, ctx) {
@@ -5606,23 +5964,37 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate2"]("", ctx_r1.currencySym, "", ctx_r1.formatPrice(seat_r18.base_fare_filter), "");
   }
 }
+function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_3_Template(rf, ctx) {
+  if (rf & 1) {
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 107);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtext"](1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
+  }
+  if (rf & 2) {
+    const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](6).$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtextInterpolate"](seat_r18.number);
+  }
+}
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "span", 123);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_2_Template, 2, 2, "span", 104);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](3, "span", 105);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_1_Template, 2, 2, "span", 103)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_2_Template, 2, 2, "span", 104)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_span_3_Template, 2, 1, "span", 104);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelement"](4, "span", 105);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
     const seat_r18 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5).$implicit;
     const ctx_r1 = _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵnextContext"](5);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](5, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](7, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](9, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngClass", _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](6, _c2, seat_r18.is_horizontal))("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction1"](8, _c3, seat_r18.longSeatWidth + "px") : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c4));
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) != "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](10, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c4));
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngIf", !ctx_r1.showSeatPrice && (ctx_r1.metaData == null ? null : ctx_r1.metaData.msiteFolder) == "shyamolitheme");
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵadvance"]();
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵproperty"]("ngStyle", seat_r18.is_horizontal ? _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](11, _c5) : _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵpureFunction0"](12, _c4));
   }
 }
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_8_div_4_Template(rf, ctx) {
@@ -5725,7 +6097,7 @@ function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1
 function GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementStart"](0, "div", 89);
-    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template, 4, 12, "span", 90)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_2_Template, 6, 5, "span", 91)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template, 4, 12, "span", 92)(4, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_4_Template, 6, 5, "span", 93)(5, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template, 4, 12, "span", 94)(6, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_6_Template, 6, 5, "span", 95)(7, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template, 4, 12, "span", 96)(8, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_8_Template, 6, 5, "span", 97)(9, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_9_Template, 2, 10, "span", 98)(10, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_10_Template, 4, 3, "span", 99)(11, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_11_Template, 2, 10, "span", 100)(12, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_12_Template, 4, 3, "span", 101);
+    _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵtemplate"](1, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_1_Template, 5, 13, "span", 90)(2, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_2_Template, 6, 5, "span", 91)(3, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_3_Template, 5, 13, "span", 92)(4, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_4_Template, 6, 5, "span", 93)(5, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_5_Template, 5, 13, "span", 94)(6, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_6_Template, 6, 5, "span", 95)(7, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_7_Template, 5, 13, "span", 96)(8, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_8_Template, 6, 5, "span", 97)(9, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_9_Template, 2, 10, "span", 98)(10, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_10_Template, 4, 3, "span", 99)(11, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_11_Template, 2, 10, "span", 100)(12, GridCoachUsingTableComponent_div_1_div_4_div_9_tr_8_ng_container_1_td_1_div_1_div_2_div_2_span_12_Template, 4, 3, "span", 101);
     _angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵelementEnd"]();
   }
   if (rf & 2) {
@@ -11524,9 +11896,206 @@ _SeatLayoutPage.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_6__[
     }
   },
   dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_22__.NgClass, _angular_common__WEBPACK_IMPORTED_MODULE_22__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_22__.NgIf, _angular_common__WEBPACK_IMPORTED_MODULE_22__.NgStyle, _angular_forms__WEBPACK_IMPORTED_MODULE_23__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_23__.NgModel, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonButton, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonButtons, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonCard, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonCol, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonContent, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonFooter, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonHeader, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonIcon, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonItem, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonLabel, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonRippleEffect, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonRow, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonSegment, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonSegmentButton, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonToolbar, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.SelectValueAccessor, _ionic_angular__WEBPACK_IMPORTED_MODULE_16__.IonBackButton, _grid_coach_using_table_grid_coach_using_table_component__WEBPACK_IMPORTED_MODULE_24__.GridCoachUsingTableComponent, modules_ion_bottom_drawer_ion_bottom_drawer__WEBPACK_IMPORTED_MODULE_25__.IonBottomDrawerComponent, _angular_common__WEBPACK_IMPORTED_MODULE_22__.DecimalPipe],
-  styles: [".tlbr-center {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  flex-direction: column;\n  text-align: center;\n  margin-right: 15px;\n}\n\n/* Remove the faint horizontal separator line under the header toolbar ONLY for Shyamoli theme */\n.shyamolitheme,\n.shyamoli-theme {\n  /* Extra specificity for MD/iOS renderers */\n}\n.shyamolitheme ion-header ion-toolbar,\n.shyamolitheme ion-header .toolbar-container,\n.shyamolitheme ion-toolbar.bg-cl,\n.shyamolitheme .bg-cl ion-toolbar,\n.shyamoli-theme ion-header ion-toolbar,\n.shyamoli-theme ion-header .toolbar-container,\n.shyamoli-theme ion-toolbar.bg-cl,\n.shyamoli-theme .bg-cl ion-toolbar {\n  --border-color: transparent !important;\n  --border-width: 0 !important;\n  box-shadow: none !important;\n  border: none !important;\n}\n.shyamolitheme ion-header ion-toolbar::after,\n.shyamolitheme ion-header .toolbar-background,\n.shyamolitheme ion-header .toolbar-container::after,\n.shyamoli-theme ion-header ion-toolbar::after,\n.shyamoli-theme ion-header .toolbar-background,\n.shyamoli-theme ion-header .toolbar-container::after {\n  background: transparent !important;\n  box-shadow: none !important;\n  border: none !important;\n}\n\nion-content {\n  --ion-background-color: var(--viewBgColor);\n}\n\n.txt-main {\n  margin: 0 0 0 16px;\n  width: 100%;\n  font-size: 14px;\n  color: #7e7e8c;\n}\n\n.lower_header {\n  background-color: white !important;\n  margin: 0px 15px 0px 15px !important;\n  padding: 9px 0px 7px 16px !important;\n}\n\n.lower_seat {\n  display: inline-block;\n  font-weight: 600;\n  color: #4a4a4a;\n}\n\n.segmentbtn {\n  margin: auto !important;\n}\n\n.seat-slide {\n  margin: 25px auto;\n  height: auto;\n  border-radius: 4px;\n  background-color: #f7f9fb;\n}\n.seat-slide .seat-card-bg {\n  padding: 26px 0px;\n  margin: 15px 20px;\n  border-radius: 4px;\n  border: solid 1px #dddddd;\n  background-color: #ffffff;\n  width: auto;\n  height: auto;\n  min-width: 70%;\n}\n\n.seabird-seat-slide {\n  margin: 25px auto 0px auto;\n  height: auto;\n  border-radius: 4px;\n  background-color: #F1F7FA;\n}\n.seabird-seat-slide .seat-card-bg {\n  padding: 26px 30px;\n  margin: 15px 0px;\n  border-radius: 28px;\n  border: solid 1px #dddddd;\n  background-color: #ffffff;\n  width: auto;\n  height: auto;\n}\n\ntd {\n  padding: 0px 3px !important;\n}\n\n.ios app-amenities-modal,\n.md app-amenities-modal {\n  background-color: #34495e !important;\n}\n.ios app-amenities-modal .content,\n.md app-amenities-modal .content {\n  padding: 20px;\n}\n\n.scroll-content {\n  contain: initial;\n}\n\n.gap {\n  transition: all linear 0.3s;\n  height: 0;\n}\n\nimg.cur_point:hover {\n  opacity: 0.7;\n}\n\n.h80 {\n  height: 80px;\n}\n\n.seaBird_card_1 {\n  display: flex;\n  padding: 8px;\n  justify-content: flex-start;\n  border: 1px solid #626262;\n  margin: 16px 16px;\n  background: white;\n  box-shadow: none;\n}\n\n.seaBird_card_2 {\n  display: flex;\n  padding: 8px;\n  justify-content: center;\n  border: 1px solid #626262;\n  margin: 12px 16px;\n  background: white;\n  box-shadow: none;\n}\n\n.cardPosition {\n  display: flex;\n  padding: 8px;\n  justify-content: center;\n  border: 1px solid #626262;\n  margin: 12px 16px;\n  background: white;\n  box-shadow: none;\n  position: relative;\n  top: 30%;\n}\n\n.w30 {\n  width: 30px;\n  height: 1px;\n}\n\ntd button.item.item-block {\n  background-color: transparent;\n}\n\nspan.legend {\n  display: inline-block;\n  width: 14px;\n  top: 1px;\n  height: 14px;\n  position: relative;\n}\nspan.legend.grey-o {\n  background-color: #fff;\n  border: 1px solid #ccc;\n}\nspan.legend.green {\n  background-color: #52c328;\n}\nspan.legend.grey {\n  background-color: #ccc;\n}\nspan.legend.orange {\n  background-color: #fbcb21;\n}\nspan.legend.blue {\n  background-color: #77f;\n}\nspan.legend.pink {\n  background-color: #ff8a9f;\n}\n\nspan.cur_point.sleeper.horizontal {\n  width: 85px;\n  height: 42px;\n}\n\n.button_horizontal {\n  margin-right: 10px;\n  margin-left: 15px;\n}\n\n#seat-table button,\n.seat-layout-inner button {\n  padding: 0 !important;\n  margin: 5px 1px;\n  background: #fff;\n}\n#seat-table button .item-inner,\n.seat-layout-inner button .item-inner {\n  padding: 0 !important;\n  background-image: none !important;\n  border: 0 !important;\n}\n#seat-table .item-ios.activated,\n.seat-layout-inner .item-ios.activated {\n  border-radius: 4px;\n}\n\n#seat-table button.horizontal,\n.seat-layout-inner button.horizontal {\n  margin: 0 auto;\n}\n\n.seat-bg {\n  border-radius: 4px;\n  border: 2px solid #6c8cb1;\n  padding: 0 !important;\n  margin: 6px;\n}\n\nspan.cur_point.sleeper.horizontal span {\n  height: 80%;\n  width: 12%;\n}\n\nspan.cur_point.sleeper {\n  display: block;\n  width: 30px;\n  height: 65px;\n  border: 1px solid #ccc;\n  border-radius: 3px;\n  position: relative;\n  background-color: #fff;\n}\nspan.cur_point.sleeper span {\n  display: block;\n  width: 80%;\n  position: absolute;\n  border: 1px solid #ccc;\n  bottom: 5px;\n  left: 10%;\n  height: 9px;\n  border-radius: 2px;\n  border: 2px solid #6c8cb1;\n  background-color: #fff;\n}\nspan.cur_point.sleeper.gents {\n  background-color: #778bef;\n}\nspan.cur_point.sleeper.reserved {\n  background-color: #ddd;\n}\nspan.cur_point.sleeper.ladies {\n  background-color: #f58eb1;\n}\nspan.cur_point.sleeper.ladies-reserved {\n  background-color: #fbcb21;\n}\nspan.cur_point.sleeper.selected {\n  background-color: #52c328;\n}\nspan.cur_point.sleeper + span {\n  color: #000;\n}\nspan.cur_point.sleeper.selected + span {\n  color: #fff;\n}\n\n.ourbustheme span.cur_point.sleeper {\n  display: block;\n  width: 30px;\n  height: 88px !important;\n}\n\nspan.cur_point.seat {\n  display: block;\n  width: 30px;\n  height: 27px;\n  position: relative;\n  margin: 0px 5px 0px -1px;\n}\nspan.cur_point.seat + span {\n  color: #000;\n}\nspan.cur_point.seat span {\n  background-color: #fff;\n}\nspan.cur_point.seat span:nth-child(1) {\n  width: 82%;\n  display: block;\n  height: 100%;\n  border: 1px solid #bbb;\n  position: absolute;\n  left: 16%;\n  border-radius: 2px;\n}\nspan.cur_point.seat span:nth-child(2) {\n  display: block;\n  width: 6px;\n  height: 18px;\n  border: 1px solid #bbb;\n  border-radius: 20%;\n  position: absolute;\n  background-color: #fff;\n  right: 0px;\n  top: 7px;\n}\nspan.cur_point.seat span:nth-child(3) {\n  display: block;\n  width: 6px;\n  height: 17px;\n  border: 1px solid #bbb;\n  border-radius: 20%;\n  position: absolute;\n  left: 3px;\n  top: 7px;\n  background-color: #fff;\n}\nspan.cur_point.seat span:nth-child(4) {\n  display: block;\n  height: 7px;\n  width: 92%;\n  border: 1px solid #bbb;\n  border-radius: 20%;\n  position: absolute;\n  left: 9%;\n  background-color: #fff;\n  bottom: -4px;\n}\nspan.cur_point.seat.gents span {\n  background-color: #778bef;\n  border-color: #475b9f;\n}\nspan.cur_point.seat.reserved span {\n  background-color: #ddd;\n  border-color: #aaa;\n}\nspan.cur_point.seat.ladies span {\n  background-color: #f58eb1;\n  border-color: #b55e91;\n}\nspan.cur_point.seat.ladies-reserved span {\n  background-color: #fbcb21;\n  border-color: #bb9b01;\n}\nspan.cur_point.seat.selected span {\n  background-color: #52c328;\n  border-color: #329308;\n}\nspan.cur_point.seat.selected + span {\n  color: #fff;\n}\n\nion-slides {\n  height: auto;\n}\n\ntable img {\n  margin: 1px;\n}\ntable td,\ntable th {\n  position: relative;\n}\ntable td .seat-number,\ntable th .seat-number {\n  position: absolute;\n  top: 50%;\n  width: 100%;\n  text-align: center;\n  margin-top: -8px;\n  left: 0;\n}\ntable td .seat-number.berth,\ntable th .seat-number.berth {\n  margin-top: -8;\n}\n\n.seat-slides {\n  overflow-y: scroll;\n  height: 100vh;\n  overflow-x: hidden;\n  width: 94vw;\n  left: 3vw;\n  margin: 0 auto;\n  position: fixed;\n  top: 160px;\n}\n.seat-slides .gap {\n  height: 165px;\n}\n.seat-slides .gap.h80 {\n  height: 235px;\n}\n.seat-slides.no-seg {\n  top: 115px;\n}\n.seat-slides.no-seg .gap {\n  height: 115px;\n}\n.seat-slides.no-seg .gap.h80 {\n  height: 185px;\n}\n.seat-slides .steering-image {\n  text-align: right;\n  height: 40px;\n  margin: 0 auto;\n  padding: 0 5px;\n  max-width: 100%;\n}\n.seat-slides .steering-image img {\n  height: 90%;\n  width: auto;\n}\n.seat-slides ion-slide {\n  padding-top: 15px;\n  padding-bottom: 20px;\n}\n.seat-slides table {\n  margin: 0 auto;\n}\n.seat-slides table img {\n  width: 45px;\n}\n\n.content-ios .swiper-container {\n  overflow: visible;\n}\n.content-ios ion-slides {\n  height: auto;\n}\n.content-ios .seg-tabs {\n  padding: 7px;\n  background-color: #fff;\n}\n.content-ios .no-seg .seg-tabs {\n  padding: 0;\n}\n.content-ios .seat-slides {\n  top: 160px;\n}\n.content-ios .seat-slides .gap {\n  height: 163px;\n}\n.content-ios .seat-slides .gap.h80 {\n  height: 235px;\n}\n.content-ios .seat-slides.no-seg {\n  top: 115px;\n}\n.content-ios .seat-slides.no-seg .gap {\n  height: 118px;\n}\n.content-ios .seat-slides.no-seg .gap.h80 {\n  height: 180px;\n}\n.content-ios .seats-info.no-seg {\n  height: 52px;\n  border-bottom: 0.4px solid #ccc;\n}\n\n.content-md .seg-tabs {\n  padding: 5px 0;\n  background-color: #fff;\n}\n.content-md .no-seg .seg-tabs {\n  padding: 0;\n}\n.content-md .seats-info.no-seg {\n  height: 52px;\n  border-bottom: 0.4px solid #ccc;\n}\n.content-md .seat-slides {\n  top: 160px;\n}\n.content-md .seat-slides .gap {\n  height: 165px;\n}\n.content-md .seat-slides .gap.h80 {\n  height: 235px;\n}\n.content-md .seat-slides.no-seg {\n  top: 74px;\n}\n.content-md .seat-slides.no-seg .gap {\n  height: 150px;\n}\n.content-md .seat-slides.no-seg .gap.h80 {\n  height: 198px;\n}\n\n.swiper-slide {\n  align-items: flex-start;\n}\n.swiper-slide table {\n  margin: 0 auto;\n}\n.swiper-slide table img {\n  width: 38px;\n}\n\n.seats-info {\n  background-color: #f5f5f5;\n  position: fixed;\n  width: 100%;\n  height: 95px;\n  border-bottom: 0.4px solid #ccc;\n  z-index: 10;\n}\n.seats-info.no-seg {\n  height: 55px;\n}\n.seats-info .seat-info {\n  padding: 5px;\n}\n.seats-info img {\n  width: 15px;\n  height: auto;\n  margin: 0 3px 0 0;\n}\n.seats-info ion-col {\n  padding: 1px;\n}\n\n.bottom {\n  position: fixed;\n  display: flex;\n  width: 100vw;\n  height: 54px;\n  z-index: 10;\n  bottom: 0;\n  background: #ffffff;\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  box-shadow: 5px 10px 10px 10px #888888;\n}\n.bottom .label {\n  display: block;\n  margin-bottom: 3px;\n}\n.bottom .seats {\n  width: 50%;\n}\n.bottom .seats .seat-lbl {\n  font-size: 13px;\n  color: #4a4a4a;\n  font-weight: bold;\n}\n.bottom .seats .seat-val {\n  margin: 0 0 0 5px;\n  font-size: 13px;\n  font-weight: bolder;\n  color: #4a4a4a;\n}\n.bottom .pay {\n  width: 25%;\n  height: 100%;\n  border: 1px solid var(--iconsAndButtonsColor);\n  background-color: var(--iconsAndButtonsColor);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--primaryText);\n}\n.bottom .pay1 {\n  width: 25%;\n  height: 100%;\n  border: 1px solid var(--iconsAndButtonsColor);\n  background-color: var(--iconsAndButtonsColor);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--viewBgColor);\n}\n.bottom .price {\n  font-size: 16px;\n  font-weight: bolder;\n  color: var(--iconsAndButtonsColor);\n}\n.bottom .fare-vl {\n  width: 25%;\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n  margin-top: 1%;\n}\n.bottom .nt-txt {\n  font-size: 8px;\n}\n.bottom .seat-numbers {\n  height: 100%;\n  width: 50%;\n  display: block;\n}\n.bottom .amount {\n  height: 100%;\n  width: 50%;\n}\n.bottom .continue {\n  width: 15vw;\n  height: 15vw;\n  max-width: 45px;\n  max-height: 45px;\n  position: absolute;\n  bottom: 104%;\n  right: 12px;\n  border-radius: 50%;\n  transition: all linear 0.4s;\n  transition-delay: 0.2s;\n}\n.bottom .continue ion-icon {\n  color: #fff;\n  font-size: 4rem;\n  margin-left: 4px;\n}\n.bottom .continue.down {\n  width: 1vw;\n  height: 1vw;\n  bottom: -104%;\n}\n.bottom .continue.up {\n  width: 45px;\n  height: 45px;\n  bottom: 4%;\n}\n.bottom div {\n  padding: 2px 0;\n}\n.bottom .success {\n  color: #b8e986;\n}\n\n.seabird-seat-select {\n  color: black;\n  font-weight: bold;\n}\n\n.seabirdPay {\n  height: 42px;\n  width: 94%;\n  padding-bottom: 0px;\n  margin-left: 12px;\n  border-radius: 22px;\n  border: 1px solid var(--primaryText);\n  background-color: var(--primaryText);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--iconsAndButtonsColor);\n  position: relative;\n  bottom: 2%;\n  text-transform: uppercase;\n}\n\n.bottom.down {\n  bottom: -100px;\n}\n\n.bottom.up {\n  bottom: 0;\n  z-index: 20;\n}\n\n.stages {\n  margin-top: 15px;\n}\n.stages .boarding-stage {\n  border: 0.4px solid #ddd;\n  font-size: 1.3rem;\n  box-shadow: 1px 1px 2px rgba(240, 86, 48, 0.31);\n}\n.stages .boarding-stage .value {\n  padding: 11px 0;\n  font-size: 15px;\n}\n.stages .value {\n  display: block;\n}\n.stages .error {\n  border-color: #f00 !important;\n}\n.stages .label {\n  width: 80px;\n}\n\n.no-service {\n  text-align: center;\n  display: flex;\n  align-items: center;\n  height: 100%;\n  margin-top: 0;\n}\n.no-service p {\n  text-align: center;\n  flex: 1;\n}\n\n.hd-ln-1 {\n  font-size: 14px;\n  font-weight: bold;\n  margin: 0 25px 0 0;\n}\n\n.hd-ln-2 {\n  font-size: 10px;\n  font-weight: normal;\n  line-height: 2;\n  text-align: center;\n  margin: 0 25px 0 0;\n}\n\n.seg-btn {\n  width: 196px;\n  margin: 16px 0 0;\n  border-radius: 4px;\n}\n.seg-btn ion-segment {\n  border: 1px solid #eaeaea;\n  border-radius: 4px;\n}\n.seg-btn ion-segment-button {\n  font-size: 12px;\n  font-weight: bold;\n  color: #9b9b9b;\n  min-height: 0px !important;\n  text-transform: capitalize;\n}\n.seg-btn ion-segment-button.segment-button-checked {\n  color: var(--primaryText);\n  font-weight: bolder;\n}\n\n.seaBird-seg-btn {\n  width: 350px;\n  height: 38px;\n  border-radius: 4px;\n}\n.seaBird-seg-btn ion-segment {\n  height: 38px;\n  border-radius: 4px;\n}\n.seaBird-seg-btn ion-segment-button {\n  font-size: 14px;\n  font-weight: bold;\n  color: var(--ion-text-color);\n  min-height: 0px !important;\n  text-transform: capitalize;\n}\n.seaBird-seg-btn ion-segment-button.segment-button-checked {\n  border-bottom: 2px solid var(--iconsAndButtonsColor);\n  font-weight: bolder;\n}\n\n.err-msg {\n  color: #ed3237;\n  font-weight: bolder;\n  margin-top: 70%;\n}\n\nion-bottom-drawer {\n  transition: all 0.25s ease-in-out 0s;\n  border-radius: 10px;\n  touch-action: none;\n  -webkit-user-select: none;\n          user-select: none;\n  -webkit-user-drag: none;\n  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);\n  transform: translateY(15px);\n}\n\n.btn-price-filter {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 4px;\n  border: solid 1px #979797;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #4a4a4a;\n  padding: 5px 5px;\n}\n\n.btn-price-filter.select {\n  background-color: #4a4a4a !important;\n  font-weight: bolder !important;\n  color: #ffffff !important;\n}\n\n.seabird-btn-price-filter {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 4px;\n  border: solid 1px #979797;\n  background: #DCEEFF;\n  font-size: 12px;\n  text-align: center;\n  margin: 0px 5px;\n  color: #4a4a4a;\n  padding: 5px 5px;\n}\n\n.seabird-btn-price-filter.select {\n  background: #F8D2D6 !important;\n  font-weight: bolder !important;\n  color: #000000 !important;\n}\n\n.info-btn-align {\n  position: absolute;\n  right: 5px;\n}\n\n.legend-box {\n  border-radius: 4px;\n  box-shadow: 0 11px 15px -7px rgba(0, 0, 0, 0.2), 0 9px 46px 8px rgba(0, 0, 0, 0.12), 0 24px 38px 3px rgba(0, 0, 0, 0.14);\n  background-color: #ffffff !important;\n  opacity: 1 !important;\n}\n\n.whole {\n  position: fixed;\n  z-index: 50;\n  width: 100%;\n  padding: 25px;\n  height: 100%;\n  background: rgba(255, 255, 255, 0.6);\n}\n\n.info-btn-align-2 {\n  position: absolute;\n  right: 2%;\n  top: 4%;\n}\n\n.legend-close {\n  margin: 15px;\n  font-size: 30px;\n  margin: 3px 2px 2px;\n  color: white;\n  font-weight: bolder;\n}\n\n.bg-close {\n  display: block;\n  background: rgba(100, 100, 100, 0.5);\n  border-radius: 100px;\n  margin: 10px;\n}\n\n.legend-seat {\n  width: 32px;\n  height: 32px;\n  border-radius: 4px;\n  border: solid 1px #7e7e8c;\n  font-size: 10px;\n  font-weight: bold;\n  color: #4a4a4a;\n  margin: 5px;\n}\n\n.legend-txt {\n  font-size: 14px;\n  color: #4a4a4a;\n  margin: 5px;\n  text-align: center;\n  width: auto;\n}\n\n.opacity-filter {\n  opacity: 0.25;\n}\n\n.ion-toolbar {\n  background: #FFFFFF !important;\n}\n\n.setseatType {\n  padding: 6px 10px !important;\n  max-width: 175px;\n  color: #00498C;\n  /* font-family: Inter; */\n  font-size: 12px;\n  /* font-style: normal; */\n  font-weight: 500;\n  text-transform: capitalize;\n  text-align: center;\n}\n\n.setseatTypeExit {\n  padding: 6px 10px !important;\n  max-width: 175px;\n  color: #343434;\n  font-size: 12px;\n  font-weight: 500;\n  text-transform: capitalize;\n  text-align: center;\n}\n\n.themeone-seat-layout-text {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: #191966;\n}\n\n.themeone-seat-layout-text_2 {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: #000;\n}\n\n.shyamoli-themeone-seat-layout-text_2 {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: var(--placeholderColor);\n}\n\n.themeone-seat-segment {\n  width: -webkit-fill-available;\n}\n\n.themeone-btn-price-filter {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n\n.themeone-btn-price-filter.select {\n  background-color: #FFBD16 !important;\n  font-weight: bolder !important;\n  color: #333333 !important;\n}\n\n.themeone-btn-price-filter_2 {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n\n.themeone-btn-price-filter_2.select {\n  background-color: var(--materialUiColor) !important;\n  font-weight: bolder !important;\n  color: white !important;\n}\n\n.themeone-bottom {\n  position: fixed;\n  display: flex;\n  width: 100vw;\n  z-index: 10;\n  bottom: 0;\n  background: #191966;\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  border-top-left-radius: 20px;\n  border-top-right-radius: 20px;\n}\n\n.shyamoli-bottom {\n  background: var(--iconsAndButtonsColor) !important; /* Override for Shyamoli theme full section */\n}\n\n.shyamoli-bottom .themeone-select-pickup-btn {\n  /* White pill-style Continue button on orange bar */\n  --background-activated: #FFFFFF !important;\n  color: #0e0e0e !important; /* brand orange text */\n  border: none; /* no extra border */\n  height: 30px; /* consistent tap area */\n  font-size: 16px; /* readable */\n  font-family: \"Gilroy-Bold\";\n}\n\n.themeone-bottom_2 {\n  position: fixed;\n  display: flex;\n  width: 100vw;\n  height: 95px;\n  z-index: 10;\n  bottom: 0;\n  background: var(--bottomBarColor);\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  border-top-left-radius: 20px;\n  border-top-right-radius: 20px;\n}\n\n.themeone-seats {\n  width: 100%;\n  display: flex;\n  align-items: center;\n  justify-content: flex-start;\n  margin-bottom: 2px;\n}\n.themeone-seats .themeone-seat-lbl {\n  font-size: 12px;\n  color: #000000;\n  font-weight: bold;\n}\n.themeone-seats .themeone-seat-val {\n  margin: 0 0 0 5px;\n  font-size: 12px;\n  font-weight: bolder;\n  color: #000000;\n}\n\n.themeone-totalvalue {\n  font-size: 16px;\n  color: #fff;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n}\n\n.themeone-select-pickup-btn {\n  --background: #fff;\n  color: var(--primary) !important;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  font-size: 12px;\n  height: 30px;\n  width: 90px;\n}\n\n.themeone-viewbreakup {\n  color: #ffbd16;\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n}\n\n.shyamoli-viewbreakup {\n  color: #000000; /* Text color black */\n  font-size: 12px;\n  font-weight: 600;\n  cursor: pointer;\n  background-color: var(--iconsAndButtonsColor); /* Orange background */\n  padding: 2px 6px;\n  border-radius: 4px;\n  margin-left: -4px;\n}\n\n.shyamoli-viewbreakup:hover {\n  opacity: 0.8;\n}\n\n.default-theme-viewBreakup {\n  color: var(--iconsAndButtonsColor);\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bolder;\n}\n\n.default-theme-viewBreakup {\n  color: var(--iconsAndButtonsColor);\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bolder;\n}\n\n.theme-1-center .segment-button-checked {\n  --indicator-color: #191966 !important;\n  --indicator-color-checked: #191966 !important;\n  color: #191966 !important;\n}\n\n.theme-1-center_2 .segment-button-checked {\n  --indicator-color: var(--bottomBarColor) !important;\n  --indicator-color-checked: var(--bottomBarColor) !important;\n  color: var(--bottomBarColor) !important;\n}\n\n.theme-1-segmentLabel {\n  font-size: 14px;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  text-transform: capitalize;\n}\n\n.themeone-seat-slide {\n  margin: 25px auto;\n  height: auto;\n  border-radius: 4px;\n  background-color: #ffffff;\n}\n.themeone-seat-slide .seat-card-bg {\n  padding: 57px 0 16px;\n  border-radius: 4px;\n  border: solid 1px #dddddd;\n  background-color: #ffffff;\n  width: auto;\n  height: auto;\n  min-width: 70%;\n  padding-left: 16px;\n}\n\n.themeone-legend-seat {\n  width: 32px;\n  height: 32px;\n  border-radius: 0px;\n  border: solid 1px #7e7e8c;\n  font-size: 10px;\n  font-weight: bold;\n  color: #4a4a4a;\n  margin: 5px;\n}\n\n.themeone-legend-txt {\n  font-size: 14px;\n  color: #4a4a4a;\n  margin: 5px;\n  text-align: center;\n  width: 200px;\n}\n\n.seabird_fare {\n  color: #00904B !important;\n  font-size: 12px;\n  font-weight: 700;\n}\n\n.seabird_fare_row {\n  border: 1px solid #626262;\n  border-radius: 10px;\n  background: white;\n  padding: 10px 5px;\n  margin-bottom: 12px;\n}\n\n.seabirdPayContainer {\n  padding-bottom: 20px;\n}\n\n.seabird_seatNum {\n  font-size: 12px;\n  font-weight: 700;\n}\n\n.ourbus-scroll-container {\n  width: 100%;\n  overflow-x: auto;\n  display: block;\n  margin-top: 12px;\n}\n\n.ourbus-scroll-content {\n  display: flex;\n  flex-wrap: nowrap;\n  width: max-content;\n  margin-top: 15px;\n}\n\n.ourbustheme ion-row {\n  display: flex;\n  flex-wrap: nowrap;\n}\n\n.ourbus-seat-col {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  text-align: center;\n  margin-right: 10px;\n}\n\n.ourbus-legend-seat {\n  width: 25px;\n  height: 25px;\n  border-radius: 5px;\n  margin-bottom: 5px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  border: 1px solid black;\n}\n\n.ourbus-legend-txt {\n  font-size: 12px;\n}\n\n.ourbus_btn {\n  height: 50px;\n  box-shadow: none;\n  --border-radius: 8px;\n  font-size: 18px;\n  font-weight: 700;\n  --background:var(--iconsAndButtonsColor);\n  --color:var(--primaryText);\n  --background-activated: var(--iconsAndButtonsColor) !important;\n}\n\n.ourbus-hd-ln {\n  display: flex;\n  align-items: center;\n  font-size: 12px;\n  color: #747474;\n  margin-top: 5px;\n  margin-left: 10px;\n}\n\n.ourbus-inline-icon {\n  width: 15px;\n  height: 15px;\n  margin: 0 5px;\n  vertical-align: middle;\n}\n\n.singleview_layout #mySlider {\n  width: 94% !important;\n}\n.singleview_layout #lower {\n  width: 57% !important;\n  margin: 25px 0px;\n}\n.singleview_layout #upper {\n  width: 57% !important;\n  margin: 25px 0px;\n}\n\n.lower_icon {\n  width: 32px;\n  height: 28px;\n  top: 23px;\n  filter: invert(46%) sepia(6%) saturate(12%) hue-rotate(324deg) brightness(98%) contrast(84%);\n}\n\n.upper_icon {\n  width: 32px;\n  height: 28px;\n  top: 23px;\n  filter: invert(46%) sepia(6%) saturate(12%) hue-rotate(324deg) brightness(98%) contrast(84%);\n  visibility: hidden;\n}\n\n.our-bus-svg-text {\n  position: absolute;\n  top: 60%;\n  left: 60%;\n  transform: translate(-50%, -50%);\n  width: 90%;\n  text-align: center;\n  white-space: normal;\n  word-wrap: break-word;\n  font-size: 10px;\n  color: #000;\n}\n\n.our-bus-svg-text-slepper {\n  position: absolute;\n  top: 60%;\n  left: 55%;\n  transform: translate(-50%, -50%);\n  width: 90%;\n  text-align: center;\n  white-space: normal;\n  word-wrap: break-word;\n  font-size: 10px;\n  color: #000;\n}\n\n.ourbustheme .horizontal {\n  transform: rotate(270deg);\n  margin-top: 0px;\n  margin-left: -20px;\n}\n.ourbustheme .horizontal .our-bus-svg-text {\n  transform: rotate(45deg);\n  margin-top: 0px;\n  margin-left: -12px;\n}\n\n.drawer-header {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 8px 0;\n}\n\n.pull-icon {\n  font-size: 24px;\n  color: #666; /* Adjust color as needed */\n}\n\n.seat_text {\n  text-transform: uppercase;\n  color: #747474;\n}\n\nion-segment-button {\n  --indicator-color: var(--iconsAndButtonsColor) !important;\n  --indicator-color-checked: transparent !important;\n}\n\n.seat_icons {\n  height: 30px;\n  padding: 4px 2px 0px 4px;\n  width: 32px;\n}\n\n.hide-scrollbar {\n  /* Hide scrollbar for IE, Edge and Firefox */\n  -ms-overflow-style: none; /* IE and Edge */\n  scrollbar-width: none; /* Firefox */\n  justify-content: flex-start !important;\n  padding-right: 30px; /* Extra margin on right for scroll area */\n}\n\n.hide-scrollbar::-webkit-scrollbar {\n  display: none;\n}\n\n.shyaoli-seat-layout-header {\n  box-shadow: none !important;\n}\n.shyaoli-seat-layout-header .themeone-seat-layout-header .themeone-seat-layout-text_2 {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: #000;\n}\n.shyaoli-seat-layout-header .shyamoli-seat-segment .themeone-seat-segment {\n  width: -webkit-fill-available;\n}\n.shyaoli-seat-layout-header .shyamoli-seat-segment .theme-1-center_2 .segment-button-checked {\n  --indicator-color: var(--iconsAndButtonsColor) !important;\n  color: #333333 !important;\n  --indicator-color-checked: var(--iconsAndButtonsColor) !important;\n}\n.shyaoli-seat-layout-header .shyamoli-seat-segment .theme-1-center_2 .theme-1-segmentLabel {\n  font-size: 14px;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  text-transform: capitalize;\n}\n\n.shyamoli-seat-layout-content .themeone-btn-price-filter_2 {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n.shyamoli-seat-layout-content .themeone-btn-price-filter_2.select {\n  background-color: #000000 !important;\n  font-weight: bolder !important;\n  color: white !important;\n}\n\n.seat-select-footer {\n  align-items: center !important;\n  height: auto !important;\n}\n\n.themeone-btn-price-filter_2_shyamoli {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n\n.themeone-btn-price-filter_2_shyamoli.select {\n  background-color: #000000 !important;\n  font-weight: bolder !important;\n  color: white !important;\n}"],
+  styles: [".tlbr-center {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  flex-direction: column;\n  text-align: center;\n  margin-right: 15px;\n}\n\n/* Remove the faint horizontal separator line under the header toolbar ONLY for Shyamoli theme */\n.shyamolitheme,\n.shyamoli-theme {\n  /* Extra specificity for MD/iOS renderers */\n}\n.shyamolitheme ion-header ion-toolbar,\n.shyamolitheme ion-header .toolbar-container,\n.shyamolitheme ion-toolbar.bg-cl,\n.shyamolitheme .bg-cl ion-toolbar,\n.shyamoli-theme ion-header ion-toolbar,\n.shyamoli-theme ion-header .toolbar-container,\n.shyamoli-theme ion-toolbar.bg-cl,\n.shyamoli-theme .bg-cl ion-toolbar {\n  --border-color: transparent !important;\n  --border-width: 0 !important;\n  box-shadow: none !important;\n  border: none !important;\n}\n.shyamolitheme ion-header ion-toolbar::after,\n.shyamolitheme ion-header .toolbar-background,\n.shyamolitheme ion-header .toolbar-container::after,\n.shyamoli-theme ion-header ion-toolbar::after,\n.shyamoli-theme ion-header .toolbar-background,\n.shyamoli-theme ion-header .toolbar-container::after {\n  background: transparent !important;\n  box-shadow: none !important;\n  border: none !important;\n}\n\nion-content {\n  --ion-background-color: var(--viewBgColor);\n}\n\n.txt-main {\n  margin: 0 0 0 16px;\n  width: 100%;\n  font-size: 14px;\n  color: #7e7e8c;\n}\n\n.lower_header {\n  background-color: white !important;\n  margin: 0px 15px 0px 15px !important;\n  padding: 9px 0px 7px 16px !important;\n}\n\n.lower_seat {\n  display: inline-block;\n  font-weight: 600;\n  color: #4a4a4a;\n}\n\n.segmentbtn {\n  margin: auto !important;\n}\n\n.seat-slide {\n  margin: 25px auto;\n  height: auto;\n  border-radius: 4px;\n  background-color: #f7f9fb;\n}\n.seat-slide .seat-card-bg {\n  padding: 26px 0px;\n  margin: 15px 20px;\n  border-radius: 4px;\n  border: solid 1px #dddddd;\n  background-color: #ffffff;\n  width: auto;\n  height: auto;\n  min-width: 70%;\n}\n\n.seabird-seat-slide {\n  margin: 25px auto 0px auto;\n  height: auto;\n  border-radius: 4px;\n  background-color: #F1F7FA;\n}\n.seabird-seat-slide .seat-card-bg {\n  padding: 26px 30px;\n  margin: 15px 0px;\n  border-radius: 28px;\n  border: solid 1px #dddddd;\n  background-color: #ffffff;\n  width: auto;\n  height: auto;\n}\n\ntd {\n  padding: 0px 3px !important;\n}\n\n.ios app-amenities-modal,\n.md app-amenities-modal {\n  background-color: #34495e !important;\n}\n.ios app-amenities-modal .content,\n.md app-amenities-modal .content {\n  padding: 20px;\n}\n\n.scroll-content {\n  contain: initial;\n}\n\n.gap {\n  transition: all linear 0.3s;\n  height: 0;\n}\n\nimg.cur_point:hover {\n  opacity: 0.7;\n}\n\n.h80 {\n  height: 80px;\n}\n\n.seaBird_card_1 {\n  display: flex;\n  padding: 8px;\n  justify-content: flex-start;\n  border: 1px solid #626262;\n  margin: 16px 16px;\n  background: white;\n  box-shadow: none;\n}\n\n.seaBird_card_2 {\n  display: flex;\n  padding: 8px;\n  justify-content: center;\n  border: 1px solid #626262;\n  margin: 12px 16px;\n  background: white;\n  box-shadow: none;\n}\n\n.cardPosition {\n  display: flex;\n  padding: 8px;\n  justify-content: center;\n  border: 1px solid #626262;\n  margin: 12px 16px;\n  background: white;\n  box-shadow: none;\n  position: relative;\n  top: 30%;\n}\n\n.w30 {\n  width: 30px;\n  height: 1px;\n}\n\ntd button.item.item-block {\n  background-color: transparent;\n}\n\nspan.legend {\n  display: inline-block;\n  width: 14px;\n  top: 1px;\n  height: 14px;\n  position: relative;\n}\nspan.legend.grey-o {\n  background-color: #fff;\n  border: 1px solid #ccc;\n}\nspan.legend.green {\n  background-color: #52c328;\n}\nspan.legend.grey {\n  background-color: #ccc;\n}\nspan.legend.orange {\n  background-color: #fbcb21;\n}\nspan.legend.blue {\n  background-color: #77f;\n}\nspan.legend.pink {\n  background-color: #ff8a9f;\n}\n\nspan.cur_point.sleeper.horizontal {\n  width: 85px;\n  height: 42px;\n}\n\n.button_horizontal {\n  margin-right: 10px;\n  margin-left: 15px;\n}\n\n#seat-table button,\n.seat-layout-inner button {\n  padding: 0 !important;\n  margin: 5px 1px;\n  background: #fff;\n}\n#seat-table button .item-inner,\n.seat-layout-inner button .item-inner {\n  padding: 0 !important;\n  background-image: none !important;\n  border: 0 !important;\n}\n#seat-table .item-ios.activated,\n.seat-layout-inner .item-ios.activated {\n  border-radius: 4px;\n}\n\n#seat-table button.horizontal,\n.seat-layout-inner button.horizontal {\n  margin: 0 auto;\n}\n\n.seat-bg {\n  border-radius: 4px;\n  border: 2px solid #6c8cb1;\n  padding: 0 !important;\n  margin: 6px;\n}\n\nspan.cur_point.sleeper.horizontal span {\n  height: 80%;\n  width: 12%;\n}\n\nspan.cur_point.sleeper {\n  display: block;\n  width: 30px;\n  height: 65px;\n  border: 1px solid #ccc;\n  border-radius: 3px;\n  position: relative;\n  background-color: #fff;\n}\nspan.cur_point.sleeper span {\n  display: block;\n  width: 80%;\n  position: absolute;\n  border: 1px solid #ccc;\n  bottom: 5px;\n  left: 10%;\n  height: 9px;\n  border-radius: 2px;\n  border: 2px solid #6c8cb1;\n  background-color: #fff;\n}\nspan.cur_point.sleeper.gents {\n  background-color: #778bef;\n}\nspan.cur_point.sleeper.reserved {\n  background-color: #ddd;\n}\nspan.cur_point.sleeper.ladies {\n  background-color: #f58eb1;\n}\nspan.cur_point.sleeper.ladies-reserved {\n  background-color: #fbcb21;\n}\nspan.cur_point.sleeper.selected {\n  background-color: #52c328;\n}\nspan.cur_point.sleeper + span {\n  color: #000;\n}\nspan.cur_point.sleeper.selected + span {\n  color: #fff;\n}\n\n.ourbustheme span.cur_point.sleeper {\n  display: block;\n  width: 30px;\n  height: 88px !important;\n}\n\nspan.cur_point.seat {\n  display: block;\n  width: 30px;\n  height: 27px;\n  position: relative;\n  margin: 0px 5px 0px -1px;\n}\nspan.cur_point.seat + span {\n  color: #000;\n}\nspan.cur_point.seat span {\n  background-color: #fff;\n}\nspan.cur_point.seat span:nth-child(1) {\n  width: 82%;\n  display: block;\n  height: 100%;\n  border: 1px solid #bbb;\n  position: absolute;\n  left: 16%;\n  border-radius: 2px;\n}\nspan.cur_point.seat span:nth-child(2) {\n  display: block;\n  width: 6px;\n  height: 18px;\n  border: 1px solid #bbb;\n  border-radius: 20%;\n  position: absolute;\n  background-color: #fff;\n  right: 0px;\n  top: 7px;\n}\nspan.cur_point.seat span:nth-child(3) {\n  display: block;\n  width: 6px;\n  height: 17px;\n  border: 1px solid #bbb;\n  border-radius: 20%;\n  position: absolute;\n  left: 3px;\n  top: 7px;\n  background-color: #fff;\n}\nspan.cur_point.seat span:nth-child(4) {\n  display: block;\n  height: 7px;\n  width: 92%;\n  border: 1px solid #bbb;\n  border-radius: 20%;\n  position: absolute;\n  left: 9%;\n  background-color: #fff;\n  bottom: -4px;\n}\nspan.cur_point.seat.gents span {\n  background-color: #778bef;\n  border-color: #475b9f;\n}\nspan.cur_point.seat.reserved span {\n  background-color: #ddd;\n  border-color: #aaa;\n}\nspan.cur_point.seat.ladies span {\n  background-color: #f58eb1;\n  border-color: #b55e91;\n}\nspan.cur_point.seat.ladies-reserved span {\n  background-color: #fbcb21;\n  border-color: #bb9b01;\n}\nspan.cur_point.seat.selected span {\n  background-color: #52c328;\n  border-color: #329308;\n}\nspan.cur_point.seat.selected + span {\n  color: #fff;\n}\n\nion-slides {\n  height: auto;\n}\n\ntable img {\n  margin: 1px;\n}\ntable td,\ntable th {\n  position: relative;\n}\ntable td .seat-number,\ntable th .seat-number {\n  position: absolute;\n  top: 50%;\n  width: 100%;\n  text-align: center;\n  margin-top: -8px;\n  left: 0;\n}\ntable td .seat-number.berth,\ntable th .seat-number.berth {\n  margin-top: -8;\n}\n\n.seat-slides {\n  overflow-y: scroll;\n  height: 100vh;\n  overflow-x: hidden;\n  width: 94vw;\n  left: 3vw;\n  margin: 0 auto;\n  position: fixed;\n  top: 160px;\n}\n.seat-slides .gap {\n  height: 165px;\n}\n.seat-slides .gap.h80 {\n  height: 235px;\n}\n.seat-slides.no-seg {\n  top: 115px;\n}\n.seat-slides.no-seg .gap {\n  height: 115px;\n}\n.seat-slides.no-seg .gap.h80 {\n  height: 185px;\n}\n.seat-slides .steering-image {\n  text-align: right;\n  height: 40px;\n  margin: 0 auto;\n  padding: 0 5px;\n  max-width: 100%;\n}\n.seat-slides .steering-image img {\n  height: 90%;\n  width: auto;\n}\n.seat-slides ion-slide {\n  padding-top: 15px;\n  padding-bottom: 20px;\n}\n.seat-slides table {\n  margin: 0 auto;\n}\n.seat-slides table img {\n  width: 45px;\n}\n\n.content-ios .swiper-container {\n  overflow: visible;\n}\n.content-ios ion-slides {\n  height: auto;\n}\n.content-ios .seg-tabs {\n  padding: 7px;\n  background-color: #fff;\n}\n.content-ios .no-seg .seg-tabs {\n  padding: 0;\n}\n.content-ios .seat-slides {\n  top: 160px;\n}\n.content-ios .seat-slides .gap {\n  height: 163px;\n}\n.content-ios .seat-slides .gap.h80 {\n  height: 235px;\n}\n.content-ios .seat-slides.no-seg {\n  top: 115px;\n}\n.content-ios .seat-slides.no-seg .gap {\n  height: 118px;\n}\n.content-ios .seat-slides.no-seg .gap.h80 {\n  height: 180px;\n}\n.content-ios .seats-info.no-seg {\n  height: 52px;\n  border-bottom: 0.4px solid #ccc;\n}\n\n.content-md .seg-tabs {\n  padding: 5px 0;\n  background-color: #fff;\n}\n.content-md .no-seg .seg-tabs {\n  padding: 0;\n}\n.content-md .seats-info.no-seg {\n  height: 52px;\n  border-bottom: 0.4px solid #ccc;\n}\n.content-md .seat-slides {\n  top: 160px;\n}\n.content-md .seat-slides .gap {\n  height: 165px;\n}\n.content-md .seat-slides .gap.h80 {\n  height: 235px;\n}\n.content-md .seat-slides.no-seg {\n  top: 74px;\n}\n.content-md .seat-slides.no-seg .gap {\n  height: 150px;\n}\n.content-md .seat-slides.no-seg .gap.h80 {\n  height: 198px;\n}\n\n.swiper-slide {\n  align-items: flex-start;\n}\n.swiper-slide table {\n  margin: 0 auto;\n}\n.swiper-slide table img {\n  width: 38px;\n}\n\n.seats-info {\n  background-color: #f5f5f5;\n  position: fixed;\n  width: 100%;\n  height: 95px;\n  border-bottom: 0.4px solid #ccc;\n  z-index: 10;\n}\n.seats-info.no-seg {\n  height: 55px;\n}\n.seats-info .seat-info {\n  padding: 5px;\n}\n.seats-info img {\n  width: 15px;\n  height: auto;\n  margin: 0 3px 0 0;\n}\n.seats-info ion-col {\n  padding: 1px;\n}\n\n.bottom {\n  position: fixed;\n  display: flex;\n  width: 100vw;\n  height: 54px;\n  z-index: 10;\n  bottom: 0;\n  background: #ffffff;\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  box-shadow: 5px 10px 10px 10px #888888;\n}\n.bottom .label {\n  display: block;\n  margin-bottom: 3px;\n}\n.bottom .seats {\n  width: 50%;\n}\n.bottom .seats .seat-lbl {\n  font-size: 13px;\n  color: #4a4a4a;\n  font-weight: bold;\n}\n.bottom .seats .seat-val {\n  margin: 0 0 0 5px;\n  font-size: 13px;\n  font-weight: bolder;\n  color: #4a4a4a;\n}\n.bottom .pay {\n  width: 25%;\n  height: 100%;\n  border: 1px solid var(--iconsAndButtonsColor);\n  background-color: var(--iconsAndButtonsColor);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--primaryText);\n}\n.bottom .pay1 {\n  width: 25%;\n  height: 100%;\n  border: 1px solid var(--iconsAndButtonsColor);\n  background-color: var(--iconsAndButtonsColor);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--viewBgColor);\n}\n.bottom .price {\n  font-size: 16px;\n  font-weight: bolder;\n  color: var(--iconsAndButtonsColor);\n}\n.bottom .fare-vl {\n  width: 25%;\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n  margin-top: 1%;\n}\n.bottom .nt-txt {\n  font-size: 8px;\n}\n.bottom .seat-numbers {\n  height: 100%;\n  width: 50%;\n  display: block;\n}\n.bottom .amount {\n  height: 100%;\n  width: 50%;\n}\n.bottom .continue {\n  width: 15vw;\n  height: 15vw;\n  max-width: 45px;\n  max-height: 45px;\n  position: absolute;\n  bottom: 104%;\n  right: 12px;\n  border-radius: 50%;\n  transition: all linear 0.4s;\n  transition-delay: 0.2s;\n}\n.bottom .continue ion-icon {\n  color: #fff;\n  font-size: 4rem;\n  margin-left: 4px;\n}\n.bottom .continue.down {\n  width: 1vw;\n  height: 1vw;\n  bottom: -104%;\n}\n.bottom .continue.up {\n  width: 45px;\n  height: 45px;\n  bottom: 4%;\n}\n.bottom div {\n  padding: 2px 0;\n}\n.bottom .success {\n  color: #b8e986;\n}\n\n.seabird-seat-select {\n  color: black;\n  font-weight: bold;\n}\n\n.seabirdPay {\n  height: 42px;\n  width: 94%;\n  padding-bottom: 0px;\n  margin-left: 12px;\n  border-radius: 22px;\n  border: 1px solid var(--primaryText);\n  background-color: var(--primaryText);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--iconsAndButtonsColor);\n  position: relative;\n  bottom: 2%;\n  text-transform: uppercase;\n}\n\n.bottom.down {\n  bottom: -100px;\n}\n\n.bottom.up {\n  bottom: 0;\n  z-index: 20;\n}\n\n.stages {\n  margin-top: 15px;\n}\n.stages .boarding-stage {\n  border: 0.4px solid #ddd;\n  font-size: 1.3rem;\n  box-shadow: 1px 1px 2px rgba(240, 86, 48, 0.31);\n}\n.stages .boarding-stage .value {\n  padding: 11px 0;\n  font-size: 15px;\n}\n.stages .value {\n  display: block;\n}\n.stages .error {\n  border-color: #f00 !important;\n}\n.stages .label {\n  width: 80px;\n}\n\n.no-service {\n  text-align: center;\n  display: flex;\n  align-items: center;\n  height: 100%;\n  margin-top: 0;\n}\n.no-service p {\n  text-align: center;\n  flex: 1;\n}\n\n.hd-ln-1 {\n  font-size: 14px;\n  font-weight: bold;\n  margin: 0 25px 0 0;\n}\n\n.hd-ln-2 {\n  font-size: 10px;\n  font-weight: normal;\n  line-height: 2;\n  text-align: center;\n  margin: 0 25px 0 0;\n}\n\n.seg-btn {\n  width: 196px;\n  margin: 16px 0 0;\n  border-radius: 4px;\n}\n.seg-btn ion-segment {\n  border: 1px solid #eaeaea;\n  border-radius: 4px;\n}\n.seg-btn ion-segment-button {\n  font-size: 12px;\n  font-weight: bold;\n  color: #9b9b9b;\n  min-height: 0px !important;\n  text-transform: capitalize;\n}\n.seg-btn ion-segment-button.segment-button-checked {\n  color: var(--primaryText);\n  font-weight: bolder;\n}\n\n.seaBird-seg-btn {\n  width: 350px;\n  height: 38px;\n  border-radius: 4px;\n}\n.seaBird-seg-btn ion-segment {\n  height: 38px;\n  border-radius: 4px;\n}\n.seaBird-seg-btn ion-segment-button {\n  font-size: 14px;\n  font-weight: bold;\n  color: var(--ion-text-color);\n  min-height: 0px !important;\n  text-transform: capitalize;\n}\n.seaBird-seg-btn ion-segment-button.segment-button-checked {\n  border-bottom: 2px solid var(--iconsAndButtonsColor);\n  font-weight: bolder;\n}\n\n.err-msg {\n  color: #ed3237;\n  font-weight: bolder;\n  margin-top: 70%;\n}\n\nion-bottom-drawer {\n  transition: all 0.25s ease-in-out 0s;\n  border-radius: 10px;\n  touch-action: none;\n  -webkit-user-select: none;\n          user-select: none;\n  -webkit-user-drag: none;\n  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);\n  transform: translateY(15px);\n}\n\n.btn-price-filter {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 4px;\n  border: solid 1px #979797;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #4a4a4a;\n  padding: 5px 5px;\n}\n\n.btn-price-filter.select {\n  background-color: #4a4a4a !important;\n  font-weight: bolder !important;\n  color: #ffffff !important;\n}\n\n.seabird-btn-price-filter {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 4px;\n  border: solid 1px #979797;\n  background: #DCEEFF;\n  font-size: 12px;\n  text-align: center;\n  margin: 0px 5px;\n  color: #4a4a4a;\n  padding: 5px 5px;\n}\n\n.seabird-btn-price-filter.select {\n  background: #F8D2D6 !important;\n  font-weight: bolder !important;\n  color: #000000 !important;\n}\n\n.info-btn-align {\n  position: absolute;\n  right: 5px;\n}\n\n.legend-box {\n  border-radius: 4px;\n  box-shadow: 0 11px 15px -7px rgba(0, 0, 0, 0.2), 0 9px 46px 8px rgba(0, 0, 0, 0.12), 0 24px 38px 3px rgba(0, 0, 0, 0.14);\n  background-color: #ffffff !important;\n  opacity: 1 !important;\n}\n\n.whole {\n  position: fixed;\n  z-index: 50;\n  width: 100%;\n  padding: 25px;\n  height: 100%;\n  background: rgba(255, 255, 255, 0.6);\n}\n\n.info-btn-align-2 {\n  position: absolute;\n  right: 2%;\n  top: 4%;\n}\n\n.legend-close {\n  margin: 15px;\n  font-size: 30px;\n  margin: 3px 2px 2px;\n  color: white;\n  font-weight: bolder;\n}\n\n.bg-close {\n  display: block;\n  background: rgba(100, 100, 100, 0.5);\n  border-radius: 100px;\n  margin: 10px;\n}\n\n.legend-seat {\n  width: 32px;\n  height: 32px;\n  border-radius: 4px;\n  border: solid 1px #7e7e8c;\n  font-size: 10px;\n  font-weight: bold;\n  color: #4a4a4a;\n  margin: 5px;\n}\n\n.legend-txt {\n  font-size: 14px;\n  color: #4a4a4a;\n  margin: 5px;\n  text-align: center;\n  width: auto;\n}\n\n.opacity-filter {\n  opacity: 0.25;\n}\n\n.ion-toolbar {\n  background: #FFFFFF !important;\n}\n\n.setseatType {\n  padding: 6px 10px !important;\n  max-width: 175px;\n  color: #00498C;\n  /* font-family: Inter; */\n  font-size: 12px;\n  /* font-style: normal; */\n  font-weight: 500;\n  text-transform: capitalize;\n  text-align: center;\n}\n\n.setseatTypeExit {\n  padding: 6px 10px !important;\n  max-width: 175px;\n  color: #343434;\n  font-size: 12px;\n  font-weight: 500;\n  text-transform: capitalize;\n  text-align: center;\n}\n\n.themeone-seat-layout-text {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: #191966;\n}\n\n.themeone-seat-layout-text_2 {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: #000;\n}\n\n.shyamoli-themeone-seat-layout-text_2 {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: var(--placeholderColor);\n}\n\n.themeone-seat-segment {\n  width: -webkit-fill-available;\n}\n\n.themeone-btn-price-filter {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n\n.themeone-btn-price-filter.select {\n  background-color: #FFBD16 !important;\n  font-weight: bolder !important;\n  color: #333333 !important;\n}\n\n.themeone-btn-price-filter_2 {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n\n.themeone-btn-price-filter_2.select {\n  background-color: var(--materialUiColor) !important;\n  font-weight: bolder !important;\n  color: white !important;\n}\n\n.themeone-bottom {\n  position: fixed;\n  display: flex;\n  width: 100vw;\n  z-index: 10;\n  bottom: 0;\n  background: #191966;\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  border-top-left-radius: 20px;\n  border-top-right-radius: 20px;\n}\n\n.shyamoli-bottom {\n  background: var(--iconsAndButtonsColor) !important; /* Override for Shyamoli theme full section */\n}\n\n.shyamoli-bottom .themeone-select-pickup-btn {\n  /* White pill-style Continue button on orange bar */\n  --background-activated: #FFFFFF !important;\n  color: #0e0e0e !important; /* brand orange text */\n  border: none; /* no extra border */\n  height: 30px; /* consistent tap area */\n  font-size: 16px; /* readable */\n  font-family: \"Gilroy-Bold\";\n}\n\n.themeone-bottom_2 {\n  position: fixed;\n  display: flex;\n  width: 100vw;\n  height: 95px;\n  z-index: 10;\n  bottom: 0;\n  background: var(--bottomBarColor);\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  border-top-left-radius: 20px;\n  border-top-right-radius: 20px;\n}\n\n.themeone-seats {\n  width: 100%;\n  display: flex;\n  align-items: center;\n  justify-content: flex-start;\n  margin-bottom: 2px;\n}\n.themeone-seats .themeone-seat-lbl {\n  font-size: 12px;\n  color: #000000;\n  font-weight: bold;\n}\n.themeone-seats .themeone-seat-val {\n  margin: 0 0 0 5px;\n  font-size: 12px;\n  font-weight: bolder;\n  color: #000000;\n}\n\n.themeone-totalvalue {\n  font-size: 16px;\n  color: #fff;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n}\n\n.themeone-select-pickup-btn {\n  --background: #fff;\n  color: var(--primary) !important;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  font-size: 12px;\n  height: 30px;\n  width: 90px;\n}\n\n.themeone-viewbreakup {\n  color: #ffbd16;\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n}\n\n.shyamoli-viewbreakup {\n  color: #000000; /* Text color black */\n  font-size: 12px;\n  font-weight: 600;\n  cursor: pointer;\n  background-color: var(--iconsAndButtonsColor); /* Orange background */\n  padding: 2px 6px;\n  border-radius: 4px;\n  margin-left: -4px;\n}\n\n.shyamoli-viewbreakup:hover {\n  opacity: 0.8;\n}\n\n.default-theme-viewBreakup {\n  color: var(--iconsAndButtonsColor);\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bolder;\n}\n\n.default-theme-viewBreakup {\n  color: var(--iconsAndButtonsColor);\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bolder;\n}\n\n.theme-1-center .segment-button-checked {\n  --indicator-color: #191966 !important;\n  --indicator-color-checked: #191966 !important;\n  color: #191966 !important;\n}\n\n.theme-1-center_2 .segment-button-checked {\n  --indicator-color: var(--bottomBarColor) !important;\n  --indicator-color-checked: var(--bottomBarColor) !important;\n  color: var(--bottomBarColor) !important;\n}\n\n.theme-1-segmentLabel {\n  font-size: 14px;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  text-transform: capitalize;\n}\n\n.themeone-seat-slide {\n  margin: 25px auto;\n  height: auto;\n  border-radius: 4px;\n  background-color: #ffffff;\n}\n.themeone-seat-slide .seat-card-bg {\n  padding: 57px 0 16px;\n  border-radius: 4px;\n  border: solid 1px #dddddd;\n  background-color: #ffffff;\n  width: auto;\n  height: auto;\n  min-width: 70%;\n  padding-left: 16px;\n}\n\n.themeone-legend-seat {\n  width: 32px;\n  height: 32px;\n  border-radius: 0px;\n  border: solid 1px #7e7e8c;\n  font-size: 10px;\n  font-weight: bold;\n  color: #4a4a4a;\n  margin: 5px;\n}\n\n.themeone-legend-txt {\n  font-size: 14px;\n  color: #4a4a4a;\n  margin: 5px;\n  text-align: center;\n  width: 200px;\n}\n\n.seabird_fare {\n  color: #00904B !important;\n  font-size: 12px;\n  font-weight: 700;\n}\n\n.seabird_fare_row {\n  border: 1px solid #626262;\n  border-radius: 10px;\n  background: white;\n  padding: 10px 5px;\n  margin-bottom: 12px;\n}\n\n.seabirdPayContainer {\n  padding-bottom: 20px;\n}\n\n.seabird_seatNum {\n  font-size: 12px;\n  font-weight: 700;\n}\n\n.ourbus-scroll-container {\n  width: 100%;\n  overflow-x: auto;\n  display: block;\n  margin-top: 12px;\n}\n\n.ourbus-scroll-content {\n  display: flex;\n  flex-wrap: nowrap;\n  width: max-content;\n  margin-top: 15px;\n}\n\n.ourbustheme ion-row {\n  display: flex;\n  flex-wrap: nowrap;\n}\n\n.ourbus-seat-col {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  justify-content: center;\n  text-align: center;\n  margin-right: 10px;\n}\n\n.ourbus-legend-seat {\n  width: 25px;\n  height: 25px;\n  border-radius: 5px;\n  margin-bottom: 5px;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  border: 1px solid black;\n}\n\n.ourbus-legend-txt {\n  font-size: 12px;\n}\n\n.ourbus_btn {\n  height: 50px;\n  box-shadow: none;\n  --border-radius: 8px;\n  font-size: 18px;\n  font-weight: 700;\n  --background:var(--iconsAndButtonsColor);\n  --color:var(--primaryText);\n  --background-activated: var(--iconsAndButtonsColor) !important;\n}\n\n.ourbus-hd-ln {\n  display: flex;\n  align-items: center;\n  font-size: 12px;\n  color: #747474;\n  margin-top: 5px;\n  margin-left: 10px;\n}\n\n.ourbus-inline-icon {\n  width: 15px;\n  height: 15px;\n  margin: 0 5px;\n  vertical-align: middle;\n}\n\n.singleview_layout #mySlider {\n  width: 94% !important;\n}\n.singleview_layout #lower {\n  width: 57% !important;\n  margin: 25px 0px;\n}\n.singleview_layout #upper {\n  width: 57% !important;\n  margin: 25px 0px;\n}\n\n.lower_icon {\n  width: 32px;\n  height: 28px;\n  top: 23px;\n  filter: invert(46%) sepia(6%) saturate(12%) hue-rotate(324deg) brightness(98%) contrast(84%);\n}\n\n.upper_icon {\n  width: 32px;\n  height: 28px;\n  top: 23px;\n  filter: invert(46%) sepia(6%) saturate(12%) hue-rotate(324deg) brightness(98%) contrast(84%);\n  visibility: hidden;\n}\n\n.our-bus-svg-text {\n  position: absolute;\n  top: 60%;\n  left: 60%;\n  transform: translate(-50%, -50%);\n  width: 90%;\n  text-align: center;\n  white-space: normal;\n  word-wrap: break-word;\n  font-size: 10px;\n  color: #000;\n}\n\n.our-bus-svg-text-slepper {\n  position: absolute;\n  top: 60%;\n  left: 55%;\n  transform: translate(-50%, -50%);\n  width: 90%;\n  text-align: center;\n  white-space: normal;\n  word-wrap: break-word;\n  font-size: 10px;\n  color: #000;\n}\n\n.ourbustheme .horizontal {\n  transform: rotate(270deg);\n  margin-top: 0px;\n  margin-left: -20px;\n}\n.ourbustheme .horizontal .our-bus-svg-text {\n  transform: rotate(45deg);\n  margin-top: 0px;\n  margin-left: -12px;\n}\n\n.drawer-header {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  padding: 8px 0;\n}\n\n.pull-icon {\n  font-size: 24px;\n  color: #666; /* Adjust color as needed */\n}\n\n.seat_text {\n  text-transform: uppercase;\n  color: #747474;\n}\n\nion-segment-button {\n  --indicator-color: var(--iconsAndButtonsColor) !important;\n  --indicator-color-checked: transparent !important;\n}\n\n.seat_icons {\n  height: 30px;\n  padding: 4px 2px 0px 4px;\n  width: 32px;\n}\n\n.hide-scrollbar {\n  /* Hide scrollbar for IE, Edge and Firefox */\n  -ms-overflow-style: none; /* IE and Edge */\n  scrollbar-width: none; /* Firefox */\n  justify-content: flex-start !important;\n  padding-right: 30px; /* Extra margin on right for scroll area */\n}\n\n.hide-scrollbar::-webkit-scrollbar {\n  display: none;\n}\n\n.shyaoli-seat-layout-header {\n  box-shadow: none !important;\n  padding-top: var(--ion-safe-area-top, 0px);\n}\n.shyaoli-seat-layout-header .themeone-seat-layout-header .themeone-seat-layout-text_2 {\n  font-size: 18px;\n  font-style: normal;\n  font-weight: 700;\n  line-height: 26px;\n  color: #000;\n}\n.shyaoli-seat-layout-header .shyamoli-seat-segment .themeone-seat-segment {\n  width: -webkit-fill-available;\n}\n.shyaoli-seat-layout-header .shyamoli-seat-segment .theme-1-center_2 .segment-button-checked {\n  --indicator-color: var(--iconsAndButtonsColor) !important;\n  color: #333333 !important;\n  --indicator-color-checked: var(--iconsAndButtonsColor) !important;\n}\n.shyaoli-seat-layout-header .shyamoli-seat-segment .theme-1-center_2 .theme-1-segmentLabel {\n  font-size: 14px;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  text-transform: capitalize;\n}\n\n.shyamoli-seat-layout-content .themeone-btn-price-filter_2 {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n.shyamoli-seat-layout-content .themeone-btn-price-filter_2.select {\n  background-color: #000000 !important;\n  font-weight: bolder !important;\n  color: white !important;\n}\n\n.seat-select-footer {\n  align-items: center !important;\n  height: auto !important;\n}\n\n.themeone-btn-price-filter_2_shyamoli {\n  height: 24px;\n  width: auto;\n  min-width: 60px;\n  border-radius: 10px;\n  border: solid 1px #DFDFDF;\n  background-color: #ffffff;\n  font-size: 12px;\n  text-align: center;\n  margin: 18px 5px 0;\n  color: #191966;\n  padding: 5px 5px;\n  font-family: Roboto;\n  font-size: 12px;\n  font-style: normal;\n  font-weight: 600;\n  line-height: 22px; /* 183.333% */\n}\n\n.themeone-btn-price-filter_2_shyamoli.select {\n  background-color: #000000 !important;\n  font-weight: bolder !important;\n  color: white !important;\n}"],
   encapsulation: 2
 });
+
+/***/ },
+
+/***/ 47402
+/*!********************************************************!*\
+  !*** ./src/app/services/firebase-analytics.service.ts ***!
+  \********************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   FirebaseAnalyticsService: () => (/* binding */ FirebaseAnalyticsService)
+/* harmony export */ });
+/* harmony import */ var _Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 10467);
+/* harmony import */ var _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @capacitor-community/firebase-analytics */ 4970);
+/* harmony import */ var src_environments_environment__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! src/environments/environment */ 45312);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./common-storage */ 96970);
+/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @ionic/angular */ 70600);
+/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./appdata */ 40172);
+/* harmony import */ var _util_provider__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./util-provider */ 81101);
+
+var _FirebaseAnalyticsService;
+
+
+
+
+
+
+
+class FirebaseAnalyticsService {
+  constructor(commonStorage, platform, appdata, util) {
+    this.commonStorage = commonStorage;
+    this.platform = platform;
+    this.appdata = appdata;
+    this.util = util;
+    this.isInitialized = false;
+    this.initializationPromise = null;
+    const localData = this.commonStorage.localGet('metaData');
+    this.operatorName = localData ? localData.operatorName : null;
+    // Initialize Firebase Analytics
+    this.initializationPromise = this.initializeAnalytics(localData);
+    this.generateNewSessionId();
+  }
+  initializeAnalytics(localData) {
+    var _this = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      let firebaseInitOptions;
+      if (localData && localData.msiteFolder == 'cbustheme') {
+        firebaseInitOptions = src_environments_environment__WEBPACK_IMPORTED_MODULE_2__.environment.c_firebaseConfig;
+      } else {
+        firebaseInitOptions = src_environments_environment__WEBPACK_IMPORTED_MODULE_2__.environment.firebaseConfig;
+      }
+      try {
+        if (_this.appdata.isANDROID) {
+          // For Android, Firebase is auto-initialized via google-services.json
+          // No need to call initializeFirebase()
+          _this.isInitialized = true;
+          console.log('Firebase Analytics initialized successfully for Android');
+        } else if (_this.appdata.isIOS) {
+          // For iOS, Firebase is auto-initialized via GoogleService-Info.plist
+          // The native Firebase SDK is already loaded, just mark as initialized
+          _this.isInitialized = true;
+          console.log('Firebase Analytics initialized successfully for iOS');
+        } else {
+          // For Web, use initializeFirebase
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.initializeFirebase(firebaseInitOptions);
+          _this.isInitialized = true;
+          console.log('Firebase Analytics initialized successfully for Web');
+        }
+      } catch (error) {
+        console.error('Error initializing Firebase Analytics:', error);
+        _this.isInitialized = false;
+      }
+    })();
+  }
+  // Log custom event
+  logCustomEvent(eventName, params) {
+    var _this2 = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      try {
+        // Wait for initialization to complete
+        if (_this2.initializationPromise) {
+          yield _this2.initializationPromise;
+        }
+        if (!_this2.isInitialized) {
+          console.warn('Firebase Analytics is not initialized. Cannot log event:', eventName);
+          return;
+        }
+        if (_this2.operatorName) {
+          params['OPERATOR_NAME'] = _this2.operatorName;
+        }
+        params['op_custom_session_id'] = _this2.session_id;
+        if (_this2.appdata.isIOS) {
+          // Log event on native iOS platforms
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.logEvent({
+            name: eventName,
+            params
+          });
+          console.log(`Event "${eventName}" logged successfully on iOS`);
+        } else if (_this2.appdata.isANDROID) {
+          // Log event on native Android platforms
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.logEvent({
+            name: eventName,
+            params
+          });
+          console.log(`Event "${eventName}" logged successfully on Android with params:`, params);
+        } else if (_this2.appdata.isWEBAPP) {
+          // Log event on web
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.logEvent({
+            name: eventName,
+            params
+          });
+          console.log(`Event "${eventName}" logged successfully on Web`);
+        }
+      } catch (error) {
+        console.error(`Error logging custom event "${eventName}":`, error);
+      }
+    })();
+  }
+  // Check if Firebase Analytics is initialized
+  isAnalyticsReady() {
+    var _this3 = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      if (_this3.initializationPromise) {
+        yield _this3.initializationPromise;
+      }
+      return _this3.isInitialized;
+    })();
+  }
+  // Method to manually initialize if needed
+  ensureInitialized() {
+    var _this4 = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      if (_this4.initializationPromise) {
+        yield _this4.initializationPromise;
+      }
+      if (!_this4.isInitialized) {
+        console.warn('Firebase Analytics initialization failed or is not complete');
+      }
+    })();
+  }
+  generateNewSessionId() {
+    if (this.sessionInterval) {
+      clearInterval(this.sessionInterval);
+    }
+    this.session_id = this.util.generateSid();
+    this.sessionInterval = setInterval(() => {
+      this.generateNewSessionId();
+    }, 30 * 60 * 1000);
+  }
+}
+_FirebaseAnalyticsService = FirebaseAnalyticsService;
+_FirebaseAnalyticsService.ɵfac = function FirebaseAnalyticsService_Factory(__ngFactoryType__) {
+  return new (__ngFactoryType__ || _FirebaseAnalyticsService)(_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_4__.CommonStorage), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_5__.Platform), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_6__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_util_provider__WEBPACK_IMPORTED_MODULE_7__.UtilProvider));
+};
+_FirebaseAnalyticsService.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineInjectable"]({
+  token: _FirebaseAnalyticsService,
+  factory: _FirebaseAnalyticsService.ɵfac,
+  providedIn: 'root'
+});
+
+/***/ },
+
+/***/ 45312
+/*!*****************************************!*\
+  !*** ./src/environments/environment.ts ***!
+  \*****************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   environment: () => (/* binding */ environment)
+/* harmony export */ });
+const environment = {
+  production: true,
+  c_firebaseConfig: {
+    apiKey: "AIzaSyCGL9kGMW80ARug7-1-m0zHX0q4N6EMmNg",
+    authDomain: "pc-api-5560718033266272099-659.firebaseapp.com",
+    projectId: "pc-api-5560718033266272099-659",
+    storageBucket: "pc-api-5560718033266272099-659.firebasestorage.app",
+    messagingSenderId: "276783339554",
+    appId: "1:276783339554:web:a3d1878b9e2601740f927b",
+    measurementId: "G-8PFZ6HYLEM"
+  },
+  firebaseConfig: {
+    apiKey: "AIzaSyADe1YXngQ8NPrMkDyy1UBtOH1XqhqMsgA",
+    authDomain: "customer-app---mweb.firebaseapp.com",
+    projectId: "customer-app---mweb",
+    storageBucket: "customer-app---mweb.firebasestorage.app",
+    messagingSenderId: "697968204843",
+    appId: "1:697968204843:web:2acfadff1e6821c0eede6e",
+    measurementId: "G-ZFC9S0PR6W"
+  }
+};
 
 /***/ },
 

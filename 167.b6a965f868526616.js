@@ -1,6 +1,40 @@
 "use strict";
 (self["webpackChunkapp"] = self["webpackChunkapp"] || []).push([[167],{
 
+/***/ 17500
+/*!**************************************************************************************!*\
+  !*** ./node_modules/@capacitor-community/firebase-analytics/dist/esm/definitions.js ***!
+  \**************************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+
+//# sourceMappingURL=definitions.js.map
+
+/***/ },
+
+/***/ 4970
+/*!********************************************************************************!*\
+  !*** ./node_modules/@capacitor-community/firebase-analytics/dist/esm/index.js ***!
+  \********************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   FirebaseAnalytics: () => (/* binding */ FirebaseAnalytics)
+/* harmony export */ });
+/* harmony import */ var _capacitor_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @capacitor/core */ 15083);
+/* harmony import */ var _definitions__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./definitions */ 17500);
+
+const FirebaseAnalytics = (0,_capacitor_core__WEBPACK_IMPORTED_MODULE_0__.registerPlugin)("FirebaseAnalytics", {
+  web: () => __webpack_require__.e(/*! import() */ 4496).then(__webpack_require__.bind(__webpack_require__, /*! ./web */ 24496)).then(m => new m.FirebaseAnalyticsWeb())
+});
+
+
+//# sourceMappingURL=index.js.map
+
+/***/ },
+
 /***/ 89442
 /*!****************************************************************************!*\
   !*** ./src/app/add-existing-passenger/add-existing-passenger.component.ts ***!
@@ -7317,7 +7351,7 @@ class PassengerDetailsPage {
           this.showError("Child age should be less or equal to 11 years in seat number " + valid.value.seat_number);
           return false;
         }
-        if (this.locale.passenger_details_config['Age'] == 'Mandatory' && valid.value.age == '') {
+        if (this.locale.passenger_details_config['Age'] == 'Mandatory' && !valid.value.age) {
           this.util.showToast("Enter age in seat number " + valid.value.seat_number);
           return false;
         }
@@ -8244,6 +8278,201 @@ _PassengerDetailsPage.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODUL
   dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_28__.NgClass, _angular_common__WEBPACK_IMPORTED_MODULE_28__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_28__.NgIf, _angular_common__WEBPACK_IMPORTED_MODULE_28__.NgStyle, _angular_forms__WEBPACK_IMPORTED_MODULE_1__["ɵNgNoValidate"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatus, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgControlStatusGroup, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.RequiredValidator, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.MaxLengthValidator, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.PatternValidator, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgModel, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.NgForm, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonButton, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonButtons, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonCard, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonCheckbox, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonCol, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonContent, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonFooter, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonGrid, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonHeader, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonIcon, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonInput, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonItem, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonLabel, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonRadio, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonRadioGroup, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonRow, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonSegment, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonSegmentButton, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonSelect, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonSelectOption, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonTitle, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonToggle, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonToolbar, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.BooleanValueAccessor, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.NumericValueAccessor, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.SelectValueAccessor, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.TextValueAccessor, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonBackButton, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonMinValidator, _ionic_angular__WEBPACK_IMPORTED_MODULE_15__.IonMaxValidator, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormGroupDirective, _angular_forms__WEBPACK_IMPORTED_MODULE_1__.FormControlName],
   styles: ["@charset \"UTF-8\";\n.head[_ngcontent-%COMP%] {\n  padding: 0;\n  margin: 0;\n}\n\n.theme1-bg-content[_ngcontent-%COMP%] {\n  --background: #ffffff;\n}\n\n.bg-content[_ngcontent-%COMP%] {\n  --background: #e4e5e6;\n}\n\n.seaBirdbg-content[_ngcontent-%COMP%] {\n  --background: #F1F7FA;\n}\n.seaBirdbg-content[_ngcontent-%COMP%]   .ion-invalid[_ngcontent-%COMP%] {\n  --highlight-background: transparent !important;\n  background-color: transparent !important;\n}\n.seaBirdbg-content[_ngcontent-%COMP%]   .item-interactive.ion-valid[_ngcontent-%COMP%] {\n  --highlight-background: #a2a2a2;\n}\n\n.card-1[_ngcontent-%COMP%] {\n  padding: 16px 12px;\n  margin: 0;\n  box-shadow: rgba(0, 0, 0, 0) 0 0 0 0px, rgba(0, 0, 0, 0) 0 0 0 0, rgba(0, 0, 0, 0) 0 0 0 0;\n  border-radius: 0;\n}\n\n.seaBird-card-1[_ngcontent-%COMP%] {\n  padding: 16px 12px;\n  margin: 0;\n  box-shadow: rgba(0, 0, 0, 0) 0 0 0 0px, rgba(0, 0, 0, 0) 0 0 0 0, rgba(0, 0, 0, 0) 0 0 0 0;\n  border-radius: 0;\n}\n\n.cbus_card-1[_ngcontent-%COMP%] {\n  padding: 16px 22px;\n  margin: 0;\n  box-shadow: rgba(0, 0, 0, 0) 0 0 0 0px, rgba(0, 0, 0, 0) 0 0 0 0, rgba(0, 0, 0, 0) 0 0 0 0;\n  border-radius: 0;\n  background: #fff;\n}\n\n.txt-c1[_ngcontent-%COMP%] {\n  font-size: 16px;\n  font-weight: bold;\n  text-align: right;\n  color: #3e3e52;\n}\n\n.pos[_ngcontent-%COMP%] {\n  position: absolute;\n  right: 12px;\n}\n\n.cbus_pos[_ngcontent-%COMP%] {\n  position: absolute;\n  right: 19px;\n  align-items: center;\n}\n\n.mr-md[_ngcontent-%COMP%] {\n  margin: 0 5px;\n}\n\n.mr-tp-2[_ngcontent-%COMP%] {\n  margin-top: 2px;\n}\n\n.mr-tp-16[_ngcontent-%COMP%] {\n  margin-top: 16px;\n}\n\n.Contact-details[_ngcontent-%COMP%] {\n  font-size: 14px;\n  font-weight: bold;\n  color: var(--sectionHeaderTextColor);\n  margin-bottom: 6px;\n}\n\n.Contact-details-title[_ngcontent-%COMP%] {\n  font-size: 14px;\n  font-weight: bold;\n  color: var(--primaryText);\n  margin-bottom: 6px;\n}\n\n.seatscolor[_ngcontent-%COMP%] {\n  font-weight: bold;\n  color: var(--sectionHeaderTextColor);\n}\n\n.addexisting[_ngcontent-%COMP%] {\n  font-weight: bold;\n  font-size: 12px;\n  margin-top: 3px;\n  color: var(--sectionHeaderTextColor);\n}\n\n.hd-txt-2[_ngcontent-%COMP%] {\n  font-size: 12px;\n  color: #7e7e8c;\n}\n\n.img-icn[_ngcontent-%COMP%] {\n  height: 32px;\n  width: 32px;\n}\n\n.routes-footer[_ngcontent-%COMP%] {\n  width: 100%;\n  display: inline-block;\n  position: fixed;\n  bottom: 0px;\n  margin: 0px;\n  z-index: 99999;\n}\n\n.routes-footer[_ngcontent-%COMP%]   ion-button[_ngcontent-%COMP%] {\n  font-weight: bolder;\n  font-size: 12px;\n  align-items: center;\n  justify-content: center;\n  height: 45px;\n}\n\n.routes-footer[_ngcontent-%COMP%]   .button1[_ngcontent-%COMP%] {\n  --background:var(--iconsAndButtonsColor);\n}\n\n.routes-footer[_ngcontent-%COMP%]   .button2[_ngcontent-%COMP%] {\n  --background:#3e3e52;\n}\n\n.pay-txt-1[_ngcontent-%COMP%] {\n  font-size: 13px;\n  font-weight: bolder;\n}\n\n.pay-txt-2[_ngcontent-%COMP%] {\n  font-size: 8px;\n}\n\n.mr-bt-34[_ngcontent-%COMP%] {\n  margin-bottom: 34px;\n}\n\n.mr-bt-16[_ngcontent-%COMP%] {\n  margin-bottom: 16px;\n  margin-top: 16px;\n}\n\n.mr-15[_ngcontent-%COMP%] {\n  margin: 40px;\n}\n\n.chk-pos[_ngcontent-%COMP%] {\n  position: absolute;\n  top: 33%;\n}\n\n.txt-lbl[_ngcontent-%COMP%] {\n  font-family: NotoSans;\n  font-size: 14px;\n  font-weight: normal;\n  color: #3e3e52 !important;\n}\n\n.txt-input[_ngcontent-%COMP%] {\n  font-family: NotoSans;\n  font-size: 16px;\n  font-weight: normal;\n}\n\n.seg-btn[_ngcontent-%COMP%] {\n  width: 196px;\n  margin: 16px 0 0;\n  border-radius: 4px;\n  background-color: #eaeaea;\n}\n.seg-btn[_ngcontent-%COMP%]   ion-segment[_ngcontent-%COMP%] {\n  height: 24px;\n  border: 1px solid #eaeaea;\n  border-radius: 4px;\n}\n.seg-btn[_ngcontent-%COMP%]   ion-segment-button[_ngcontent-%COMP%] {\n  font-size: 12px;\n  font-weight: bold;\n  color: #9b9b9b;\n  min-height: 0px;\n  text-transform: capitalize;\n}\n.seg-btn[_ngcontent-%COMP%]   ion-segment-button.segment-button-checked[_ngcontent-%COMP%] {\n  color: var(--primaryText);\n  background-color: var(--iconsAndButtonsColor);\n  font-weight: bolder;\n}\n\nion-input[_ngcontent-%COMP%] {\n  font-family: NotoSans;\n}\n\n.businessTravelclick[_ngcontent-%COMP%] {\n  margin-bottom: 16px;\n  margin-top: 16px;\n}\n\n.bottom[_ngcontent-%COMP%] {\n  position: fixed;\n  display: flex;\n  width: 100vw;\n  height: 54px;\n  z-index: 10;\n  bottom: 0;\n  background: #ffffff;\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  box-shadow: 5px 10px 10px 10px #888888;\n}\n.bottom[_ngcontent-%COMP%]   .label[_ngcontent-%COMP%] {\n  display: block;\n  margin-bottom: 3px;\n}\n.bottom[_ngcontent-%COMP%]   .seats[_ngcontent-%COMP%] {\n  width: 65%;\n  display: flex;\n  width: 100%;\n  display: flex;\n  flex-direction: column;\n  align-items: flex-start;\n}\n.bottom[_ngcontent-%COMP%]   .seats[_ngcontent-%COMP%]   .seat-lbl[_ngcontent-%COMP%] {\n  font-size: 20px;\n  font-weight: bold;\n  display: block;\n  color: var(--iconsAndButtonsColor);\n  padding-left: 10px;\n}\n.bottom[_ngcontent-%COMP%]   .seats[_ngcontent-%COMP%]   .seat-val[_ngcontent-%COMP%] {\n  margin: 0 0 0 10px;\n  font-size: 11px;\n  font-weight: bolder;\n  color: #4a4a4a;\n}\n.bottom[_ngcontent-%COMP%]   .seabirdExl[_ngcontent-%COMP%] {\n  margin: 0 0 0 12px;\n  font-size: 13px;\n  font-weight: bolder;\n  color: #4a4a4a;\n}\n.bottom[_ngcontent-%COMP%]   .pay[_ngcontent-%COMP%] {\n  width: 35%;\n  height: 100%;\n  border: 1px solid var(--iconsAndButtonsColor);\n  background-color: var(--iconsAndButtonsColor);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--viewBgColor);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n}\n\n.seabirdAmount[_ngcontent-%COMP%] {\n  font-size: 15px;\n  font-weight: bold;\n  display: block;\n  color: var(--bottomBarColor);\n  text-align: end;\n  padding-left: 10px;\n}\n\n.seabirdPay[_ngcontent-%COMP%] {\n  width: 97%;\n  height: 7%;\n  border: 1px solid var(--iconsAndButtonsColor);\n  background-color: var(--iconsAndButtonsColor);\n  font-size: 13px;\n  font-weight: bolder;\n  color: var(--primaryText);\n  border-radius: 26px;\n  margin-left: 7px;\n  position: fixed;\n  bottom: 10px;\n}\n\n.gender[_ngcontent-%COMP%] {\n  color: red;\n  opacity: 1 !important;\n}\n\n.gstDiv[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n}\n\n.whole[_ngcontent-%COMP%] {\n  position: fixed;\n  z-index: 50;\n  width: 100%;\n  height: 100%;\n  background: rgba(255, 255, 255, 0.6);\n}\n\n.legend-box[_ngcontent-%COMP%] {\n  border-radius: 2px;\n  box-shadow: 0 11px 15px -7px rgba(0, 0, 0, 0.2), 0 9px 46px 8px rgba(0, 0, 0, 0.12), 0 24px 38px 3px rgba(0, 0, 0, 0.14);\n  background-color: #ffffff !important;\n  opacity: 1 !important;\n  padding: 18px 16px;\n  width: 280px;\n  height: auto;\n}\n\n.gstMsg[_ngcontent-%COMP%] {\n  font-size: 12px;\n  color: #4a4a4a;\n  font-weight: 400;\n}\n\n.themeone-head[_ngcontent-%COMP%] {\n  padding: 0;\n  margin: 0;\n  font-size: 18px;\n  font-weight: 700;\n  line-height: 26px;\n  letter-spacing: 0em;\n  text-align: center;\n}\n\n.themeone-bg-cl[_ngcontent-%COMP%] {\n  color: #ffffff !important;\n  --background: white;\n  -webkit-text-fill-color: #333333 !important;\n}\n\n.themeone-bg-cl[_ngcontent-%COMP%] {\n  color: var(--placeholderColor) !important;\n  --background: var(--homeBgColor) !important;\n  -webkit-text-fill-color: var(--placeholderColor) !important;\n}\n\n.themeone-hd-txt-2[_ngcontent-%COMP%] {\n  font-size: 14px;\n  color: #5F5F5F;\n}\n\n.themeone-seatcolor[_ngcontent-%COMP%] {\n  font-size: 14px;\n  color: #333333;\n  margin: 1px 0px 0px 7px;\n}\n\n.item-native[_ngcontent-%COMP%] {\n  border: 0px;\n}\n\n.themeone-ion-item[_ngcontent-%COMP%] {\n  --inner-border-width: 0;\n  border-bottom: 1px solid #F1F2F4;\n  border-radius: 0px;\n  --border-width: 0px;\n  margin: 5px 0px 5px 0px;\n  color: #333333;\n  --padding-start: 0px;\n  --background: #fff;\n}\n\n.select-icon[_ngcontent-%COMP%] {\n  opacity: 0.8 !important;\n}\n\n.themeone-check-item[_ngcontent-%COMP%] {\n  margin: 10px 0px;\n  --inner-border-width: 0;\n  --padding-start: 0px;\n}\n\n.themeone-checkbox[_ngcontent-%COMP%] {\n  --border-radius: 0;\n  --background-checked: #191966;\n  height: 20px;\n  width: 20px;\n  --border-color: #2C3E50;\n  margin: 0px 16px 0px 0px;\n  --border-color-checked:#191966;\n  --checkbox-background-checked: #191966 !important;\n}\n\n.themeone-checkbox_2[_ngcontent-%COMP%] {\n  --border-radius: 0;\n  --background-checked: var(--bottomBarColor) !important;\n  height: 20px;\n  width: 20px;\n  --border-color: var(--bottomBarColor);\n  margin: 0px 16px 0px 0px;\n  --border-color-checked: var(--bottomBarColor) !important;\n  --checkbox-background-checked: var(--bottomBarColor) !important;\n}\n\n.themeone-passenger-txt[_ngcontent-%COMP%] {\n  font-size: 16px;\n  color: #333333;\n  font-weight: 700;\n}\n\n.themeone-bottom[_ngcontent-%COMP%] {\n  position: fixed;\n  display: flex;\n  width: 100%;\n  height: 95px;\n  z-index: 10;\n  bottom: 0;\n  background: #191966;\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  border-top-left-radius: 20px;\n  border-top-right-radius: 20px;\n}\n\n.themeone-bottom_2[_ngcontent-%COMP%] {\n  position: fixed;\n  display: flex;\n  width: 100%;\n  height: 95px;\n  z-index: 10;\n  bottom: 0;\n  background: var(--bottomBarColor);\n  font-size: 13px;\n  transition: all linear 0.24s;\n  flex-direction: row;\n  border-top-left-radius: 20px;\n  border-top-right-radius: 20px;\n}\n\n.themeone-totalvalue[_ngcontent-%COMP%] {\n  font-size: 16px;\n  color: #FFFFFF;\n  font-family: \"NotoSans\";\n  font-weight: 700;\n}\n\n.cbus-select-pickup-btn[_ngcontent-%COMP%] {\n  --background: var(--iconsAndButtonsColor) !important;\n  color: #191966;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  font-size: 16px;\n  height: 38px;\n}\n\n.themeone-select-pickup-btn[_ngcontent-%COMP%] {\n  --background: var(--iconsAndButtonsColor) !important;\n  --background-activated: var(--iconsAndButtonsColor);\n  color: var(--primaryText) !important;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n  font-size: 16px;\n  height: 38px;\n}\n\n.themeone-viewbreakup[_ngcontent-%COMP%] {\n  color: #FFBD16;\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bold;\n}\n\n.default-theme-viewBreakup[_ngcontent-%COMP%] {\n  color: var(--iconsAndButtonsColor);\n  font-size: 12px;\n  font-family: \"NotoSans\";\n  font-weight: bolder;\n  margin-left: 5px;\n}\n\n.themeonetoggle[_ngcontent-%COMP%] {\n  --background: #ffffff;\n  --background-checked: #ffffff;\n  --border-radius: 16px;\n  --handle-background: grey;\n  --handle-background-checked: #191966;\n  --handle-border-radius: 25.5px;\n  --handle-box-shadow: 0 3px 12px rgba(0, 0, 0, 0.16), 0 3px 1px rgba(0, 0, 0, 0.1);\n  --handle-height: 20px;\n  --handle-max-height: calc(100% - (var(--handle-spacing) * 2));\n  --handle-width: 18px;\n  --handle-spacing: 7px;\n  --handle-transition: transform 300ms, width 120ms ease-in-out 80ms, left 110ms ease-in-out 80ms, right 110ms ease-in-out 80ms;\n  width: 48px;\n  height: 24px;\n  contain: strict;\n  overflow: hidden;\n  border: 2px solid grey;\n  border-radius: 15px;\n  --track-background-checked:\t#ffffff: ;\n}\n\n.themeone-cbus[_ngcontent-%COMP%]   .toggle-checked[_ngcontent-%COMP%] {\n  border: 2px solid #191966 !important;\n}\n\nion-input[_ngcontent-%COMP%] {\n  font-size: 14px;\n}\n\nion-select[_ngcontent-%COMP%] {\n  font-size: 14px;\n}\n\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   ion-select[_ngcontent-%COMP%]::part(placeholder) {\n  opacity: 0.5;\n  min-width: 60px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   ion-select[_ngcontent-%COMP%]::part(text) {\n  min-width: 60px;\n}\n\n.ourbustheme[_ngcontent-%COMP%]   .head[_ngcontent-%COMP%] {\n  font-size: 18px;\n  font-weight: 700;\n  color: var(--placeholderColor);\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_ori_dest[_ngcontent-%COMP%] {\n  font-size: 18px;\n  font-weight: 700;\n  color: #747474;\n}\n.ourbustheme[_ngcontent-%COMP%]   .labelState[_ngcontent-%COMP%] {\n  background-color: #ffffff !important;\n  opacity: 1.6 !important;\n}\n.ourbustheme[_ngcontent-%COMP%]   .time-info[_ngcontent-%COMP%] {\n  padding-top: 5px;\n  display: flex;\n  justify-content: space-between;\n}\n.ourbustheme[_ngcontent-%COMP%]   .time-text[_ngcontent-%COMP%] {\n  font-size: 18px;\n  font-weight: 700;\n  color: #2D2D2D;\n}\n.ourbustheme[_ngcontent-%COMP%]   .date[_ngcontent-%COMP%] {\n  font-size: 14px;\n  font-weight: 300;\n  color: #747474;\n  margin: 0px;\n}\n.ourbustheme[_ngcontent-%COMP%]   .duration[_ngcontent-%COMP%] {\n  font-size: 12px;\n  font-weight: 300;\n  color: #747474;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_duration_time[_ngcontent-%COMP%] {\n  text-align: center;\n  margin: 0px;\n  font-size: 12px;\n  border-bottom: 1px dashed #9D9D9D;\n  padding: 4px;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_pass_head[_ngcontent-%COMP%] {\n  margin-top: auto;\n  margin-bottom: auto;\n  font-size: 16px;\n  font-weight: 700;\n  color: var(--iconsAndButtonsColor);\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_passList[_ngcontent-%COMP%] {\n  font-size: 14px;\n  font-weight: 700;\n  color: #747474;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_segment[_ngcontent-%COMP%] {\n  height: 44px;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_gender[_ngcontent-%COMP%] {\n  color: grey;\n}\n.ourbustheme[_ngcontent-%COMP%]   .segment-button-disabled[_ngcontent-%COMP%] {\n  opacity: 0.9 !important;\n}\n.ourbustheme[_ngcontent-%COMP%]   .segment-button-checked[_ngcontent-%COMP%] {\n  background: var(--iconsAndButtonsColor) !important;\n  --indicator-color-checked: var(--iconsAndButtonsColor) !important;\n  color: var(--primaryText);\n  font-size: 14px;\n  font-weight: 500;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbusCheckbux[_ngcontent-%COMP%] {\n  width: 18px;\n  height: 18px;\n  --background-checked:var(--sectionHeaderTextColor);\n  --border-color-checked:var(--sectionHeaderTextColor);\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbusWhtsappText[_ngcontent-%COMP%] {\n  font-size: 14px;\n  font-weight: 300;\n  color: #747474;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_order_details[_ngcontent-%COMP%] {\n  font-size: 16px;\n  font-weight: 500;\n  color: #2d2d2d;\n  margin-left: 4px;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_rowBg[_ngcontent-%COMP%] {\n  background-color: #EAF2FF;\n  padding: 8px;\n  display: flex;\n  align-items: center;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_farebreakup_curr[_ngcontent-%COMP%] {\n  color: #2D2D2D;\n  font-size: 14px;\n  font-weight: 300;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_amount_payble[_ngcontent-%COMP%] {\n  font-size: 16px;\n  font-weight: 300;\n  color: #2d2d2d;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_amount_paybl_amount[_ngcontent-%COMP%] {\n  font-size: 16px;\n  font-weight: 500;\n  color: #2d2d2d;\n}\n.ourbustheme[_ngcontent-%COMP%]   .oubus_checkbox[_ngcontent-%COMP%] {\n  --background-checked:var(--sectionHeaderTextColor);\n  --border-color-checked:var(--sectionHeaderTextColor);\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_toggle[_ngcontent-%COMP%] {\n  --background-checked:var(--sectionHeaderTextColor);\n  --border-color-checked:var(--sectionHeaderTextColor);\n  --track-background-checked:var(--sectionHeaderTextColor);\n  padding-right: 0px;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_item[_ngcontent-%COMP%] {\n  --padding-start: 5px;\n}\n.ourbustheme[_ngcontent-%COMP%]   .gst_card[_ngcontent-%COMP%] {\n  padding: 0px 5px;\n}\n.ourbustheme[_ngcontent-%COMP%]   .ourbus_info_icon[_ngcontent-%COMP%] {\n  font-size: 20px;\n  margin-left: 5px;\n  color: #2D2D2D;\n  margin-top: 2px;\n}\n\n.SeaBird_pass[_ngcontent-%COMP%] {\n  color: var(--homaPageHeadingTextColor);\n  padding: 0;\n  margin: 0;\n  font-size: 16px;\n  font-weight: 700;\n  line-height: 26px;\n  letter-spacing: 0em;\n}\n\n.SeaBird_sub[_ngcontent-%COMP%] {\n  font-size: 10px;\n  color: var(--homaPageHeadingTextColor);\n  padding: 0;\n  margin: 0;\n}\n\n.SeaBird_check[_ngcontent-%COMP%] {\n  --ion-color-primary: #3c3e52;\n}\n\nion-select.SeaBird_code[_ngcontent-%COMP%]::part(text) {\n  min-width: unset !important;\n}\n\n.styled-hr[_ngcontent-%COMP%] {\n  border: none;\n  background-color: #a2a2a2;\n  margin-left: 24px;\n  margin-right: 18px;\n}\n\n.ourbus-checkbox[_ngcontent-%COMP%] {\n  margin: -11px 15px -12px -13px;\n  --border-radius: 0px;\n  --size: 22px;\n  --checkbox-background-checked:var(--border-color-checked) !important;\n}\n\n.custom-select[_ngcontent-%COMP%]   ion-icon.select-icon[_ngcontent-%COMP%] {\n  display: none !important; \n\n}\n\n.custom-select[_ngcontent-%COMP%]::part(icon) {\n  display: none !important; \n\n}\n\nion-select[_ngcontent-%COMP%]::part(icon), \nion-select[_ngcontent-%COMP%]::deep(.select-icon) {\n  display: none !important; \n\n}\n\nion-select[_ngcontent-%COMP%]   .select-icon[aria-hidden=false][_ngcontent-%COMP%] {\n  display: none !important;\n}\n\nion-select[_ngcontent-%COMP%]   .select-icon[_ngcontent-%COMP%] {\n  display: none !important; \n\n}\n\n.selectedFlag[_ngcontent-%COMP%] {\n  margin: 12px 0px 0px 0px !important;\n  max-height: max-content;\n}\n\n.selectedFlag_New[_ngcontent-%COMP%] {\n  margin: 12px 0px 0px 0px !important;\n  padding-top: 6px !important;\n  max-height: max-content;\n  margin: 11px 0px 0px 1px !important;\n  border: 1px solid #c2c2c2;\n  border-radius: 4px;\n}\n\n.selectIcon[_ngcontent-%COMP%] {\n  position: absolute;\n  right: 10px;\n  top: 50%;\n  transform: translateY(-50%);\n  pointer-events: none;\n}\n\n.custom-popover[_ngcontent-%COMP%] {\n  --width: 300px !important; \n\n}\n\n.ourbus_custom_input[_ngcontent-%COMP%] {\n  --padding-start: 0px;\n  --inner-padding-end: 0px;\n}\n\nion-select.force-left-padding[_ngcontent-%COMP%]::part(text) {\n  padding-left: 20px !important;\n}\n\n.card-type-label[_ngcontent-%COMP%] {\n  white-space: nowrap;\n  margin-right: 5px;\n}\n\nion-toggle.seabird-toggle[_ngcontent-%COMP%] {\n  --handle-background: white;\n  --handle-background-checked: var(--sectionHeaderTextColor);\n  --track-background: var(--ion-color-light-shade);\n  --track-background-checked: var(--ion-color-light-shade);\n}\n\nion-toggle.default-toggle[_ngcontent-%COMP%] {\n  --handle-background: white;\n  --handle-background-checked: var(--primary);\n  --track-background: var(--ion-color-light-shade);\n  --track-background-checked: var(--ion-color-light-shade);\n}\n\n.arrowIconStyle[_ngcontent-%COMP%] {\n  position: absolute;\n  right: 5px;\n  top: 50%;\n  transform: translateY(-50%);\n  pointer-events: none;\n  z-index: 1;\n}\n\n.concession-select-item[_ngcontent-%COMP%] {\n  border: 1px solid #bab2b2;\n  border-radius: 8px;\n  --background: white;\n  --padding-start: 12px;\n  --padding-end: 12px;\n  margin: 8px 0;\n}\n.concession-select-item.item-has-focus[_ngcontent-%COMP%] {\n  border-color: var(--ion-color-primary);\n}\n\n.shyamolitheme-bg-content[_ngcontent-%COMP%] {\n  \n\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .card-1[_ngcontent-%COMP%] {\n  border: 1px solid #D9D9D9;\n  margin: 12px;\n  border-radius: 5px;\n  box-shadow: none;\n  padding: 12px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .Contact-details[_ngcontent-%COMP%] {\n  font-size: 16px;\n  font-weight: bold;\n  color: var(--sectionHeaderTextColor);\n  margin-bottom: 3px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .hd-txt-2[_ngcontent-%COMP%] {\n  color: #969696;\n  font-size: 13px;\n  margin: 2px 0px 0px 0px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .mobile-item[_ngcontent-%COMP%] {\n  --inner-padding-end: 0;\n  --inner-padding-start: 0;\n  --padding-start: 0;\n  --background: transparent;\n  margin-bottom: 10px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .subheading[_ngcontent-%COMP%] {\n  margin: 10px 0px 0px 0px;\n  color: #626262;\n  font-size: 16px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .mobile-input-container[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  margin-top: 3px;\n  width: 100%;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .country-code-box[_ngcontent-%COMP%] {\n  background: #f1f1f1;\n  border-radius: 8px;\n  padding: 15px 12px;\n  font-weight: 500;\n  color: #333;\n  font-size: 14px;\n  min-width: 60px;\n  text-align: center;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .country-code-select[_ngcontent-%COMP%] {\n  background: #f1f1f1;\n  border-radius: 8px;\n  font-size: 14px;\n  height: 42px;\n  min-width: 60px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .mobile-input[_ngcontent-%COMP%] {\n  border: 1px solid #ddd;\n  border-radius: 8px;\n  height: 48px; \n\n  font-size: 15px;\n  color: #333;\n  background: #fff;\n  padding-left: 14px; \n\n  display: flex;\n  align-items: center;\n  margin-left: 5px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]     ion-input.mobile-input .native-input {\n  height: auto;\n  margin-left: 15px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .concession-select-item[_ngcontent-%COMP%] {\n  border: 1px solid #ddd;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .intl-warning[_ngcontent-%COMP%] {\n  font-size: 13px;\n  margin: 8px 0 12px 2px;\n  color: var(--ion-color-primary);\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .email-item[_ngcontent-%COMP%] {\n  --background: transparent;\n  --inner-padding-start: 0;\n  --inner-padding-end: 0;\n  --padding-start: 0;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .email-input[_ngcontent-%COMP%] {\n  border: 1px solid #ddd;\n  border-radius: 8px;\n  height: 48px; \n\n  font-size: 15px;\n  color: #333;\n  background: #fff;\n  margin-top: 4px;\n  padding-left: 14px; \n\n  display: flex;\n  align-items: center;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]     ion-input.email-input .native-input {\n  height: auto;\n  margin-left: 15px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .whatsapp-row[_ngcontent-%COMP%] {\n  border: 1px solid #ECFDF5;\n  padding: 10px;\n  margin: 15px 0px 10px 0px;\n  border-radius: 5px;\n  background-color: #ECFDF5;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .whatsapp-row[_ngcontent-%COMP%]   .img-icn[_ngcontent-%COMP%] {\n  width: 18px;\n  height: 18px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .default-toggle[_ngcontent-%COMP%] {\n  --track-background-checked: #3BAD69;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .shyamoli-footer-row[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%] {\n  margin: 0;\n  font-size: 16px;\n  font-weight: 700;\n  color: #333333;\n  padding: 12px 16px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .shyamoli-footer-row[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin: 0;\n  color: #191966;\n  font-size: 12px;\n  font-weight: 600;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .shyamoli-footer-row[_ngcontent-%COMP%]   ion-button[_ngcontent-%COMP%] {\n  --color: #191966;\n  --background: #FFBD16;\n  font-size: 16px;\n  width: 100%;\n  font-weight: 600;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .shyamoli-pos[_ngcontent-%COMP%] {\n  background: #fff7e6;\n  padding: 6px 12px;\n  border-radius: 20px;\n  display: inline-flex;\n  align-items: center;\n  float: right; \n\n  margin-top: -5px; \n\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .shyamoli-pos[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n  size: 10px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .shyamoli-pos[_ngcontent-%COMP%]   .seatscolor[_ngcontent-%COMP%] {\n  display: inline-block;\n  margin-top: 3px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   ion-select.countryCode[_ngcontent-%COMP%]::part(text) {\n  margin-left: 14px !important;\n  margin-top: 14px !important;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .traveller_details[_ngcontent-%COMP%] {\n  margin-left: -10px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .traveller_type[_ngcontent-%COMP%] {\n  margin-left: 10px;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .transparent-item[_ngcontent-%COMP%] {\n  --background: transparent !important;\n  --background-focused: transparent !important;\n  --background-activated: transparent !important;\n  background: transparent !important;\n  box-shadow: none !important;\n  --min-height: 0px;\n  margin: 20px 30px;\n  \n\n  \n\n  border: none !important;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .transparent-item[_ngcontent-%COMP%]   ion-label[_ngcontent-%COMP%], \n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .transparent-item[_ngcontent-%COMP%]   .item-inner[_ngcontent-%COMP%], \n.shyamolitheme-bg-content[_ngcontent-%COMP%]   .transparent-item[_ngcontent-%COMP%]   .item-native[_ngcontent-%COMP%] {\n  background: transparent !important;\n}\n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item, \n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item .item-inner, \n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item .item-native, \n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item::after, \n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item::part(item-inner), \n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item::part(native), \n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item::part(start), \n.shyamolitheme-bg-content   [_nghost-%COMP%]     ion-item.transparent-item::part(end) {\n  border: none !important;\n  border-bottom: none !important;\n  box-shadow: none !important;\n  --inner-border-width: 0 !important;\n  --border-width: 0 !important;\n  --border-style: none !important;\n  background: transparent !important;\n}\n.shyamolitheme-bg-content[_ngcontent-%COMP%]   ion-select.countryCode[_ngcontent-%COMP%]::part(icon) {\n  display: unset !important;\n  position: absolute;\n  top: 50%;\n  bottom: 50%;\n  right: 10%;\n  transform: none !important;\n  transition: none !important;\n}\n\nion-select.shyamoli-select[_ngcontent-%COMP%]::part(icon) {\n  display: unset;\n  position: absolute;\n  right: 10px;\n}\n\n.cbus-country-code-icon[_ngcontent-%COMP%]   ion-select[_ngcontent-%COMP%]::part(icon) {\n  display: unset !important;\n  position: absolute;\n  right: 10%;\n  transform: none !important;\n  transition: none !important;\n}\n\n.cbus-cardtype-icon[_ngcontent-%COMP%]   ion-select[_ngcontent-%COMP%]::part(icon) {\n  display: unset !important;\n  position: absolute;\n  transform: none !important;\n  transition: none !important;\n}\n\n.radio-gender-default[_ngcontent-%COMP%] {\n  -inner-padding-start: 0px;\n  --inner-padding-end: 0px;\n}\n\n[data-theme=shyamolitheme][_nghost-%COMP%]   .themeone-seats1[_ngcontent-%COMP%], [data-theme=shyamolitheme]   [_nghost-%COMP%]   .themeone-seats1[_ngcontent-%COMP%] {\n  width: 100%;\n  display: flex;\n  align-items: center;\n  justify-content: flex-start;\n  margin-bottom: 2px;\n}\n[data-theme=shyamolitheme][_nghost-%COMP%]   .themeone-seats1[_ngcontent-%COMP%]   .themeone-seat-lbl[_ngcontent-%COMP%], [data-theme=shyamolitheme]   [_nghost-%COMP%]   .themeone-seats1[_ngcontent-%COMP%]   .themeone-seat-lbl[_ngcontent-%COMP%] {\n  font-size: 12px;\n  color: #000000;\n  font-weight: bold;\n}\n[data-theme=shyamolitheme][_nghost-%COMP%]   .themeone-seats1[_ngcontent-%COMP%]   .themeone-seat-val[_ngcontent-%COMP%], [data-theme=shyamolitheme]   [_nghost-%COMP%]   .themeone-seats1[_ngcontent-%COMP%]   .themeone-seat-val[_ngcontent-%COMP%] {\n  margin: 0 0 0 5px;\n  font-size: 12px;\n  font-weight: bolder;\n  color: #000000;\n}\n\n.address-card-1[_ngcontent-%COMP%] {\n  padding: 0px 12px;\n  margin: 0;\n  box-shadow: rgba(0, 0, 0, 0) 0 0 0 0px, rgba(0, 0, 0, 0) 0 0 0 0, rgba(0, 0, 0, 0) 0 0 0 0;\n  border-radius: 0;\n  margin-bottom: 16;\n}\n\n.cbus-address-card-1[_ngcontent-%COMP%] {\n  padding: 0px 22px;\n  margin: 0;\n  box-shadow: rgba(0, 0, 0, 0) 0 0 0 0px, rgba(0, 0, 0, 0) 0 0 0 0, rgba(0, 0, 0, 0) 0 0 0 0;\n  border-radius: 0;\n  margin-bottom: 16px;\n  border-bottom: 5px solid #EFEFEF;\n}\n\n.seabird-address-border[_ngcontent-%COMP%] {\n  padding-top: 0;\n  padding-bottom: 0;\n  margin: 14px 9px;\n  border: 1px solid #626262;\n  border-radius: 10px;\n}\n\n.seabird-border-bottom[_ngcontent-%COMP%] {\n  --border-color: 1px solid #a2a2a2 !important;\n  margin: 0px 15px 0px 0px !important;\n}\n\n.seabird-phone[_ngcontent-%COMP%] {\n  border-bottom: none !important;\n  border-bottom: 1px solid black !important;\n}\n\n.seabird-co-passenger[_ngcontent-%COMP%] {\n  margin-top: 20px !important;\n}"]
 });
+
+/***/ },
+
+/***/ 47402
+/*!********************************************************!*\
+  !*** ./src/app/services/firebase-analytics.service.ts ***!
+  \********************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   FirebaseAnalyticsService: () => (/* binding */ FirebaseAnalyticsService)
+/* harmony export */ });
+/* harmony import */ var _Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 10467);
+/* harmony import */ var _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @capacitor-community/firebase-analytics */ 4970);
+/* harmony import */ var src_environments_environment__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! src/environments/environment */ 45312);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./common-storage */ 96970);
+/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @ionic/angular */ 70600);
+/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./appdata */ 40172);
+/* harmony import */ var _util_provider__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./util-provider */ 81101);
+
+var _FirebaseAnalyticsService;
+
+
+
+
+
+
+
+class FirebaseAnalyticsService {
+  constructor(commonStorage, platform, appdata, util) {
+    this.commonStorage = commonStorage;
+    this.platform = platform;
+    this.appdata = appdata;
+    this.util = util;
+    this.isInitialized = false;
+    this.initializationPromise = null;
+    const localData = this.commonStorage.localGet('metaData');
+    this.operatorName = localData ? localData.operatorName : null;
+    // Initialize Firebase Analytics
+    this.initializationPromise = this.initializeAnalytics(localData);
+    this.generateNewSessionId();
+  }
+  initializeAnalytics(localData) {
+    var _this = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      let firebaseInitOptions;
+      if (localData && localData.msiteFolder == 'cbustheme') {
+        firebaseInitOptions = src_environments_environment__WEBPACK_IMPORTED_MODULE_2__.environment.c_firebaseConfig;
+      } else {
+        firebaseInitOptions = src_environments_environment__WEBPACK_IMPORTED_MODULE_2__.environment.firebaseConfig;
+      }
+      try {
+        if (_this.appdata.isANDROID) {
+          // For Android, Firebase is auto-initialized via google-services.json
+          // No need to call initializeFirebase()
+          _this.isInitialized = true;
+          console.log('Firebase Analytics initialized successfully for Android');
+        } else if (_this.appdata.isIOS) {
+          // For iOS, Firebase is auto-initialized via GoogleService-Info.plist
+          // The native Firebase SDK is already loaded, just mark as initialized
+          _this.isInitialized = true;
+          console.log('Firebase Analytics initialized successfully for iOS');
+        } else {
+          // For Web, use initializeFirebase
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.initializeFirebase(firebaseInitOptions);
+          _this.isInitialized = true;
+          console.log('Firebase Analytics initialized successfully for Web');
+        }
+      } catch (error) {
+        console.error('Error initializing Firebase Analytics:', error);
+        _this.isInitialized = false;
+      }
+    })();
+  }
+  // Log custom event
+  logCustomEvent(eventName, params) {
+    var _this2 = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      try {
+        // Wait for initialization to complete
+        if (_this2.initializationPromise) {
+          yield _this2.initializationPromise;
+        }
+        if (!_this2.isInitialized) {
+          console.warn('Firebase Analytics is not initialized. Cannot log event:', eventName);
+          return;
+        }
+        if (_this2.operatorName) {
+          params['OPERATOR_NAME'] = _this2.operatorName;
+        }
+        params['op_custom_session_id'] = _this2.session_id;
+        if (_this2.appdata.isIOS) {
+          // Log event on native iOS platforms
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.logEvent({
+            name: eventName,
+            params
+          });
+          console.log(`Event "${eventName}" logged successfully on iOS`);
+        } else if (_this2.appdata.isANDROID) {
+          // Log event on native Android platforms
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.logEvent({
+            name: eventName,
+            params
+          });
+          console.log(`Event "${eventName}" logged successfully on Android with params:`, params);
+        } else if (_this2.appdata.isWEBAPP) {
+          // Log event on web
+          yield _capacitor_community_firebase_analytics__WEBPACK_IMPORTED_MODULE_1__.FirebaseAnalytics.logEvent({
+            name: eventName,
+            params
+          });
+          console.log(`Event "${eventName}" logged successfully on Web`);
+        }
+      } catch (error) {
+        console.error(`Error logging custom event "${eventName}":`, error);
+      }
+    })();
+  }
+  // Check if Firebase Analytics is initialized
+  isAnalyticsReady() {
+    var _this3 = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      if (_this3.initializationPromise) {
+        yield _this3.initializationPromise;
+      }
+      return _this3.isInitialized;
+    })();
+  }
+  // Method to manually initialize if needed
+  ensureInitialized() {
+    var _this4 = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      if (_this4.initializationPromise) {
+        yield _this4.initializationPromise;
+      }
+      if (!_this4.isInitialized) {
+        console.warn('Firebase Analytics initialization failed or is not complete');
+      }
+    })();
+  }
+  generateNewSessionId() {
+    if (this.sessionInterval) {
+      clearInterval(this.sessionInterval);
+    }
+    this.session_id = this.util.generateSid();
+    this.sessionInterval = setInterval(() => {
+      this.generateNewSessionId();
+    }, 30 * 60 * 1000);
+  }
+}
+_FirebaseAnalyticsService = FirebaseAnalyticsService;
+_FirebaseAnalyticsService.ɵfac = function FirebaseAnalyticsService_Factory(__ngFactoryType__) {
+  return new (__ngFactoryType__ || _FirebaseAnalyticsService)(_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_4__.CommonStorage), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_5__.Platform), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_6__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_util_provider__WEBPACK_IMPORTED_MODULE_7__.UtilProvider));
+};
+_FirebaseAnalyticsService.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineInjectable"]({
+  token: _FirebaseAnalyticsService,
+  factory: _FirebaseAnalyticsService.ɵfac,
+  providedIn: 'root'
+});
+
+/***/ },
+
+/***/ 45312
+/*!*****************************************!*\
+  !*** ./src/environments/environment.ts ***!
+  \*****************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   environment: () => (/* binding */ environment)
+/* harmony export */ });
+const environment = {
+  production: true,
+  c_firebaseConfig: {
+    apiKey: "AIzaSyCGL9kGMW80ARug7-1-m0zHX0q4N6EMmNg",
+    authDomain: "pc-api-5560718033266272099-659.firebaseapp.com",
+    projectId: "pc-api-5560718033266272099-659",
+    storageBucket: "pc-api-5560718033266272099-659.firebasestorage.app",
+    messagingSenderId: "276783339554",
+    appId: "1:276783339554:web:a3d1878b9e2601740f927b",
+    measurementId: "G-8PFZ6HYLEM"
+  },
+  firebaseConfig: {
+    apiKey: "AIzaSyADe1YXngQ8NPrMkDyy1UBtOH1XqhqMsgA",
+    authDomain: "customer-app---mweb.firebaseapp.com",
+    projectId: "customer-app---mweb",
+    storageBucket: "customer-app---mweb.firebasestorage.app",
+    messagingSenderId: "697968204843",
+    appId: "1:697968204843:web:2acfadff1e6821c0eede6e",
+    measurementId: "G-ZFC9S0PR6W"
+  }
+};
 
 /***/ },
 
