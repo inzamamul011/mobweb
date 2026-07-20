@@ -15961,10 +15961,10 @@ class AppData {
     this.isIndia = true;
     //At a time one platform needs to be selected
     this.isIOS = false; // For making ios build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
-    this.isANDROID = true; // For making android build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
-    this.isWEBAPP = false; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
+    this.isANDROID = false; // For making android build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
+    this.isWEBAPP = true; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
     //Mobile web or IOS version can change from here
-    this.mobileWebVersion = "10.06.26"; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
+    this.mobileWebVersion = "20.07.26"; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
     this.iosVersion = "19.9";
     this.androidVersion = "26.2";
     this.IsVideoSplash = false; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
