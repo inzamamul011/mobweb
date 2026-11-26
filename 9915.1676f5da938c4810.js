@@ -2121,8 +2121,10 @@ class UpdateTicketPage {
   ionViewWillEnter() {
     this.route.queryParams.subscribe(params => {
       this.updateShow = params["from_book_page"];
-      if (this.updateShow) {
-        this.updateData = params["user"] ? params["user"] : '';
+      const user = params["user"];
+      const fromBookPage = String(this.updateShow) === 'true';
+      if (fromBookPage && user && typeof user === 'object' && user.reservation_id) {
+        this.updateData = user;
         this.ticketDetails = this.updateData;
         this.getBoradingPoint();
         this.getDroppingPoint();
@@ -2182,6 +2184,7 @@ class UpdateTicketPage {
     input.value = sanitizedValue;
   }
   getDroppingPoint() {
+    if (!this.ticketDetails || !this.ticketDetails.reservation_id) return;
     let path2 = "reservation_id=" + this.ticketDetails.reservation_id + "&city_id=" + this.ticketDetails.destination_id;
     this.apiFactory.getDroppingStages(path2).subscribe(droppingResult => {
       if (droppingResult.dropping_stages && droppingResult.dropping_stages.length) {
@@ -2198,6 +2201,7 @@ class UpdateTicketPage {
     });
   }
   getBoradingPoint() {
+    if (!this.ticketDetails || !this.ticketDetails.reservation_id) return;
     let path = "reservation_id=" + this.ticketDetails.reservation_id + "&city_id=" + this.ticketDetails.origin_id;
     this.apiFactory.getBoardingStages(path).subscribe(boardingResult => {
       console.log("boardingResult", boardingResult);

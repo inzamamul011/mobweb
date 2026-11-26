@@ -1900,6 +1900,27 @@ ion-input::part(native):autofill {
   transform: translateY(-50%);
 }
 
+.replace-discount-modal {
+  --width: 95%;
+  --height: 50%;
+  --border-radius: 16px;
+  --background: #fff;
+  --box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.replace-discount-modal .modal-wrapper {
+  width: var(--width);
+  max-width: 90%;
+  height: var(--height);
+  border-radius: var(--border-radius);
+  background: var(--background);
+  box-shadow: var(--box-shadow);
+  margin: auto;
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
 /* Ensure alert close (cross-button) sits at the logical end (RTL-aware) */
 body.syamolitheme .theme-1-logout ion-icon.cross-button,
 body.syamolitheme .theme-2-logout ion-icon.cross-button,
@@ -1980,6 +2001,13 @@ ion-modal.auto-height .ion-page {
 ion-modal.auto-height .ion-page .inner-content {
   max-height: 90vh;
   overflow: auto;
+}
+
+.block-reservation-lock-small::part(content) {
+  width: 95%;
+  position: absolute;
+  height: 204px;
+  margin: auto;
 }
 /*!********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[5].rules[0].oneOf[0].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[5].rules[0].oneOf[0].use[2]!./node_modules/resolve-url-loader/index.js??ruleSet[1].rules[5].rules[1].use[0]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[5].rules[1].use[1]!./src/theme/variables.scss?ngGlobalStyle ***!

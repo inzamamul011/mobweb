@@ -1,416 +1,5 @@
 (self["webpackChunkapp"] = self["webpackChunkapp"] || []).push([[8792],{
 
-/***/ 41068
-/*!******************************************************************!*\
-  !*** ./node_modules/@awesome-cordova-plugins/clevertap/index.js ***!
-  \******************************************************************/
-(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   CleverTap: () => (/* binding */ CleverTap)
-/* harmony export */ });
-/* harmony import */ var _awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @awesome-cordova-plugins/core */ 67991);
-var __extends = undefined && undefined.__extends || function () {
-  var extendStatics = function (d, b) {
-    extendStatics = Object.setPrototypeOf || {
-      __proto__: []
-    } instanceof Array && function (d, b) {
-      d.__proto__ = b;
-    } || function (d, b) {
-      for (var p in b) if (Object.prototype.hasOwnProperty.call(b, p)) d[p] = b[p];
-    };
-    return extendStatics(d, b);
-  };
-  return function (d, b) {
-    if (typeof b !== "function" && b !== null) throw new TypeError("Class extends value " + String(b) + " is not a constructor or null");
-    extendStatics(d, b);
-    function __() {
-      this.constructor = d;
-    }
-    d.prototype = b === null ? Object.create(b) : (__.prototype = b.prototype, new __());
-  };
-}();
-
-var CleverTapOriginal = /** @class */function (_super) {
-  __extends(CleverTapOriginal, _super);
-  function CleverTapOriginal() {
-    return _super !== null && _super.apply(this, arguments) || this;
-  }
-  CleverTapOriginal.prototype.notifyDeviceReady = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "notifyDeviceReady", {}, arguments);
-  };
-  CleverTapOriginal.prototype.enablePersonalization = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "enablePersonalization", {}, arguments);
-  };
-  CleverTapOriginal.prototype.disablePersonalization = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "disablePersonalization", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setOptOut = function (optOut) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setOptOut", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setOffline = function (offline) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setOffline", {}, arguments);
-  };
-  CleverTapOriginal.prototype.enableDeviceNetworkInfoReporting = function (enable) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "enableDeviceNetworkInfoReporting", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setLocale = function (locale) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setLocale", {}, arguments);
-  };
-  CleverTapOriginal.prototype.registerPush = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "registerPush", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setPushToken = function (token) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setPushToken", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setPushBaiduToken = function (token) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setPushBaiduToken", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setPushHuaweiToken = function (token) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setPushHuaweiToken", {}, arguments);
-  };
-  CleverTapOriginal.prototype.createNotification = function (extras) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "createNotification", {}, arguments);
-  };
-  CleverTapOriginal.prototype.createNotificationChannel = function (channelID, channelName, channelDescription, importance, showBadge) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "createNotificationChannel", {}, arguments);
-  };
-  CleverTapOriginal.prototype.createNotificationChannelWithSound = function (channelID, channelName, channelDescription, importance, showBadge, sound) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "createNotificationChannelWithSound", {}, arguments);
-  };
-  CleverTapOriginal.prototype.createNotificationChannelWithGroupId = function (channelID, channelName, channelDescription, importance, groupId, showBadge) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "createNotificationChannelWithGroupId", {}, arguments);
-  };
-  CleverTapOriginal.prototype.createNotificationChannelWithGroupIdAndSound = function (channelID, channelName, channelDescription, importance, groupId, showBadge, sound) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "createNotificationChannelWithGroupIdAndSound", {}, arguments);
-  };
-  CleverTapOriginal.prototype.createNotificationChannelGroup = function (groupID, groupName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "createNotificationChannelGroup", {}, arguments);
-  };
-  CleverTapOriginal.prototype.deleteNotificationChannel = function (channelID) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "deleteNotificationChannel", {}, arguments);
-  };
-  CleverTapOriginal.prototype.deleteNotificationChannelGroup = function (groupID) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "deleteNotificationChannelGroup", {}, arguments);
-  };
-  CleverTapOriginal.prototype.recordScreenView = function (screenName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "recordScreenView", {}, arguments);
-  };
-  CleverTapOriginal.prototype.recordEventWithName = function (eventName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "recordEventWithName", {}, arguments);
-  };
-  CleverTapOriginal.prototype.recordEventWithNameAndProps = function (eventName, eventProps) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "recordEventWithNameAndProps", {}, arguments);
-  };
-  CleverTapOriginal.prototype.recordChargedEventWithDetailsAndItems = function (details, items) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "recordChargedEventWithDetailsAndItems", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getUserEventLog = function (eventName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getUserEventLog", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getUserEventLogCount = function (eventName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getUserEventLogCount", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getUserLastVisitTs = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getUserLastVisitTs", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getUserAppLaunchCount = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getUserAppLaunchCount", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getUserEventLogHistory = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getUserEventLogHistory", {}, arguments);
-  };
-  CleverTapOriginal.prototype.eventGetFirstTime = function (eventName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "eventGetFirstTime", {}, arguments);
-  };
-  CleverTapOriginal.prototype.eventGetLastTime = function (eventName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "eventGetLastTime", {}, arguments);
-  };
-  CleverTapOriginal.prototype.eventGetOccurrences = function (eventName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "eventGetOccurrences", {}, arguments);
-  };
-  CleverTapOriginal.prototype.eventGetDetails = function (eventName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "eventGetDetails", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getEventHistory = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getEventHistory", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getLocation = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getLocation", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setLocation = function (lat, lon) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setLocation", {}, arguments);
-  };
-  CleverTapOriginal.prototype.onUserLogin = function (profile) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "onUserLogin", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileSet = function (profile) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileSet", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileGetProperty = function (propertyName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileGetProperty", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileGetCleverTapAttributionIdentifier = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileGetCleverTapAttributionIdentifier", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileGetCleverTapID = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileGetCleverTapID", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getCleverTapID = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getCleverTapID", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileRemoveValueForKey = function (key) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileRemoveValueForKey", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileSetMultiValues = function (key, values) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileSetMultiValues", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileAddMultiValue = function (key, value) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileAddMultiValue", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileAddMultiValues = function (key, values) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileAddMultiValues", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileRemoveMultiValue = function (key, value) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileRemoveMultiValue", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileRemoveMultiValues = function (key, values) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileRemoveMultiValues", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileIncrementValueBy = function (key, value) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileIncrementValueBy", {}, arguments);
-  };
-  CleverTapOriginal.prototype.profileDecrementValueBy = function (key, value) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "profileDecrementValueBy", {}, arguments);
-  };
-  CleverTapOriginal.prototype.suspendInAppNotifications = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "suspendInAppNotifications", {}, arguments);
-  };
-  CleverTapOriginal.prototype.discardInAppNotifications = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "discardInAppNotifications", {}, arguments);
-  };
-  CleverTapOriginal.prototype.resumeInAppNotifications = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "resumeInAppNotifications", {}, arguments);
-  };
-  CleverTapOriginal.prototype.clearInAppResources = function (expiredOnly) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "clearInAppResources", {}, arguments);
-  };
-  CleverTapOriginal.prototype.clearFileResources = function (expiredOnly) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "clearFileResources", {}, arguments);
-  };
-  CleverTapOriginal.prototype.fetchInApps = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "fetchInApps", {}, arguments);
-  };
-  CleverTapOriginal.prototype.sessionGetTimeElapsed = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "sessionGetTimeElapsed", {}, arguments);
-  };
-  CleverTapOriginal.prototype.sessionGetTotalVisits = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "sessionGetTotalVisits", {}, arguments);
-  };
-  CleverTapOriginal.prototype.sessionGetScreenCount = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "sessionGetScreenCount", {}, arguments);
-  };
-  CleverTapOriginal.prototype.sessionGetPreviousVisitTime = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "sessionGetPreviousVisitTime", {}, arguments);
-  };
-  CleverTapOriginal.prototype.sessionGetUTMDetails = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "sessionGetUTMDetails", {}, arguments);
-  };
-  CleverTapOriginal.prototype.pushInstallReferrer = function (source, medium, campaign) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "pushInstallReferrer", {}, arguments);
-  };
-  CleverTapOriginal.prototype.initializeInbox = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "initializeInbox", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getInboxMessageUnreadCount = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getInboxMessageUnreadCount", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getInboxMessageCount = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getInboxMessageCount", {}, arguments);
-  };
-  CleverTapOriginal.prototype.showInbox = function (styleConfig) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "showInbox", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getAllInboxMessages = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getAllInboxMessages", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getUnreadInboxMessages = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getUnreadInboxMessages", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getInboxMessageForId = function (messageId) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getInboxMessageForId", {}, arguments);
-  };
-  CleverTapOriginal.prototype.deleteInboxMessageForId = function (messageId) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "deleteInboxMessageForId", {}, arguments);
-  };
-  CleverTapOriginal.prototype.deleteInboxMessagesForIds = function (messageIds) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "deleteInboxMessagesForIds", {}, arguments);
-  };
-  CleverTapOriginal.prototype.markReadInboxMessageForId = function (messageId) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "markReadInboxMessageForId", {}, arguments);
-  };
-  CleverTapOriginal.prototype.markReadInboxMessagesForIds = function (messageIds) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "markReadInboxMessagesForIds", {}, arguments);
-  };
-  CleverTapOriginal.prototype.dismissInbox = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "dismissInbox", {}, arguments);
-  };
-  CleverTapOriginal.prototype.pushInboxNotificationViewedEventForId = function (messageId) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "pushInboxNotificationViewedEventForId", {}, arguments);
-  };
-  CleverTapOriginal.prototype.pushInboxNotificationClickedEventForId = function (messageId) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "pushInboxNotificationClickedEventForId", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getAllDisplayUnits = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getAllDisplayUnits", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getDisplayUnitForId = function (id) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getDisplayUnitForId", {}, arguments);
-  };
-  CleverTapOriginal.prototype.pushDisplayUnitViewedEventForID = function (id) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "pushDisplayUnitViewedEventForID", {}, arguments);
-  };
-  CleverTapOriginal.prototype.pushDisplayUnitClickedEventForID = function (id) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "pushDisplayUnitClickedEventForID", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getFeatureFlag = function (key, defaultValue) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getFeatureFlag", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setDefaultsMap = function (defaults) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setDefaultsMap", {}, arguments);
-  };
-  CleverTapOriginal.prototype.fetch = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "fetch", {}, arguments);
-  };
-  CleverTapOriginal.prototype.fetchWithMinimumFetchIntervalInSeconds = function (timeInterval) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "fetchWithMinimumFetchIntervalInSeconds", {}, arguments);
-  };
-  CleverTapOriginal.prototype.activate = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "activate", {}, arguments);
-  };
-  CleverTapOriginal.prototype.fetchAndActivate = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "fetchAndActivate", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setMinimumFetchIntervalInSeconds = function (timeInterval) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setMinimumFetchIntervalInSeconds", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getLastFetchTimeStampInMillis = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getLastFetchTimeStampInMillis", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getString = function (key) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getString", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getBoolean = function (key) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getBoolean", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getLong = function (key) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getLong", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getDouble = function (key) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getDouble", {}, arguments);
-  };
-  CleverTapOriginal.prototype.reset = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "reset", {}, arguments);
-  };
-  CleverTapOriginal.prototype.syncVariables = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "syncVariables", {}, arguments);
-  };
-  CleverTapOriginal.prototype.syncVariablesinProd = function (isProduction) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "syncVariablesinProd", {}, arguments);
-  };
-  CleverTapOriginal.prototype.fetchVariables = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "fetchVariables", {}, arguments);
-  };
-  CleverTapOriginal.prototype.defineVariables = function (variables) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "defineVariables", {}, arguments);
-  };
-  CleverTapOriginal.prototype.defineFileVariable = function (variable) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "defineFileVariable", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getVariable = function (name) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getVariable", {}, arguments);
-  };
-  CleverTapOriginal.prototype.getVariables = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "getVariables", {}, arguments);
-  };
-  CleverTapOriginal.prototype.onVariablesChanged = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "onVariablesChanged", {}, arguments);
-  };
-  CleverTapOriginal.prototype.onValueChanged = function (name) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "onValueChanged", {}, arguments);
-  };
-  CleverTapOriginal.prototype.onFileValueChanged = function (name) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "onFileValueChanged", {}, arguments);
-  };
-  CleverTapOriginal.prototype.onOneTimeVariablesChanged = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "onOneTimeVariablesChanged", {}, arguments);
-  };
-  CleverTapOriginal.prototype.onVariablesChangedAndNoDownloadsPending = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "onVariablesChangedAndNoDownloadsPending", {}, arguments);
-  };
-  CleverTapOriginal.prototype.onceVariablesChangedAndNoDownloadsPending = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "onceVariablesChangedAndNoDownloadsPending", {}, arguments);
-  };
-  CleverTapOriginal.prototype.syncCustomTemplates = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "syncCustomTemplates", {}, arguments);
-  };
-  CleverTapOriginal.prototype.syncCustomTemplatesInProd = function (isProduction) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "syncCustomTemplatesInProd", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateSetDismissed = function (templateName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateSetDismissed", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateSetPresented = function (templateName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateSetPresented", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateRunAction = function (templateName, argName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateRunAction", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateGetStringArg = function (templateName, argName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateGetStringArg", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateGetNumberArg = function (templateName, argName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateGetNumberArg", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateGetBooleanArg = function (templateName, argName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateGetBooleanArg", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateGetFileArg = function (templateName, argName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateGetFileArg", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateGetObjectArg = function (templateName, argName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateGetObjectArg", {}, arguments);
-  };
-  CleverTapOriginal.prototype.customTemplateContextToString = function (templateName) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "customTemplateContextToString", {}, arguments);
-  };
-  CleverTapOriginal.prototype.promptPushPrimer = function (localInAppObject) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "promptPushPrimer", {}, arguments);
-  };
-  CleverTapOriginal.prototype.promptForPushPermission = function (showFallbackSettings) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "promptForPushPermission", {}, arguments);
-  };
-  CleverTapOriginal.prototype.isPushPermissionGranted = function () {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "isPushPermissionGranted", {}, arguments);
-  };
-  CleverTapOriginal.prototype.setDebugLevel = function (level) {
-    return (0,_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.cordova)(this, "setDebugLevel", {}, arguments);
-  };
-  CleverTapOriginal.pluginName = "CleverTap";
-  CleverTapOriginal.plugin = "clevertap-cordova";
-  CleverTapOriginal.pluginRef = "CleverTap";
-  CleverTapOriginal.repo = "https://github.com/CleverTap/clevertap-cordova";
-  CleverTapOriginal.platforms = ["Android", "iOS"];
-  return CleverTapOriginal;
-}(_awesome_cordova_plugins_core__WEBPACK_IMPORTED_MODULE_0__.AwesomeCordovaNativePlugin);
-var CleverTap = new CleverTapOriginal();
-
-//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiaW5kZXguanMiLCJzb3VyY2VSb290IjoiIiwic291cmNlcyI6WyIuLi8uLi8uLi8uLi9zcmMvQGF3ZXNvbWUtY29yZG92YS1wbHVnaW5zL3BsdWdpbnMvY2xldmVydGFwL2luZGV4LnRzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiI7Ozs7Ozs7Ozs7Ozs7OztBQUNBLE9BQU8sdUNBQStDLE1BQU0sK0JBQStCLENBQUM7O0lBd0I3RCw2QkFBMEI7Ozs7SUFTdkQscUNBQWlCO0lBZWpCLHlDQUFxQjtJQVdyQiwwQ0FBc0I7SUFXdEIsNkJBQVMsYUFBQyxNQUFlO0lBV3pCLDhCQUFVLGFBQUMsT0FBZ0I7SUFXM0Isb0RBQWdDLGFBQUMsTUFBZTtJQVVoRCw2QkFBUyxhQUFDLE1BQWM7SUFjeEIsZ0NBQVk7SUFXWixnQ0FBWSxhQUFDLEtBQWE7SUFXMUIscUNBQWlCLGFBQUMsS0FBYTtJQVcvQixzQ0FBa0IsYUFBQyxLQUFhO0lBV2hDLHNDQUFrQixhQUFDLE1BQVc7SUFlOUIsNkNBQXlCLGFBQ3ZCLFNBQWlCLEVBQ2pCLFdBQW1CLEVBQ25CLGtCQUEwQixFQUMxQixVQUFrQixFQUNsQixTQUFrQjtJQWlCcEIsc0RBQWtDLGFBQ2hDLFNBQWlCLEVBQ2pCLFdBQW1CLEVBQ25CLGtCQUEwQixFQUMxQixVQUFrQixFQUNsQixTQUFrQixFQUNsQixLQUFhO0lBa0JmLHdEQUFvQyxhQUNsQyxTQUFpQixFQUNqQixXQUFtQixFQUNuQixrQkFBMEIsRUFDMUIsVUFBa0IsRUFDbEIsT0FBZSxFQUNmLFNBQWtCO0lBa0JwQixnRUFBNEMsYUFDMUMsU0FBaUIsRUFDakIsV0FBbUIsRUFDbkIsa0JBQTBCLEVBQzFCLFVBQWtCLEVBQ2xCLE9BQWUsRUFDZixTQUFrQixFQUNsQixLQUFhO0lBYWYsa0RBQThCLGFBQUMsT0FBZSxFQUFFLFNBQWlCO0lBV2pFLDZDQUF5QixhQUFDLFNBQWlCO0lBVzNDLGtEQUE4QixhQUFDLE9BQWU7SUFlOUMsb0NBQWdCLGFBQUMsVUFBa0I7SUFXbkMsdUNBQW1CLGFBQUMsU0FBaUI7SUFZckMsK0NBQTJCLGFBQUMsU0FBaUIsRUFBRSxVQUFlO0lBWTlELHlEQUFxQyxhQUFDLE9BQVksRUFBRSxLQUFVO0lBVzlELG1DQUFlLGFBQUMsU0FBaUI7SUFXakMsd0NBQW9CLGFBQUMsU0FBaUI7SUFVdEMsc0NBQWtCO0lBVWxCLHlDQUFxQjtJQVVyQiwwQ0FBc0I7SUFjdEIscUNBQWlCLGFBQUMsU0FBaUI7SUFhbkMsb0NBQWdCLGFBQUMsU0FBaUI7SUFhbEMsdUNBQW1CLGFBQUMsU0FBaUI7SUFhckMsbUNBQWUsYUFBQyxTQUFpQjtJQVlqQyxtQ0FBZTtJQXlCZiwrQkFBVztJQVlYLCtCQUFXLGFBQUMsR0FBVyxFQUFFLEdBQVc7SUEwQnBDLCtCQUFXLGFBQUMsT0FBWTtJQVd4Qiw4QkFBVSxhQUFDLE9BQVk7SUFZdkIsc0NBQWtCLGFBQUMsWUFBb0I7SUFZdkMsNERBQXdDO0lBWXhDLHlDQUFxQjtJQVdyQixrQ0FBYztJQVdkLDRDQUF3QixhQUFDLEdBQVc7SUFZcEMseUNBQXFCLGFBQUMsR0FBVyxFQUFFLE1BQVc7SUFZOUMsd0NBQW9CLGFBQUMsR0FBVyxFQUFFLEtBQWE7SUFZL0MseUNBQXFCLGFBQUMsR0FBVyxFQUFFLE1BQVc7SUFZOUMsMkNBQXVCLGFBQUMsR0FBVyxFQUFFLEtBQWE7SUFZbEQsNENBQXdCLGFBQUMsR0FBVyxFQUFFLE1BQVc7SUFZakQsMkNBQXVCLGFBQUMsR0FBVyxFQUFDLEtBQWE7SUFZakQsMkNBQXVCLGFBQUMsR0FBVyxFQUFDLEtBQWE7SUFnQmpELDZDQUF5QjtJQVV6Qiw2Q0FBeUI7SUFVekIsNENBQXdCO0lBV3hCLHVDQUFtQixhQUFDLFdBQW9CO0lBV3RDLHNDQUFrQixhQUFDLFdBQW9CO0lBVXpDLCtCQUFXO0lBZ0JYLHlDQUFxQjtJQVlyQix5Q0FBcUI7SUFXckIseUNBQXFCO0lBWXJCLCtDQUEyQjtJQVczQix3Q0FBb0I7SUFhcEIsdUNBQW1CLGFBQUMsTUFBYyxFQUFFLE1BQWMsRUFBRSxRQUFnQjtJQVlwRSxtQ0FBZTtJQVFmLDhDQUEwQjtJQVExQix3Q0FBb0I7SUFVcEIsNkJBQVMsYUFBQyxXQUFnQjtJQVUxQix1Q0FBbUI7SUFVbkIsMENBQXNCO0lBV3RCLHdDQUFvQixhQUFDLFNBQWlCO0lBV3RDLDJDQUF1QixhQUFDLFNBQWlCO0lBV3pDLDZDQUF5QixhQUFDLFVBQWU7SUFXekMsNkNBQXlCLGFBQUMsU0FBaUI7SUFXM0MsK0NBQTJCLGFBQUMsVUFBZTtJQVUzQyxnQ0FBWTtJQVdaLHlEQUFxQyxhQUFDLFNBQWlCO0lBV3ZELDBEQUFzQyxhQUFDLFNBQWlCO0lBVXhELHNDQUFrQjtJQVdsQix1Q0FBbUIsYUFBQyxFQUFVO0lBVzlCLG1EQUErQixhQUFDLEVBQVU7SUFXMUMsb0RBQWdDLGFBQUMsRUFBVTtJQWEzQyxrQ0FBYyxhQUFDLEdBQVcsRUFBRSxZQUFvQjtJQVloRCxrQ0FBYyxhQUFDLFFBQWE7SUFZNUIseUJBQUs7SUFZTCwwREFBc0MsYUFBQyxZQUFvQjtJQVczRCw0QkFBUTtJQVdSLG9DQUFnQjtJQVloQixvREFBZ0MsYUFBQyxZQUFvQjtJQVdyRCxpREFBNkI7SUFZN0IsNkJBQVMsYUFBQyxHQUFXO0lBWXJCLDhCQUFVLGFBQUMsR0FBVztJQVl0QiwyQkFBTyxhQUFDLEdBQVc7SUFZbkIsNkJBQVMsYUFBQyxHQUFXO0lBV3JCLHlCQUFLO0lBY0wsaUNBQWE7SUFhYix1Q0FBbUIsYUFBQyxZQUFxQjtJQVN6QyxrQ0FBYztJQVVkLG1DQUFlLGFBQUMsU0FBYztJQVU1QixzQ0FBa0IsYUFBQyxRQUFnQjtJQVVyQywrQkFBVyxhQUFDLElBQVk7SUFTeEIsZ0NBQVk7SUFTWixzQ0FBa0I7SUFVbEIsa0NBQWMsYUFBQyxJQUFZO0lBVzNCLHNDQUFrQixhQUFDLElBQVk7SUFTL0IsNkNBQXlCO0lBU3pCLDJEQUF1QztJQVN2Qyw2REFBeUM7SUFlekMsdUNBQW1CO0lBYW5CLDZDQUF5QixhQUFDLFlBQXFCO0lBWS9DLDhDQUEwQixhQUFDLFlBQW9CO0lBVy9DLDhDQUEwQixhQUFDLFlBQW9CO0lBWS9DLDJDQUF1QixhQUFDLFlBQW9CLEVBQUUsT0FBZTtJQVk3RCw4Q0FBMEIsYUFBQyxZQUFvQixFQUFFLE9BQWU7SUFZaEUsOENBQTBCLGFBQUMsWUFBb0IsRUFBRSxPQUFlO0lBWWhFLCtDQUEyQixhQUFDLFlBQW9CLEVBQUUsT0FBZTtJQVlqRSw0Q0FBd0IsYUFBQyxZQUFvQixFQUFFLE9BQWU7SUFZOUQsOENBQTBCLGFBQUMsWUFBb0IsRUFBRSxPQUFlO0lBVWhFLGlEQUE2QixhQUFDLFlBQW9CO0lBY2xELG9DQUFnQixhQUFDLGdCQUFxQjtJQVV0QywyQ0FBdUIsYUFBQyxvQkFBNkI7SUFVckQsMkNBQXVCO0lBZXZCLGlDQUFhLGFBQUMsS0FBYTs7Ozs7O29CQTc3QzdCO0VBeUIrQiwwQkFBMEI7U0FBNUMsU0FBUyIsInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IEluamVjdGFibGUgfSBmcm9tICdAYW5ndWxhci9jb3JlJztcbmltcG9ydCB7IENvcmRvdmEsIEF3ZXNvbWVDb3Jkb3ZhTmF0aXZlUGx1Z2luLCBQbHVnaW4gfSBmcm9tICdAYXdlc29tZS1jb3Jkb3ZhLXBsdWdpbnMvY29yZSc7XG5cbmRlY2xhcmUgbGV0IGNsZXZlcnRhcDogYW55O1xuXG4vKipcbiAqIEBuYW1lIENsZXZlclRhcFxuICogQGRlc2NyaXB0aW9uXG4gKiBDb3Jkb3ZhIFBsdWdpbiB0aGF0IHdyYXBzIENsZXZlclRhcCBTREsgZm9yIEFuZHJvaWQgYW5kIGlPU1xuICogQHVzYWdlXG4gKiBgYGB0eXBlc2NyaXB0XG4gKiBpbXBvcnQgeyBDbGV2ZXJUYXAgfSBmcm9tICdAYXdlc29tZS1jb3Jkb3ZhLXBsdWdpbnMvY2xldmVydGFwL25neCc7XG4gKlxuICogY29uc3RydWN0b3IocHJpdmF0ZSBjbGV2ZXJ0YXA6IENsZXZlclRhcCkgeyB9XG4gKlxuICogYGBgXG4gKi9cbkBQbHVnaW4oe1xuICBwbHVnaW5OYW1lOiAnQ2xldmVyVGFwJyxcbiAgcGx1Z2luOiAnY2xldmVydGFwLWNvcmRvdmEnLFxuICBwbHVnaW5SZWY6ICdDbGV2ZXJUYXAnLFxuICByZXBvOiAnaHR0cHM6Ly9naXRodWIuY29tL0NsZXZlclRhcC9jbGV2ZXJ0YXAtY29yZG92YScsXG4gIHBsYXRmb3JtczogWydBbmRyb2lkJywgJ2lPUyddLFxufSlcbkBJbmplY3RhYmxlKClcbmV4cG9ydCBjbGFzcyBDbGV2ZXJUYXAgZXh0ZW5kcyBBd2Vzb21lQ29yZG92YU5hdGl2ZVBsdWdpbiB7XG4gIC8qKlxuICAgKiBub3RpZnkgZGV2aWNlIHJlYWR5XG4gICAqIE5PVEU6IGluIGlPUyB1c2UgdG8gYmUgbm90aWZpZWQgb2YgbGF1bmNoIFB1c2ggTm90aWZpY2F0aW9uIG9yIERlZXAgTGlua1xuICAgKiBpbiBBbmRyb2lkIHVzZSBvbmx5IGluIGFuZHJvaWQgcGhvbmVnYXAgYnVpbGQgcHJvamVjdHNcbiAgICpcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgbm90aWZ5RGV2aWNlUmVhZHkoKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKioqKioqKioqKioqKioqKioqKlxuICAgKiBQZXJzb25hbGl6YXRpb25cbiAgICoqKioqKioqKioqKioqKioqKi9cblxuICAvKipcbiAgICogUGVyc29uYWxpemF0aW9uXG4gICAqIEVuYWJsZXMgdGhlIFBlcnNvbmFsaXphdGlvbiBBUElcbiAgICpcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZW5hYmxlUGVyc29uYWxpemF0aW9uKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIFBlcnNvbmFsaXphdGlvblxuICAgKiBEaXNhYmxlcyB0aGUgUGVyc29uYWxpemF0aW9uIEFQSVxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBkaXNhYmxlUGVyc29uYWxpemF0aW9uKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEVuYWJsZXMgdHJhY2tpbmcgb3B0IG91dCBmb3IgdGhlIGN1cnJlbnRseSBhY3RpdmUgdXNlci5cbiAgICpcbiAgICogQHBhcmFtIG9wdE91dCB7Ym9vbGVhbn1cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc2V0T3B0T3V0KG9wdE91dDogYm9vbGVhbik6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIFNldHMgQ2xldmVyVGFwIFNESyB0byBvZmZsaW5lIG1vZGUuXG4gICAqXG4gICAqIEBwYXJhbSBvZmZsaW5lIHtib29sZWFufVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBzZXRPZmZsaW5lKG9mZmxpbmU6IGJvb2xlYW4pOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBFbmFibGVzIHRoZSByZXBvcnRpbmcgb2YgZGV2aWNlIG5ldHdvcmsgcmVsYXRlZCBpbmZvcm1hdGlvbiwgaW5jbHVkaW5nIElQIGFkZHJlc3MuICBUaGlzIHJlcG9ydGluZyBpcyBkaXNhYmxlZCBieSBkZWZhdWx0LlxuICAgKlxuICAgKiBAcGFyYW0gZW5hYmxlIHtib29sZWFufVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBlbmFibGVEZXZpY2VOZXR3b3JrSW5mb1JlcG9ydGluZyhlbmFibGU6IGJvb2xlYW4pOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgbWV0aG9kIHRvIHNldCBhIGN1c3RvbSBsb2NhbGUgZm9yIHRoZSBjbGV2ZXJ0YXAgaW5zdGFuY2UuXG4gICAqIEBwYXJhbSBsb2NhbGUge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc2V0TG9jYWxlKGxvY2FsZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKioqKioqKioqKioqKioqKioqKlxuICAgKiBQdXNoXG4gICAqKioqKioqKioqKioqKioqKiovXG5cbiAgLyoqXG4gICAqIFJlZ2lzdGVycyBmb3IgcHVzaCBub3RpZmljYXRpb25zXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHJlZ2lzdGVyUHVzaCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBTZXRzIHRoZSBkZXZpY2UncyBwdXNoIHRva2VuXG4gICAqXG4gICAqIEBwYXJhbSB0b2tlbiB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBzZXRQdXNoVG9rZW4odG9rZW46IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIFNldHMgdGhlIGRldmljZSdzIEJhaWR1IHB1c2ggdG9rZW5cbiAgICpcbiAgICogQHBhcmFtIHRva2VuIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHNldFB1c2hCYWlkdVRva2VuKHRva2VuOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBTZXRzIHRoZSBkZXZpY2UncyBIdWF3ZWkgcHVzaCB0b2tlblxuICAgKlxuICAgKiBAcGFyYW0gdG9rZW4ge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc2V0UHVzaEh1YXdlaVRva2VuKHRva2VuOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDcmVhdGUgTm90aWZpY2F0aW9uIENoYW5uZWwgZm9yIEFuZHJvaWQgTytcbiAgICpcbiAgICogQHBhcmFtIGV4dHJhcyB7YW55fVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBjcmVhdGVOb3RpZmljYXRpb24oZXh0cmFzOiBhbnkpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDcmVhdGUgTm90aWZpY2F0aW9uIENoYW5uZWwgZm9yIEFuZHJvaWQgTytcbiAgICpcbiAgICogQHBhcmFtIGNoYW5uZWxJRCB7c3RyaW5nfVxuICAgKiBAcGFyYW0gY2hhbm5lbE5hbWUge3N0cmluZ31cbiAgICogQHBhcmFtIGNoYW5uZWxEZXNjcmlwdGlvbiB7c3RyaW5nfVxuICAgKiBAcGFyYW0gaW1wb3J0YW5jZSB7bnVtYmVyfVxuICAgKiBAcGFyYW0gc2hvd0JhZGdlIHtib29sZWFufVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBjcmVhdGVOb3RpZmljYXRpb25DaGFubmVsKFxuICAgIGNoYW5uZWxJRDogc3RyaW5nLFxuICAgIGNoYW5uZWxOYW1lOiBzdHJpbmcsXG4gICAgY2hhbm5lbERlc2NyaXB0aW9uOiBzdHJpbmcsXG4gICAgaW1wb3J0YW5jZTogbnVtYmVyLFxuICAgIHNob3dCYWRnZTogYm9vbGVhblxuICApOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDcmVhdGUgTm90aWZpY2F0aW9uIENoYW5uZWwgZm9yIEFuZHJvaWQgTytcbiAgICpcbiAgICogQHBhcmFtIGNoYW5uZWxJRCB7c3RyaW5nfVxuICAgKiBAcGFyYW0gY2hhbm5lbE5hbWUge3N0cmluZ31cbiAgICogQHBhcmFtIGNoYW5uZWxEZXNjcmlwdGlvbiB7c3RyaW5nfVxuICAgKiBAcGFyYW0gaW1wb3J0YW5jZSB7bnVtYmVyfVxuICAgKiBAcGFyYW0gc2hvd0JhZGdlIHtib29sZWFufVxuICAgKiBAcGFyYW0gc291bmQge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgY3JlYXRlTm90aWZpY2F0aW9uQ2hhbm5lbFdpdGhTb3VuZChcbiAgICBjaGFubmVsSUQ6IHN0cmluZyxcbiAgICBjaGFubmVsTmFtZTogc3RyaW5nLFxuICAgIGNoYW5uZWxEZXNjcmlwdGlvbjogc3RyaW5nLFxuICAgIGltcG9ydGFuY2U6IG51bWJlcixcbiAgICBzaG93QmFkZ2U6IGJvb2xlYW4sXG4gICAgc291bmQ6IHN0cmluZ1xuICApOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDcmVhdGUgTm90aWZpY2F0aW9uIENoYW5uZWwgd2l0aCBHcm91cCBJRCBmb3IgQW5kcm9pZCBPK1xuICAgKlxuICAgKiBAcGFyYW0gY2hhbm5lbElEIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBjaGFubmVsTmFtZSB7c3RyaW5nfVxuICAgKiBAcGFyYW0gY2hhbm5lbERlc2NyaXB0aW9uIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBpbXBvcnRhbmNlIHtudW1iZXJ9XG4gICAqIEBwYXJhbSBncm91cElkIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBzaG93QmFkZ2Uge2Jvb2xlYW59XG4gICAqIEBwYXJhbSBzb3VuZCB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBjcmVhdGVOb3RpZmljYXRpb25DaGFubmVsV2l0aEdyb3VwSWQoXG4gICAgY2hhbm5lbElEOiBzdHJpbmcsXG4gICAgY2hhbm5lbE5hbWU6IHN0cmluZyxcbiAgICBjaGFubmVsRGVzY3JpcHRpb246IHN0cmluZyxcbiAgICBpbXBvcnRhbmNlOiBudW1iZXIsXG4gICAgZ3JvdXBJZDogc3RyaW5nLFxuICAgIHNob3dCYWRnZTogYm9vbGVhblxuICApOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDcmVhdGUgTm90aWZpY2F0aW9uIENoYW5uZWwgd2l0aCBHcm91cCBJRCBmb3IgQW5kcm9pZCBPK1xuICAgKlxuICAgKiBAcGFyYW0gY2hhbm5lbElEIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBjaGFubmVsTmFtZSB7c3RyaW5nfVxuICAgKiBAcGFyYW0gY2hhbm5lbERlc2NyaXB0aW9uIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBpbXBvcnRhbmNlIHtudW1iZXJ9XG4gICAqIEBwYXJhbSBncm91cElkIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBzaG93QmFkZ2Uge2Jvb2xlYW59XG4gICAqIEBwYXJhbSBzb3VuZFxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBjcmVhdGVOb3RpZmljYXRpb25DaGFubmVsV2l0aEdyb3VwSWRBbmRTb3VuZChcbiAgICBjaGFubmVsSUQ6IHN0cmluZyxcbiAgICBjaGFubmVsTmFtZTogc3RyaW5nLFxuICAgIGNoYW5uZWxEZXNjcmlwdGlvbjogc3RyaW5nLFxuICAgIGltcG9ydGFuY2U6IG51bWJlcixcbiAgICBncm91cElkOiBzdHJpbmcsXG4gICAgc2hvd0JhZGdlOiBib29sZWFuLFxuICAgIHNvdW5kOiBzdHJpbmdcbiAgKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQ3JlYXRlIE5vdGlmaWNhdGlvbiBDaGFubmVsIEdyb3VwIGZvciBBbmRyb2lkIE8rXG4gICAqXG4gICAqIEBwYXJhbSBncm91cElEIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBncm91cE5hbWUge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgY3JlYXRlTm90aWZpY2F0aW9uQ2hhbm5lbEdyb3VwKGdyb3VwSUQ6IHN0cmluZywgZ3JvdXBOYW1lOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBEZWxldGUgTm90aWZpY2F0aW9uIENoYW5uZWwgZm9yIEFuZHJvaWQgTytcbiAgICpcbiAgICogQHBhcmFtIGNoYW5uZWxJRCB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBkZWxldGVOb3RpZmljYXRpb25DaGFubmVsKGNoYW5uZWxJRDogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogRGVsZXRlIE5vdGlmaWNhdGlvbiBHcm91cCBmb3IgQW5kcm9pZCBPK1xuICAgKlxuICAgKiBAcGFyYW0gZ3JvdXBJRCB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBkZWxldGVOb3RpZmljYXRpb25DaGFubmVsR3JvdXAoZ3JvdXBJRDogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKioqKioqKioqKioqKioqKioqKlxuICAgKiBFdmVudHNcbiAgICoqKioqKioqKioqKioqKioqKi9cblxuICAvKipcbiAgICogUmVjb3JkIFNjcmVlbiBWaWV3XG4gICAqXG4gICAqIEBwYXJhbSBzY3JlZW5OYW1lIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHJlY29yZFNjcmVlblZpZXcoc2NyZWVuTmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogUmVjb3JkIEV2ZW50IHdpdGggTmFtZVxuICAgKlxuICAgKiBAcGFyYW0gZXZlbnROYW1lIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHJlY29yZEV2ZW50V2l0aE5hbWUoZXZlbnROYW1lOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiAgUmVjb3JkIEV2ZW50IHdpdGggTmFtZSBhbmQgRXZlbnQgcHJvcGVydGllc1xuICAgKlxuICAgKiBAcGFyYW0gZXZlbnROYW1lIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBldmVudFByb3BzIHthbnl9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHJlY29yZEV2ZW50V2l0aE5hbWVBbmRQcm9wcyhldmVudE5hbWU6IHN0cmluZywgZXZlbnRQcm9wczogYW55KTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogIFJlY29yZCBDaGFyZ2VkIEV2ZW50IHdpdGggRGV0YWlscyBhbmQgSXRlbXNcbiAgICpcbiAgICogQHBhcmFtIGRldGFpbHMge2FueX0gIG9iamVjdCB3aXRoIHRyYW5zYWN0aW9uIGRldGFpbHNcbiAgICogQHBhcmFtIGl0ZW1zIHthbnl9ICBhcnJheSBvZiBpdGVtcyBwdXJjaGFzZWRcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgcmVjb3JkQ2hhcmdlZEV2ZW50V2l0aERldGFpbHNBbmRJdGVtcyhkZXRhaWxzOiBhbnksIGl0ZW1zOiBhbnkpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBHZXQgdGhlIGRldGFpbHMgb2YgYSBzcGVjaWZpYyBldmVudFxuICAgKlxuICAgKiBAcGFyYW0gZXZlbnROYW1lIHtzdHJpbmd9IC0gVGhlIG5hbWUgb2YgdGhlIGV2ZW50XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldFVzZXJFdmVudExvZyhldmVudE5hbWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogR2V0IHRoZSBjb3VudCBvZiB0aW1lcyBhbiBldmVudCBvY2N1cnJlZFxuICAgKlxuICAgKiBAcGFyYW0gZXZlbnROYW1lIHtzdHJpbmd9IC0gVGhlIG5hbWUgb2YgdGhlIGV2ZW50XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldFVzZXJFdmVudExvZ0NvdW50KGV2ZW50TmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBHZXQgdGltZXN0YW1wIG9mIHVzZXIncyBsYXN0IGFwcCB2aXNpdFxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fSAtIFJldHVybnMgZXBvY2ggc2Vjb25kcyBvciAtMVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRVc2VyTGFzdFZpc2l0VHMoKTogUHJvbWlzZTxhbnk+IHtcbiAgICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBHZXQgdGhlIHRvdGFsIG51bWJlciBvZiB0aW1lcyB0aGUgdXNlciBoYXMgbGF1bmNoZWQgdGhlIGFwcFxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRVc2VyQXBwTGF1bmNoQ291bnQoKTogUHJvbWlzZTxhbnk+IHtcbiAgICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBHZXQgZnVsbCBldmVudCBoaXN0b3J5IGZvciB0aGUgY3VycmVudCB1c2VyXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldFVzZXJFdmVudExvZ0hpc3RvcnkoKTogUHJvbWlzZTxhbnk+IHtcbiAgICAgIHJldHVybjtcbiAgfVxuXG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gVXNlIGdldFVzZXJFdmVudExvZygpIGluc3RlYWRcbiAgICogR2V0IEV2ZW50IEZpcnN0IFRpbWVcbiAgICpcbiAgICogQHBhcmFtIGV2ZW50TmFtZSB7c3RyaW5nfVxuICAgKiBjYWxsYmFjayByZXR1cm5zIGVwb2NoIHNlY29uZHMgb3IgLTFcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZXZlbnRHZXRGaXJzdFRpbWUoZXZlbnROYW1lOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBAZGVwcmVjYXRlZCAtIFVzZSBnZXRVc2VyRXZlbnRMb2coKSBpbnN0ZWFkXG4gICAqIEdldCBFdmVudCBMYXN0IFRpbWVcbiAgICpcbiAgICogQHBhcmFtIGV2ZW50TmFtZSB7c3RyaW5nfVxuICAgKiBjYWxsYmFjayByZXR1cm5zIGVwb2NoIHNlY29uZHMgb3IgLTFcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZXZlbnRHZXRMYXN0VGltZShldmVudE5hbWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gVXNlIGdldFVzZXJFdmVudExvZ0NvdW50KCkgaW5zdGVhZFxuICAgKiBHZXQgRXZlbnQgTnVtYmVyIG9mIE9jY3VycmVuY2VzXG4gICAqXG4gICAqIEBwYXJhbSBldmVudE5hbWUge3N0cmluZ31cbiAgICogY2FsbHMgYmFjayB3aXRoIGludCBvciAtMVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBldmVudEdldE9jY3VycmVuY2VzKGV2ZW50TmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogKiBAZGVwcmVjYXRlZCAtIFVzZSBnZXRVc2VyRXZlbnRMb2coKSBpbnN0ZWFkXG4gICAqIEdldCBFdmVudCBEZXRhaWxzXG4gICAqXG4gICAqIEBwYXJhbSBldmVudE5hbWUge3N0cmluZ31cbiAgICogY2FsbHMgYmFjayB3aXRoIG9iamVjdCB7XCJldmVudE5hbWVcIjogPHN0cmluZz4sIFwiZmlyc3RUaW1lXCI6PGVwb2NoIHNlY29uZHM+LCBcImxhc3RUaW1lXCI6IDxlcG9jaCBzZWNvbmRzPiwgXCJjb3VudFwiOiA8aW50Pn0gb3IgZW1wdHkgb2JqZWN0XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGV2ZW50R2V0RGV0YWlscyhldmVudE5hbWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gVXNlIGdldFVzZXJFdmVudExvZ0hpc3RvcnkoKSBpbnN0ZWFkXG4gICAqIEdldCBFdmVudCBIaXN0b3J5XG4gICAqIGNhbGxzIGJhY2sgd2l0aCBvYmplY3Qge1wiZXZlbnROYW1lMVwiOjxldmVudDEgZGV0YWlscyBvYmplY3Q+LCBcImV2ZW50TmFtZTJcIjo8ZXZlbnQyIGRldGFpbHMgb2JqZWN0Pn1cbiAgICpcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZ2V0RXZlbnRIaXN0b3J5KCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqKioqKioqKioqKioqKioqKipcbiAgICogUHJvZmlsZXNcbiAgICoqKioqKioqKioqKioqKioqKi9cblxuICAvKipcbiAgICogR2V0IHRoZSBkZXZpY2UgbG9jYXRpb24gaWYgYXZhaWxhYmxlLlxuICAgKiBPbiBpT1M6XG4gICAqIENhbGxpbmcgdGhpcyB3aWxsIHByb21wdCB0aGUgdXNlciBsb2NhdGlvbiBwZXJtaXNzaW9ucyBkaWFsb2cuXG4gICAqIFBsZWFzZSBiZSBzdXJlIHRvIGluY2x1ZGUgdGhlIE5TTG9jYXRpb25XaGVuSW5Vc2VVc2FnZURlc2NyaXB0aW9uIGtleSBpbiB5b3VyIEluZm8ucGxpc3QuXG4gICAqIFVzZXMgZGVzaXJlZCBhY2N1cmFjeSBvZiBrQ0xMb2NhdGlvbkFjY3VyYWN5SHVuZHJlZE1ldGVycy5cbiAgICogSWYgeW91IG5lZWQgYmFja2dyb3VuZCBsb2NhdGlvbiB1cGRhdGVzIG9yIGZpbmVyIGFjY3VyYWN5IHBsZWFzZSBpbXBsZW1lbnQgeW91ciBvd24gbG9jYXRpb24gaGFuZGxpbmcuXG4gICAqIE9uIEFuZHJvaWQ6XG4gICAqIFJlcXVpcmVzIExvY2F0aW9uIFBlcm1pc3Npb24gaW4gQW5kcm9pZE1hbmlmZXN0IGUuZy4gXCJhbmRyb2lkLnBlcm1pc3Npb24uQUNDRVNTX0NPQVJTRV9MT0NBVElPTlwiXG4gICAqIFlvdSBjYW4gdXNlIGxvY2F0aW9uIHRvIHBhc3MgaXQgdG8gQ2xldmVyVGFwIHZpYSB0aGUgc2V0TG9jYXRpb24gQVBJXG4gICAqIGZvciwgYW1vbmcgb3RoZXIgdGhpbmdzLCBtb3JlIGZpbmUtZ3JhaW5lZCBnZW8tdGFyZ2V0aW5nIGFuZCBzZWdtZW50YXRpb24gcHVycG9zZXMuXG4gICAqIE5vdGU6IG9uIGlPUyB0aGUgY2FsbCB0byBDbGV2ZXJUYXBTREsgbXVzdCBiZSBtYWRlIG9uIHRoZSBtYWluIHRocmVhZCBkdWUgdG8gTG9jYXRpb25NYW5hZ2VyIHJlc3RyaWN0aW9ucywgYnV0IHRoZSBDbGV2ZXJUYXBTREsgbWV0aG9kIGl0c2VsZiBpcyBub24tYmxvY2tpbmcuXG4gICAqIGNhbGxzIGJhY2sgd2l0aCB7bGF0OmxhdCwgbG9uOmxvbn0gbGF0IGFuZCBsb24gYXJlIGZsb2F0c1xuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRMb2NhdGlvbigpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBTZXQgbG9jYXRpb25cbiAgICpcbiAgICogQHBhcmFtIGxhdCB7bnVtYmVyfVxuICAgKiBAcGFyYW0gbG9uIHtudW1iZXJ9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHNldExvY2F0aW9uKGxhdDogbnVtYmVyLCBsb246IG51bWJlcik6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIENyZWF0ZXMgYSBzZXBhcmF0ZSBhbmQgZGlzdGluY3QgdXNlciBwcm9maWxlIGlkZW50aWZpZWQgYnkgb25lIG9yIG1vcmUgb2YgSWRlbnRpdHksIEVtYWlsLCBGQklEIG9yIEdQSUQgdmFsdWVzLFxuICAgKiBhbmQgcG9wdWxhdGVkIHdpdGggdGhlIGtleS12YWx1ZXMgaW5jbHVkZWQgaW4gdGhlIHByb2ZpbGUgZGljdGlvbmFyeS5cbiAgICogSWYgeW91ciBhcHAgaXMgdXNlZCBieSBtdWx0aXBsZSB1c2VycywgeW91IGNhbiB1c2UgdGhpcyBtZXRob2QgdG8gYXNzaWduIHRoZW0gZWFjaCBhIHVuaXF1ZSBwcm9maWxlIHRvIHRyYWNrIHRoZW0gc2VwYXJhdGVseS5cbiAgICogSWYgaW5zdGVhZCB5b3Ugd2lzaCB0byBhc3NpZ24gbXVsdGlwbGUgSWRlbnRpdHksIEVtYWlsLCBGQklEIGFuZC9vciBHUElEIHZhbHVlcyB0byB0aGUgc2FtZSB1c2VyIHByb2ZpbGUsXG4gICAqIHVzZSBwcm9maWxlU2V0IHJhdGhlciB0aGFuIHRoaXMgbWV0aG9kLlxuICAgKiBJZiBub25lIG9mIElkZW50aXR5LCBFbWFpbCwgRkJJRCBvciBHUElEIGlzIGluY2x1ZGVkIGluIHRoZSBwcm9maWxlIGRpY3Rpb25hcnksXG4gICAqIGFsbCBwcm9wZXJ0aWVzIHZhbHVlcyB3aWxsIGJlIGFzc29jaWF0ZWQgd2l0aCB0aGUgY3VycmVudCB1c2VyIHByb2ZpbGUuXG4gICAqIFdoZW4gaW5pdGlhbGx5IGluc3RhbGxlZCBvbiB0aGlzIGRldmljZSwgeW91ciBhcHAgaXMgYXNzaWduZWQgYW4gXCJhbm9ueW1vdXNcIiBwcm9maWxlLlxuICAgKiBUaGUgZmlyc3QgdGltZSB5b3UgaWRlbnRpZnkgYSB1c2VyIG9uIHRoaXMgZGV2aWNlICh3aGV0aGVyIHZpYSBvblVzZXJMb2dpbiBvciBwcm9maWxlU2V0KSxcbiAgICogdGhlIFwiYW5vbnltb3VzXCIgaGlzdG9yeSBvbiB0aGUgZGV2aWNlIHdpbGwgYmUgYXNzb2NpYXRlZCB3aXRoIHRoZSBuZXdseSBpZGVudGlmaWVkIHVzZXIuXG4gICAqIFRoZW4sIHVzZSB0aGlzIG1ldGhvZCB0byBzd2l0Y2ggYmV0d2VlbiBzdWJzZXF1ZW50IHNlcGFyYXRlIGlkZW50aWZpZWQgdXNlcnMuXG4gICAqIFBsZWFzZSBub3RlIHRoYXQgc3dpdGNoaW5nIGZyb20gb25lIGlkZW50aWZpZWQgdXNlciB0byBhbm90aGVyIGlzIGEgY29zdGx5IG9wZXJhdGlvblxuICAgKiBpbiB0aGF0IHRoZSBjdXJyZW50IHNlc3Npb24gZm9yIHRoZSBwcmV2aW91cyB1c2VyIGlzIGF1dG9tYXRpY2FsbHkgY2xvc2VkXG4gICAqIGFuZCBkYXRhIHJlbGF0aW5nIHRvIHRoZSBvbGQgdXNlciByZW1vdmVkLCBhbmQgYSBuZXcgc2Vzc2lvbiBpcyBzdGFydGVkXG4gICAqIGZvciB0aGUgbmV3IHVzZXIgYW5kIGRhdGEgZm9yIHRoYXQgdXNlciByZWZyZXNoZWQgdmlhIGEgbmV0d29yayBjYWxsIHRvIENsZXZlclRhcC5cbiAgICogSW4gYWRkaXRpb24sIGFueSBnbG9iYWwgZnJlcXVlbmN5IGNhcHMgYXJlIHJlc2V0IGFzIHBhcnQgb2YgdGhlIHN3aXRjaC5cbiAgICpcbiAgICogQHBhcmFtIHByb2ZpbGUge2FueX0gb2JqZWN0XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIG9uVXNlckxvZ2luKHByb2ZpbGU6IGFueSk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIFNldCBwcm9maWxlIGF0dHJpYnV0ZXNcbiAgICpcbiAgICogQHBhcmFtIHByb2ZpbGUge2FueX0gb2JqZWN0XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHByb2ZpbGVTZXQocHJvZmlsZTogYW55KTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogR2V0IFVzZXIgUHJvZmlsZSBQcm9wZXJ0eVxuICAgKlxuICAgKiBAcGFyYW0gcHJvcGVydHlOYW1lIHtzdHJpbmd9XG4gICAqIGNhbGxzIGJhY2sgd2l0aCB2YWx1ZSBvZiBwcm9wZXJ0eU5hbWUgb3IgZmFsc2VcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgcHJvZmlsZUdldFByb3BlcnR5KHByb3BlcnR5TmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQGRlcHJlY2F0ZWQgVGhpcyBtZXRob2QgaXMgZGVwcmVjYXRlZC4gVXNlIGdldENsZXZlclRhcElEKCkgaW5zdGVhZC5cbiAgICogR2V0IGEgdW5pcXVlIENsZXZlclRhcCBpZGVudGlmaWVyIHN1aXRhYmxlIGZvciB1c2Ugd2l0aCBpbnN0YWxsIGF0dHJpYnV0aW9uIHByb3ZpZGVycy5cbiAgICogY2FsbHMgYmFjayB3aXRoIHVuaXF1ZSBDbGV2ZXJUYXAgYXR0cmlidXRpb24gaWRlbnRpZmllclxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBwcm9maWxlR2V0Q2xldmVyVGFwQXR0cmlidXRpb25JZGVudGlmaWVyKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIFRoaXMgbWV0aG9kIGlzIGRlcHJlY2F0ZWQuIFVzZSBnZXRDbGV2ZXJUYXBJRCgpIGluc3RlYWQuXG4gICAqIEdldCBVc2VyIFByb2ZpbGUgQ2xldmVyVGFwSURcbiAgICogY2FsbHMgYmFjayB3aXRoIENsZXZlclRhcElEIG9yIGZhbHNlXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHByb2ZpbGVHZXRDbGV2ZXJUYXBJRCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBHZXQgVXNlciBQcm9maWxlIENsZXZlclRhcElEXG4gICAqIGNhbGxzIGJhY2sgd2l0aCBDbGV2ZXJUYXBJRFxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRDbGV2ZXJUYXBJRCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBSZW1vdmUgdGhlIHByb3BlcnR5IHNwZWNpZmllZCBieSBrZXkgZnJvbSB0aGUgdXNlciBwcm9maWxlXG4gICAqXG4gICAqIEBwYXJhbSBrZXkge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgcHJvZmlsZVJlbW92ZVZhbHVlRm9yS2V5KGtleTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogTWV0aG9kIGZvciBzZXR0aW5nIGEgbXVsdGktdmFsdWUgdXNlciBwcm9maWxlIHByb3BlcnR5XG4gICAqXG4gICAqIEBwYXJhbSBrZXkge3N0cmluZ31cbiAgICogQHBhcmFtIHZhbHVlcyB7YW55fSBhcnJheSBvZiBzdHJpbmdzXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHByb2ZpbGVTZXRNdWx0aVZhbHVlcyhrZXk6IHN0cmluZywgdmFsdWVzOiBhbnkpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBNZXRob2QgZm9yIGFkZGluZyBhIHZhbHVlIHRvIGEgbXVsdGktdmFsdWUgdXNlciBwcm9maWxlIHByb3BlcnR5XG4gICAqXG4gICAqIEBwYXJhbSBrZXkge3N0cmluZ31cbiAgICogQHBhcmFtIHZhbHVlIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHByb2ZpbGVBZGRNdWx0aVZhbHVlKGtleTogc3RyaW5nLCB2YWx1ZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogTWV0aG9kIGZvciBhZGRpbmcgdmFsdWVzIHRvIGEgbXVsdGktdmFsdWUgdXNlciBwcm9maWxlIHByb3BlcnR5XG4gICAqXG4gICAqIEBwYXJhbSBrZXkge3N0cmluZ31cbiAgICogQHBhcmFtIHZhbHVlcyB7YW55fSBhcnJheSBvZiBzdHJpbmdzXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHByb2ZpbGVBZGRNdWx0aVZhbHVlcyhrZXk6IHN0cmluZywgdmFsdWVzOiBhbnkpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBNZXRob2QgZm9yIHJlbW92aW5nIGEgdmFsdWUgZnJvbSBhIG11bHRpLXZhbHVlIHVzZXIgcHJvZmlsZSBwcm9wZXJ0eVxuICAgKlxuICAgKiBAcGFyYW0ga2V5IHtzdHJpbmd9XG4gICAqIEBwYXJhbSB2YWx1ZSB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBwcm9maWxlUmVtb3ZlTXVsdGlWYWx1ZShrZXk6IHN0cmluZywgdmFsdWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIE1ldGhvZCBmb3IgcmVtb3ZpbmcgYSB2YWx1ZSBmcm9tIGEgbXVsdGktdmFsdWUgdXNlciBwcm9maWxlIHByb3BlcnR5XG4gICAqXG4gICAqIEBwYXJhbSBrZXkge3N0cmluZ31cbiAgICogQHBhcmFtIHZhbHVlcyB7YW55fSBhcnJheSBvZiBzdHJpbmdzXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHByb2ZpbGVSZW1vdmVNdWx0aVZhbHVlcyhrZXk6IHN0cmluZywgdmFsdWVzOiBhbnkpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBNZXRob2QgZm9yIGluY3JlbWVudGluZyBhIHZhbHVlIGZvciBhIHNpbmdsZS12YWx1ZSBwcm9maWxlIHByb3BlcnR5IChpZiBpdCBleGlzdHMpLlxuICAgKlxuICAgKiBAcGFyYW0ga2V5IHtzdHJpbmd9XG4gICAqIEBwYXJhbSB2YWx1ZSB7bnVtYmVyfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBwcm9maWxlSW5jcmVtZW50VmFsdWVCeShrZXk6IHN0cmluZyx2YWx1ZTogbnVtYmVyKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogTWV0aG9kIGZvciBkZWNyZW1lbnRpbmcgYSB2YWx1ZSBmb3IgYSBzaW5nbGUtdmFsdWUgcHJvZmlsZSBwcm9wZXJ0eSAoaWYgaXQgZXhpc3RzKS5cbiAgICpcbiAgICogQHBhcmFtIGtleSB7c3RyaW5nfVxuICAgKiBAcGFyYW0gdmFsdWUge251bWJlcn1cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgcHJvZmlsZURlY3JlbWVudFZhbHVlQnkoa2V5OiBzdHJpbmcsdmFsdWU6IG51bWJlcik6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqKioqKioqKioqKioqKioqKipcbiAgICogSW4tQXBwIENvbnRyb2xzXG4gICAqKioqKioqKioqKioqKioqKiovXG5cbiAgLyoqXG4gICAqIFN1c3BlbmRzIGFuZCBzYXZlcyBpbkFwcCBub3RpZmljYXRpb25zIHVudGlsICdyZXN1bWVJbkFwcE5vdGlmaWNhdGlvbnMnIGlzIGNhbGxlZCBmb3IgY3VycmVudCBzZXNzaW9uLlxuICAgKiBBdXRvbWF0aWNhbGx5IHJlc3VtZXMgSW5BcHAgbm90aWZpY2F0aW9ucyBkaXNwbGF5IG9uIENsZXZlclRhcCBzaGFyZWQgaW5zdGFuY2UgY3JlYXRpb24uXG4gICAqIFBlbmRpbmcgaW5BcHAgbm90aWZpY2F0aW9ucyBhcmUgZGlzcGxheWVkIG9ubHkgZm9yIGN1cnJlbnQgc2Vzc2lvbi5cbiAgICpcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc3VzcGVuZEluQXBwTm90aWZpY2F0aW9ucygpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBEaXNjYXJkcyBpbkFwcCBub3RpZmljYXRpb25zIHVudGlsICdyZXN1bWVJbkFwcE5vdGlmaWNhdGlvbnMnIGlzIGNhbGxlZCBmb3IgY3VycmVudCBzZXNzaW9uLlxuICAgKiBBdXRvbWF0aWNhbGx5IHJlc3VtZXMgSW5BcHAgbm90aWZpY2F0aW9ucyBkaXNwbGF5IG9uIENsZXZlclRhcCBzaGFyZWQgaW5zdGFuY2UgY3JlYXRpb24uXG4gICAqIFBlbmRpbmcgaW5BcHAgbm90aWZpY2F0aW9ucyBhcmUgbm90IGRpc3BsYXllZC5cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZGlzY2FyZEluQXBwTm90aWZpY2F0aW9ucygpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBSZXN1bWVzIGRpc3BsYXlpbmcgaW5BcHBzIG5vdGlmaWNhdGlvbnMgYW5kIHNob3dzIHBlbmRpbmcgaW5BcHAgbm90aWZpY2F0aW9ucyBpZiBhbnkuXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHJlc3VtZUluQXBwTm90aWZpY2F0aW9ucygpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBEZWxldGVzIGFsbCBpbWFnZXMgYW5kIGdpZnMgd2hpY2ggYXJlIHByZWxvYWRlZCBmb3IgaW5hcHBzIGluIGNzIG1vZGUuXG4gICAqXG4gICAqIEBwYXJhbSBleHBpcmVkT25seSB7Ym9vbGVhbn0gLSB0byBjbGVhciBvbmx5IGFzc2V0cyB3aGljaCB3aWxsIG5vdCBiZSBuZWVkZWQgZnVydGhlciBmb3IgaW5hcHBzXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGNsZWFySW5BcHBSZXNvdXJjZXMoZXhwaXJlZE9ubHk6IGJvb2xlYW4pOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBEZWxldGVzIGFsbCB0eXBlcyBvZiBmaWxlcyB3aGljaCBhcmUgcHJlbG9hZGVkIGZvciBTREsgZmVhdHVyZXMgbGlrZSBjdXN0b20gaW4tYXBwIHRlbXBsYXRlcywgYXBwIGZ1bmN0aW9ucyBhbmQgdmFyaWFibGVzIGV0Yy5cbiAgICpcbiAgICogQHBhcmFtIGV4cGlyZWRPbmx5IHtib29sZWFufSAtIHRvIGNsZWFyIG9ubHkgYXNzZXRzIHdoaWNoIHdpbGwgbm90IGJlIG5lZWRlZCBmdXJ0aGVyIGZvciBpbmFwcHNcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gICAgQENvcmRvdmEoKVxuICAgIGNsZWFyRmlsZVJlc291cmNlcyhleHBpcmVkT25seTogYm9vbGVhbik6IFByb21pc2U8YW55PiB7XG4gICAgICByZXR1cm47XG4gICAgfVxuXG4gIC8qKlxuICAgKiBGZXRjaGVzIEluIEFwcHMgZnJvbSBzZXJ2ZXIuXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGZldGNoSW5BcHBzKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cblxuICAvKioqKioqKioqKioqKioqKioqKlxuICAgKiBTZXNzaW9uXG4gICAqKioqKioqKioqKioqKioqKiovXG5cbiAgLyoqXG4gICAqIEdldCBTZXNzaW9uIEVsYXBzZWQgVGltZVxuICAgKiBjYWxscyBiYWNrIHdpdGggc2Vjb25kc1xuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBzZXNzaW9uR2V0VGltZUVsYXBzZWQoKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQGRlcHJlY2F0ZWQgLSBVc2UgZ2V0VXNlckFwcExhdW5jaENvdW50KCkgaW5zdGVhZFxuICAgKiBHZXQgU2Vzc2lvbiBUb3RhbCBWaXNpdHNcbiAgICogY2FsbHMgYmFjayB3aXRoIHdpdGggaW50IG9yIC0xXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHNlc3Npb25HZXRUb3RhbFZpc2l0cygpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBHZXQgU2Vzc2lvbiBTY3JlZW4gQ291bnRcbiAgICogY2FsbHMgYmFjayB3aXRoIHdpdGggaW50XG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHNlc3Npb25HZXRTY3JlZW5Db3VudCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBAZGVwcmVjYXRlZCAtICBVc2UgZ2V0VXNlckxhc3RWaXNpdFRzKCkgaW5zdGVhZFxuICAgKiBHZXQgU2Vzc2lvbiBQcmV2aW91cyBWaXNpdCBUaW1lXG4gICAqIGNhbGxzIGJhY2sgd2l0aCB3aXRoIGVwb2NoIHNlY29uZHMgb3IgLTFcbiAgICpcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc2Vzc2lvbkdldFByZXZpb3VzVmlzaXRUaW1lKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEdldCBTZXNzc2lvbiBSZWZlcnJlciBVVE0gZGV0YWlsc1xuICAgKiBvYmplY3Qge1wic291cmNlXCI6IDxzdHJpbmc+LCBcIm1lZGl1bVwiOiA8c3RyaW5nPiwgXCJjYW1wYWlnblwiOiA8c3RyaW5nPn0gb3IgZW1wdHkgb2JqZWN0XG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHNlc3Npb25HZXRVVE1EZXRhaWxzKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIENhbGwgdGhpcyB0byBtYW51YWxseSB0cmFjayB0aGUgdXRtIGRldGFpbHMgZm9yIGFuIGluY29taW5nIGluc3RhbGwgcmVmZXJyZXJcbiAgICpcbiAgICogQHBhcmFtIHNvdXJjZSB7c3RyaW5nfVxuICAgKiBAcGFyYW0gbWVkaXVtIHtzdHJpbmd9XG4gICAqIEBwYXJhbSBjYW1wYWlnbiB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBwdXNoSW5zdGFsbFJlZmVycmVyKHNvdXJjZTogc3RyaW5nLCBtZWRpdW06IHN0cmluZywgY2FtcGFpZ246IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqKioqKioqKioqKioqKioqKioqKioqKioqKipcbiAgICogTm90aWZpY2F0aW9uIEluYm94IG1ldGhvZHNcbiAgICoqKioqKioqKioqKioqKioqKioqKioqKioqKiovXG5cbiAgLyoqXG4gICAqIENhbGwgdGhpcyBtZXRob2QgdG8gaW5pdGlhbGl6ZSB0aGUgQXBwIEluYm94XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGluaXRpYWxpemVJbmJveCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgbWV0aG9kIHRvIGdldCB0aGUgY291bnQgb2YgdW5yZWFkIEluYm94IG1lc3NhZ2VzXG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldEluYm94TWVzc2FnZVVucmVhZENvdW50KCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIENhbGwgdGhpcyBtZXRob2QgdG8gZ2V0IHRoZSBjb3VudCBvZiB0b3RhbCBJbmJveCBtZXNzYWdlc1xuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRJbmJveE1lc3NhZ2VDb3VudCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgbWV0aG9kIHRvIG9wZW4gdGhlIEFwcCBJbmJveFxuICAgKlxuICAgKiBAcGFyYW0gc3R5bGVDb25maWcgOiBhbnkgb3IgZW1wdHkgb2JqZWN0XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHNob3dJbmJveChzdHlsZUNvbmZpZzogYW55KTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQ2FsbCB0aGlzIHRvIEZldGNoIGFsbCBJbmJveCBNZXNzYWdlc1xuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRBbGxJbmJveE1lc3NhZ2VzKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIENhbGwgdGhpcyB0byBGZXRjaCBhbGwgVW5yZWFkIEluYm94IE1lc3NhZ2VzXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldFVucmVhZEluYm94TWVzc2FnZXMoKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQ2FsbCB0aGlzIHRvIEZldGNoIEluYm94IE1lc3NhZ2UgRm9yIElkXG4gICAqXG4gICAqIEBwYXJhbSBtZXNzYWdlSWQge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZ2V0SW5ib3hNZXNzYWdlRm9ySWQobWVzc2FnZUlkOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgdG8gRGVsZXRlIEluYm94IE1lc3NhZ2UgRm9yIElkXG4gICAqXG4gICAqIEBwYXJhbSBtZXNzYWdlSWQge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZGVsZXRlSW5ib3hNZXNzYWdlRm9ySWQobWVzc2FnZUlkOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgbWV0aG9kIHRvIGRlbGV0ZSBidWxrIEluYm94IE1lc3NhZ2VzIGZvciBHaXZlbiBNZXNzYWdlIElkc1xuICAgKlxuICAgKiBAcGFyYW0gbWVzc2FnZUlkcyB7YW55fSBhcnJheSBvZiBzdHJpbmdzXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGRlbGV0ZUluYm94TWVzc2FnZXNGb3JJZHMobWVzc2FnZUlkczogYW55KTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQ2FsbCB0aGlzIHRvIE1hcmsgUmVhZCBJbmJveCBNZXNzYWdlIEZvciBJZFxuICAgKlxuICAgKiBAcGFyYW0gbWVzc2FnZUlkIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIG1hcmtSZWFkSW5ib3hNZXNzYWdlRm9ySWQobWVzc2FnZUlkOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgdG8gTWFyayBSZWFkIEluYm94IE1lc3NhZ2VzIEZvciBJZHMgaW4gYnVsa1xuICAgKlxuICAgKiBAcGFyYW0gbWVzc2FnZUlkcyB7YW55fSBhcnJheSBvZiBzdHJpbmdzXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIG1hcmtSZWFkSW5ib3hNZXNzYWdlc0ZvcklkcyhtZXNzYWdlSWRzOiBhbnkpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgdG8gZGlzbWlzcyBJbmJveFxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBkaXNtaXNzSW5ib3goKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQ2FsbCB0aGlzIHRvIE1hcmsgUHVzaCBJbmJveCBOb3RpZmljYXRpb24gVmlld2VkIEV2ZW50IGZvciBJZFxuICAgKlxuICAgKiBAcGFyYW0gbWVzc2FnZUlkIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHB1c2hJbmJveE5vdGlmaWNhdGlvblZpZXdlZEV2ZW50Rm9ySWQobWVzc2FnZUlkOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgdG8gTWFyayBQdXNoIEluYm94IE5vdGlmaWNhdGlvbiBDbGlja2VkIEV2ZW50IGZvciBJZFxuICAgKlxuICAgKiBAcGFyYW0gbWVzc2FnZUlkIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHB1c2hJbmJveE5vdGlmaWNhdGlvbkNsaWNrZWRFdmVudEZvcklkKG1lc3NhZ2VJZDogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQ2FsbCB0aGlzIHRvIEdldCBBbGwgRGlzcGxheSBVbml0c1xuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRBbGxEaXNwbGF5VW5pdHMoKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQ2FsbCB0aGlzIHRvIEdldCBEaXNwbGF5IFVuaXQgRm9yIElkXG4gICAqXG4gICAqIEBwYXJhbSBpZCB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXREaXNwbGF5VW5pdEZvcklkKGlkOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgdG8gUHVzaCBEaXNwbGF5VW5pdCBWaWV3ZWQgRXZlbnQgZm9yIElEXG4gICAqXG4gICAqIEBwYXJhbSBpZCB7c3RyaW5nfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBwdXNoRGlzcGxheVVuaXRWaWV3ZWRFdmVudEZvcklEKGlkOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsIHRoaXMgdG8gUHVzaCBEaXNwbGF5VW5pdCBDbGlja2VkIEV2ZW50IGZvciBJRFxuICAgKlxuICAgKiBAcGFyYW0gaWQge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgcHVzaERpc3BsYXlVbml0Q2xpY2tlZEV2ZW50Rm9ySUQoaWQ6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gU2luY2UgdmVyc2lvbiAyLjcuMCBhbmQgd2lsbCBiZSByZW1vdmVkIGluIHRoZSBmdXR1cmUgdmVyc2lvbnMgb2YgdGhpcyBTREsuXG4gICAqIENhbGwgdGhpcyB0byBHZXQgRmVhdHVyZSBGbGFnIGZvciBrZXlcbiAgICpcbiAgICogQHBhcmFtIGtleSB7c3RyaW5nfVxuICAgKiBAcGFyYW0gZGVmYXVsdFZhbHVlIHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldEZlYXR1cmVGbGFnKGtleTogc3RyaW5nLCBkZWZhdWx0VmFsdWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gU2luY2UgdmVyc2lvbiAyLjcuMCBhbmQgd2lsbCBiZSByZW1vdmVkIGluIHRoZSBmdXR1cmUgdmVyc2lvbnMgb2YgdGhpcyBTREsuXG4gICAqIENhbGwgdGhpcyB0byBTZXQgRGVmYXVsdHMgZm9yIFByb2R1Y3QgQ29uZmlnXG4gICAqXG4gICAqIEBwYXJhbSBkZWZhdWx0cyB7YW55fVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBzZXREZWZhdWx0c01hcChkZWZhdWx0czogYW55KTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQGRlcHJlY2F0ZWQgLSBTaW5jZSB2ZXJzaW9uIDIuNy4wIGFuZCB3aWxsIGJlIHJlbW92ZWQgaW4gdGhlIGZ1dHVyZSB2ZXJzaW9ucyBvZiB0aGlzIFNESy5cbiAgICogQ2FsbCB0aGlzIGZvciBQcm9kdWN0IENvbmZpZyBGZXRjaFxuICAgKlxuICAgKiBAcGFyYW0gZGVmYXVsdHMge2FueX1cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZmV0Y2goKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQGRlcHJlY2F0ZWQgLSBTaW5jZSB2ZXJzaW9uIDIuNy4wIGFuZCB3aWxsIGJlIHJlbW92ZWQgaW4gdGhlIGZ1dHVyZSB2ZXJzaW9ucyBvZiB0aGlzIFNESy5cbiAgICogQ2FsbCB0aGlzIGZvciBQcm9kdWN0IENvbmZpZyBGZXRjaCB3aXRoIE1pbiBJbnRlcnZhbFxuICAgKlxuICAgKiBAcGFyYW0gdGltZUludGVydmFsIHtudW1iZXJ9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGZldGNoV2l0aE1pbmltdW1GZXRjaEludGVydmFsSW5TZWNvbmRzKHRpbWVJbnRlcnZhbDogbnVtYmVyKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQGRlcHJlY2F0ZWQgLSBTaW5jZSB2ZXJzaW9uIDIuNy4wIGFuZCB3aWxsIGJlIHJlbW92ZWQgaW4gdGhlIGZ1dHVyZSB2ZXJzaW9ucyBvZiB0aGlzIFNESy5cbiAgICogQ2FsbCB0aGlzIGZvciBQcm9kdWN0IENvbmZpZyBBY3RpdmF0ZVxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBhY3RpdmF0ZSgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBAZGVwcmVjYXRlZCAtIFNpbmNlIHZlcnNpb24gMi43LjAgYW5kIHdpbGwgYmUgcmVtb3ZlZCBpbiB0aGUgZnV0dXJlIHZlcnNpb25zIG9mIHRoaXMgU0RLLlxuICAgKiBDYWxsIHRoaXMgZm9yIFByb2R1Y3QgQ29uZmlnIEZldGNoIGFuZCBBY3RpdmF0ZVxuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBmZXRjaEFuZEFjdGl2YXRlKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gU2luY2UgdmVyc2lvbiAyLjcuMCBhbmQgd2lsbCBiZSByZW1vdmVkIGluIHRoZSBmdXR1cmUgdmVyc2lvbnMgb2YgdGhpcyBTREsuXG4gICAqIENhbGwgdGhpcyB0byBzZXQgUHJvZHVjdCBDb25maWcgRmV0Y2ggd2l0aCBNaW4gSW50ZXJ2YWxcbiAgICpcbiAgICogQHBhcmFtIHRpbWVJbnRlcnZhbCB7bnVtYmVyfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBzZXRNaW5pbXVtRmV0Y2hJbnRlcnZhbEluU2Vjb25kcyh0aW1lSW50ZXJ2YWw6IG51bWJlcik6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gU2luY2UgdmVyc2lvbiAyLjcuMCBhbmQgd2lsbCBiZSByZW1vdmVkIGluIHRoZSBmdXR1cmUgdmVyc2lvbnMgb2YgdGhpcyBTREsuXG4gICAqIENhbGwgdGhpcyB0byBHZXQgTGFzdCBGZXRjaCBUaW1lIEludGVydmFsXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldExhc3RGZXRjaFRpbWVTdGFtcEluTWlsbGlzKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gU2luY2UgdmVyc2lvbiAyLjcuMCBhbmQgd2lsbCBiZSByZW1vdmVkIGluIHRoZSBmdXR1cmUgdmVyc2lvbnMgb2YgdGhpcyBTREsuXG4gICAqIENhbGwgdGhpcyB0byBHZXQgU3RyaW5nXG4gICAqXG4gICAqIEBwYXJhbSBrZXkge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZ2V0U3RyaW5nKGtleTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQGRlcHJlY2F0ZWQgLSBTaW5jZSB2ZXJzaW9uIDIuNy4wIGFuZCB3aWxsIGJlIHJlbW92ZWQgaW4gdGhlIGZ1dHVyZSB2ZXJzaW9ucyBvZiB0aGlzIFNESy5cbiAgICogQ2FsbCB0aGlzIHRvIEdldCBCb29sZWFuXG4gICAqXG4gICAqIEBwYXJhbSBrZXkge3N0cmluZ31cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgZ2V0Qm9vbGVhbihrZXk6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gU2luY2UgdmVyc2lvbiAyLjcuMCBhbmQgd2lsbCBiZSByZW1vdmVkIGluIHRoZSBmdXR1cmUgdmVyc2lvbnMgb2YgdGhpcyBTREsuXG4gICAqIENhbGwgdGhpcyB0byBHZXQgTG9uZ1xuICAgKlxuICAgKiBAcGFyYW0ga2V5IHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldExvbmcoa2V5OiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBAZGVwcmVjYXRlZCAtIFNpbmNlIHZlcnNpb24gMi43LjAgYW5kIHdpbGwgYmUgcmVtb3ZlZCBpbiB0aGUgZnV0dXJlIHZlcnNpb25zIG9mIHRoaXMgU0RLLlxuICAgKiBDYWxsIHRoaXMgdG8gR2V0IERvdWJsZVxuICAgKlxuICAgKiBAcGFyYW0ga2V5IHtzdHJpbmd9XG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldERvdWJsZShrZXk6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEBkZXByZWNhdGVkIC0gU2luY2UgdmVyc2lvbiAyLjcuMCBhbmQgd2lsbCBiZSByZW1vdmVkIGluIHRoZSBmdXR1cmUgdmVyc2lvbnMgb2YgdGhpcyBTREsuXG4gICAqIENhbGwgdGhpcyB0byBSZXNldCBQcm9kdWN0IENvbmZpZ1xuICAgKlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICByZXNldCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKioqKioqKioqKioqKioqKioqKioqKioqKioqXG4gICAqIFByb2R1Y3QgRXhwZXJpZW5jZXMgbWV0aG9kc1xuICAgKioqKioqKioqKioqKioqKioqKioqKioqKioqKi9cblxuICAvKipcbiAgICpcbiAgICogVXBsb2FkcyB2YXJpYWJsZXMgdG8gdGhlIHNlcnZlci4gUmVxdWlyZXMgRGV2ZWxvcG1lbnQvRGVidWcgYnVpbGQvY29uZmlndXJhdGlvbi5cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc3luY1ZhcmlhYmxlcygpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBVcGxvYWRzIHZhcmlhYmxlcyB0byB0aGUgc2VydmVyLlxuICAgKiBAcGFyYW0ge2Jvb2xlYW59IGlzUHJvZHVjdGlvbiBQcm92aWRlIGB0cnVlYCBpZiB2YXJpYWJsZXMgbXVzdCBiZSBzeW5jIGluIFByb2R1Y3R1b24gYnVpbGQvY29uZmlndXJhdGlvbi5cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICpcbiAgICpcbiAgICogTm90ZTogVGhpcyBpcyBOTy1PUCBpbiBBbmRyb2lkXG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHN5bmNWYXJpYWJsZXNpblByb2QoaXNQcm9kdWN0aW9uOiBib29sZWFuKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogRm9yY2VzIHZhcmlhYmxlcyB0byB1cGRhdGUgZnJvbSB0aGUgc2VydmVyLlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBmZXRjaFZhcmlhYmxlcygpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDcmVhdGUgdmFyaWFibGVzLlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKiBAcGFyYW0ge29iamVjdH0gdmFyaWFibGVzIFRoZSBKU09OIE9iamVjdCBzcGVjaWZ5aW5nIHRoZSB2YXJpYmxlcyB0byBiZSBjcmVhdGVkLlxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBkZWZpbmVWYXJpYWJsZXModmFyaWFibGVzOiBhbnkpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDcmVhdGUgRmlsZSBWYXJpYWJsZVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKiBAcGFyYW0ge3N0cmluZ30gdmFyaWFibGUgVGhlIFN0cmluZyBzcGVjaWZ5aW5nIHRoZSBuYW1lIG9mIGZpbGUgdmFyaWJsZSB0byBiZSBjcmVhdGVkLlxuICAgKi9cbiAgICBAQ29yZG92YSgpXG4gICAgZGVmaW5lRmlsZVZhcmlhYmxlKHZhcmlhYmxlOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgICAgcmV0dXJuO1xuICAgIH1cblxuICAvKipcbiAgICogR2V0IGEgdmFyaWFibGUgb3IgYSBncm91cCBmb3IgdGhlIHNwZWNpZmllZCBuYW1lLlxuICAgKiBAcGFyYW0ge3N0cmluZ30gbmFtZSAtIG5hbWUuXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGdldFZhcmlhYmxlKG5hbWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEdldCBhbGwgdmFyaWFibGVzIHZpYSBhIEpTT04gb2JqZWN0LlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBnZXRWYXJpYWJsZXMoKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogQWRkcyBhIGNhbGxiYWNrIHRvIGJlIGludm9rZWQgd2hlbiB2YXJpYWJsZXMgYXJlIGluaXRpYWxpc2VkIHdpdGggc2VydmVyIHZhbHVlcy4gV2lsbCBiZSBjYWxsZWQgZWFjaCB0aW1lIG5ldyB2YWx1ZXMgYXJlIGZldGNoZWQuXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIG9uVmFyaWFibGVzQ2hhbmdlZCgpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBDYWxsZWQgd2hlbiB0aGUgdmFsdWUgb2YgdGhlIHZhcmlhYmxlIGNoYW5nZXMuXG4gICAqIEBwYXJhbSB7bmFtZX0gc3RyaW5nIHRoZSBuYW1lIG9mIHRoZSB2YXJpYWJsZVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBvblZhbHVlQ2hhbmdlZChuYW1lOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG5cbiAgLyoqXG4gICAqIENhbGxlZCB3aGVuIHRoZSB2YWx1ZSBvZiB0aGUgZmlsZSB2YXJpYWJsZSBpcyBkb3dubG9hZGVkIGFuZCByZWFkeVxuICAgKiBAcGFyYW0ge25hbWV9IHN0cmluZyB0aGUgbmFtZSBvZiB0aGUgdmFyaWFibGVcbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgb25GaWxlVmFsdWVDaGFuZ2VkKG5hbWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEFkZHMgYSBjYWxsYmFjayB0byBiZSBpbnZva2VkIHdoZW4gdmFyaWFibGVzIGFyZSBpbml0aWFsaXNlZCB3aXRoIHNlcnZlciB2YWx1ZXMuIFdpbGwgYmUgY2FsbGVkIG9ubHkgb25jZSBvbiBhcHAgc3RhcnQsIG9yIHdoZW4gYWRkZWQgaWYgc2VydmVyIHZhbHVlcyBhcmUgYWxyZWFkeSByZWNlaXZlZFxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBvbk9uZVRpbWVWYXJpYWJsZXNDaGFuZ2VkKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEFkZHMgYSBjYWxsYmFjayB0byBiZSBpbnZva2VkIHdoZW4gbm8gZmlsZXMgbmVlZCB0byBiZSBkb3dubG9hZGVkIG9yIGFsbCBkb3dubG9hZHMgaGF2ZSBiZWVuIGNvbXBsZXRlZC4gSXQgaXMgY2FsbGVkIGVhY2ggdGltZSBuZXcgdmFsdWVzIGFyZSBmZXRjaGVkIGFuZCBkb3dubG9hZHMgYXJlIGNvbXBsZXRlZC5cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgb25WYXJpYWJsZXNDaGFuZ2VkQW5kTm9Eb3dubG9hZHNQZW5kaW5nKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICAqIEFkZHMgYSBjYWxsYmFjayB0byBiZSBpbnZva2VkIG9ubHkgb25jZSBmb3Igd2hlbiBuZXcgdmFsdWVzIGFyZSBmZXRjaGVkIGFuZCBkb3dubG9hZGVkXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIG9uY2VWYXJpYWJsZXNDaGFuZ2VkQW5kTm9Eb3dubG9hZHNQZW5kaW5nKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cblxuICAvKioqKioqKioqKioqKioqKioqKioqKioqKioqKlxuICAgKiBDdXN0b20gVGVtcGxhdGVzIG1ldGhvZHNcbiAgICoqKioqKioqKioqKioqKioqKioqKioqKioqKiovXG5cbiAgLyoqXG4gICAqXG4gICAqIFVwbG9hZHMgQ3VzdG9tIGluLWFwcCB0ZW1wbGF0ZXMgYW5kIGFwcCBmdW5jdGlvbnMgdG8gdGhlIHNlcnZlci4gUmVxdWlyZXMgRGV2ZWxvcG1lbnQvRGVidWcgYnVpbGQvY29uZmlndXJhdGlvbi5cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc3luY0N1c3RvbVRlbXBsYXRlcygpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBVcGxvYWRzIEN1c3RvbSBpbi1hcHAgdGVtcGxhdGVzIGFuZCBhcHAgZnVuY3Rpb25zIHRvIHRoZSBzZXJ2ZXIuXG4gICAqIEBwYXJhbSB7Ym9vbGVhbn0gaXNQcm9kdWN0aW9uIFByb3ZpZGUgYHRydWVgIGlmIHRlbXBsYXRlcyBtdXN0IGJlIHN5bmMgaW4gUHJvZHVjdHVvbiBidWlsZC9jb25maWd1cmF0aW9uLlxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKlxuICAgKlxuICAgKiBOb3RlOiBUaGlzIGlzIE5PLU9QIGluIEFuZHJvaWRcbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgc3luY0N1c3RvbVRlbXBsYXRlc0luUHJvZChpc1Byb2R1Y3Rpb246IGJvb2xlYW4pOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAqIE5vdGlmeSB0aGUgU0RLIHRoYXQgYW4gYWN0aXZlIGN1c3RvbSB0ZW1wbGF0ZSBpcyBkaXNtaXNzZWQuIFRoZSBhY3RpdmUgY3VzdG9tIHRlbXBsYXRlIGlzIGNvbnNpZGVyZWQgdG8gYmVcbiAgKiB2aXNpYmxlIHRvIHRoZSB1c2VyIHVudGlsIHRoaXMgbWV0aG9kIGlzIGNhbGxlZC4gU2luY2UgdGhlIFNESyBjYW4gc2hvdyBvbmx5IG9uZSBJbkFwcCBtZXNzYWdlIGF0IGEgdGltZSwgYWxsXG4gICogb3RoZXIgbWVzc2FnZXMgd2lsbCBiZSBxdWV1ZWQgdW50aWwgdGhlIGN1cnJlbnQgb25lIGlzIGRpc21pc3NlZC5cbiAgKiBAcGFyYW0ge3N0cmluZ30gdGVtcGxhdGVOYW1lIFRoZSBuYW1lIG9mIHRoZSBhY3RpdmUgdGVtcGxhdGVcbiAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAqL1xuICBAQ29yZG92YSgpXG4gIGN1c3RvbVRlbXBsYXRlU2V0RGlzbWlzc2VkKHRlbXBsYXRlTmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuXG4gIC8qKlxuICAqIE5vdGlmeSB0aGUgU0RLIHRoYXQgYW4gYWN0aXZlIGN1c3RvbSB0ZW1wbGF0ZSBpcyBwcmVzZW50ZWQgdG8gdGhlIHVzZXIuXG4gICogQHBhcmFtIHtzdHJpbmd9IHRlbXBsYXRlTmFtZSBUaGUgbmFtZSBvZiB0aGUgYWN0aXZlIHRlbXBsYXRlXG4gICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgKi9cbiAgQENvcmRvdmEoKVxuICBjdXN0b21UZW1wbGF0ZVNldFByZXNlbnRlZCh0ZW1wbGF0ZU5hbWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICogVHJpZ2dlciBhIGN1c3RvbSB0ZW1wbGF0ZSBhY3Rpb24gYXJndW1lbnQgYnkgbmFtZS5cbiAgKlxuICAqIEBwYXJhbSB7c3RyaW5nfSB0ZW1wbGF0ZU5hbWUgVGhlIG5hbWUgb2YgYW4gYWN0aXZlIHRlbXBsYXRlIGZvciB3aGljaCB0aGUgYWN0aW9uIGlzIGRlZmluZWRcbiAgKiBAcGFyYW0ge3N0cmluZ30gYXJnTmFtZSBUaGUgYWN0aW9uIGFyZ3VtZW50IG5hXG4gICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgKi9cbiAgQENvcmRvdmEoKVxuICBjdXN0b21UZW1wbGF0ZVJ1bkFjdGlvbih0ZW1wbGF0ZU5hbWU6IHN0cmluZywgYXJnTmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgKiBSZXRyaWV2ZSBhIHN0cmluZyBhcmd1bWVudCBieSBuYW1lLlxuICAqXG4gICogQHBhcmFtIHtzdHJpbmd9IHRlbXBsYXRlTmFtZSBUaGUgbmFtZSBvZiBhbiBhY3RpdmUgdGVtcGxhdGUgZm9yIHdoaWNoIHRoZSBhcmd1bWVudCBpcyBkZWZpbmVkXG4gICogQHBhcmFtIHtzdHJpbmd9IGFyZ05hbWUgVGhlIGFjdGlvbiBhcmd1bWVudCBuYW1lXG4gICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgKi9cbiAgQENvcmRvdmEoKVxuICBjdXN0b21UZW1wbGF0ZUdldFN0cmluZ0FyZyh0ZW1wbGF0ZU5hbWU6IHN0cmluZywgYXJnTmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgKiBSZXRyaWV2ZSBhIG51bWJlciBhcmd1bWVudCBieSBuYW1lLlxuICAqXG4gICogQHBhcmFtIHtzdHJpbmd9IHRlbXBsYXRlTmFtZSBUaGUgbmFtZSBvZiBhbiBhY3RpdmUgdGVtcGxhdGUgZm9yIHdoaWNoIHRoZSBhcmd1bWVudCBpcyBkZWZpbmVkXG4gICogQHBhcmFtIHtzdHJpbmd9IGFyZ05hbWUgVGhlIGFjdGlvbiBhcmd1bWVudCBuYW1lXG4gICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgKi9cbiAgQENvcmRvdmEoKVxuICBjdXN0b21UZW1wbGF0ZUdldE51bWJlckFyZyh0ZW1wbGF0ZU5hbWU6IHN0cmluZywgYXJnTmFtZTogc3RyaW5nKTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgKiBSZXRyaWV2ZSBhIGJvb2xlYW4gYXJndW1lbnQgYnkgbmFtZS5cbiAgKlxuICAqIEBwYXJhbSB7c3RyaW5nfSB0ZW1wbGF0ZU5hbWUgVGhlIG5hbWUgb2YgYW4gYWN0aXZlIHRlbXBsYXRlIGZvciB3aGljaCB0aGUgYXJndW1lbnQgaXMgZGVmaW5lZFxuICAqIEBwYXJhbSB7c3RyaW5nfSBhcmdOYW1lIFRoZSBhY3Rpb24gYXJndW1lbnQgbmFtZVxuICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICovXG4gIEBDb3Jkb3ZhKClcbiAgY3VzdG9tVGVtcGxhdGVHZXRCb29sZWFuQXJnKHRlbXBsYXRlTmFtZTogc3RyaW5nLCBhcmdOYW1lOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAqIFJldHJpZXZlIGEgZmlsZSBhcmd1bWVudCBieSBuYW1lLlxuICAqXG4gICogQHBhcmFtIHtzdHJpbmd9IHRlbXBsYXRlTmFtZSBUaGUgbmFtZSBvZiBhbiBhY3RpdmUgdGVtcGxhdGUgZm9yIHdoaWNoIHRoZSBhcmd1bWVudCBpcyBkZWZpbmVkXG4gICogQHBhcmFtIHtzdHJpbmd9IGFyZ05hbWUgVGhlIGFjdGlvbiBhcmd1bWVudCBuYW1lXG4gICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgKi9cbiAgQENvcmRvdmEoKVxuICBjdXN0b21UZW1wbGF0ZUdldEZpbGVBcmcodGVtcGxhdGVOYW1lOiBzdHJpbmcsIGFyZ05hbWU6IHN0cmluZyk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cbiAgLyoqXG4gICogUmV0cmlldmUgYW4gb2JqZWN0IGFyZ3VtZW50IGJ5IG5hbWUuXG4gICpcbiAgKiBAcGFyYW0ge3N0cmluZ30gdGVtcGxhdGVOYW1lIFRoZSBuYW1lIG9mIGFuIGFjdGl2ZSB0ZW1wbGF0ZSBmb3Igd2hpY2ggdGhlIGFyZ3VtZW50IGlzIGRlZmluZWRcbiAgKiBAcGFyYW0ge3N0cmluZ30gYXJnTmFtZSBUaGUgYWN0aW9uIGFyZ3VtZW50IG5hbWVcbiAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAqL1xuICBAQ29yZG92YSgpXG4gIGN1c3RvbVRlbXBsYXRlR2V0T2JqZWN0QXJnKHRlbXBsYXRlTmFtZTogc3RyaW5nLCBhcmdOYW1lOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAqIEdldCBhIHN0cmluZyByZXByZXNlbnRhdGlvbiBvZiBhbiBhY3RpdmUncyB0ZW1wbGF0ZSBjb250ZXh0IHdpdGggaW5mb3JtYXRpb24gYWJvdXQgYWxsIGFyZ3VtZW50cy5cbiAgKiBAcGFyYW0ge3N0cmluZ30gdGVtcGxhdGVOYW1lIFRoZSBuYW1lIG9mIGFuIGFjdGl2ZSB0ZW1wbGF0ZVxuICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICovXG4gIEBDb3Jkb3ZhKClcbiAgY3VzdG9tVGVtcGxhdGVDb250ZXh0VG9TdHJpbmcodGVtcGxhdGVOYW1lOiBzdHJpbmcpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKioqKioqKioqKioqKioqKioqKioqKioqKioqXG4gICAqIEFuZHJvaWQgMTMgUHVzaCBQcmltZXJcbiAgICoqKioqKioqKioqKioqKioqKioqKioqKioqKiovXG5cbiAgLyoqXG4gICAqIE1ldGhvZCB0byBwcm9tcHQgdGhlIHB1c2ggcHJpbWVyIGZvciBhbmRyb2lkIDEzIG9ud2FyZHMuXG4gICAqIEBwYXJhbSB7b2JqZWN0fSB2YWx1ZSAtIGtleS12YWx1ZSBiZWxvbmdzIHRvIHRoZSBsb2NhbEluQXBwIHByb3BlcnRpZXMuIFJlZmVyIGRvY3VtZW50YXRpb24gZm9yIGRldGFpbHMuXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIHByb21wdFB1c2hQcmltZXIobG9jYWxJbkFwcE9iamVjdDogYW55KTogUHJvbWlzZTxhbnk+IHtcbiAgICByZXR1cm47XG4gIH1cblxuICAvKipcbiAgICogTWV0aG9kIHRvIHByb21wdCB0aGUgaGFyZCBwZXJtaXNzaW9uIGRpYWxvZyBkaXJlY3RseSwgaWYgdGhlIHB1c2ggcHJpbWVyIGlzIG5vdCByZXF1aXJlZC5cbiAgICogQHBhcmFtIHtzdHJpbmd9IHNob3dGYWxsYmFja1NldHRpbmdzIC0gSWYgdGhlIHZhbHVlIGlzIHRydWUgdGhlbiBTREsgc2hvd3MgYW4gYWxlcnQgZGlhbG9nIHdoaWNoIHJvdXRlcyB0byBhcHAncyBub3RpZmljYXRpb24gc2V0dGluZ3MgcGFnZS5cbiAgICogQHJldHVybnMge1Byb21pc2U8YW55Pn1cbiAgICovXG4gIEBDb3Jkb3ZhKClcbiAgcHJvbXB0Rm9yUHVzaFBlcm1pc3Npb24oc2hvd0ZhbGxiYWNrU2V0dGluZ3M6IGJvb2xlYW4pOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxuXG4gIC8qKlxuICAgKiBSZXR1cm5zIHRydWUvZmFsc2UgYmFzZWQgb24gd2hldGhlciBwdXNoIHBlcm1pc3Npb24gaXMgZ3JhbnRlZCBvciBkZW5pZWQuXG4gICAqXG4gICAqIEByZXR1cm5zIHtQcm9taXNlPGFueT59XG4gICAqL1xuICBAQ29yZG92YSgpXG4gIGlzUHVzaFBlcm1pc3Npb25HcmFudGVkKCk6IFByb21pc2U8YW55PiB7XG4gICAgcmV0dXJuO1xuICB9XG5cblxuICAvKioqKioqKioqKioqKioqKioqKlxuICAgKiBEZXZlbG9wZXIgT3B0aW9uc1xuICAgKioqKioqKioqKioqKioqKioqL1xuICAvKipcbiAgICogMCBpcyBvZmYsIDEgaXMgaW5mbywgMiBpcyBkZWJ1ZywgZGVmYXVsdCBpcyAxXG4gICAqXG4gICAqIEBwYXJhbSBsZXZlbCB7bnVtYmVyfVxuICAgKiBAcmV0dXJucyB7UHJvbWlzZTxhbnk+fVxuICAgKi9cbiAgQENvcmRvdmEoKVxuICBzZXREZWJ1Z0xldmVsKGxldmVsOiBudW1iZXIpOiBQcm9taXNlPGFueT4ge1xuICAgIHJldHVybjtcbiAgfVxufVxuIl19
-
-/***/ },
-
 /***/ 58513
 /*!******************************************************************************!*\
   !*** ./node_modules/@awesome-cordova-plugins/core/awesome-cordova-plugin.js ***!
@@ -1664,15 +1253,77 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   CapacitorCookies: () => (/* binding */ CapacitorCookies),
 /* harmony export */   CapacitorException: () => (/* binding */ CapacitorException),
 /* harmony export */   CapacitorHttp: () => (/* binding */ CapacitorHttp),
+/* harmony export */   CapacitorPlatforms: () => (/* binding */ CapacitorPlatforms),
 /* harmony export */   ExceptionCode: () => (/* binding */ ExceptionCode),
+/* harmony export */   Plugins: () => (/* binding */ Plugins),
 /* harmony export */   WebPlugin: () => (/* binding */ WebPlugin),
 /* harmony export */   WebView: () => (/* binding */ WebView),
+/* harmony export */   addPlatform: () => (/* binding */ addPlatform),
 /* harmony export */   buildRequestInit: () => (/* binding */ buildRequestInit),
-/* harmony export */   registerPlugin: () => (/* binding */ registerPlugin)
+/* harmony export */   registerPlugin: () => (/* binding */ registerPlugin),
+/* harmony export */   registerWebPlugin: () => (/* binding */ registerWebPlugin),
+/* harmony export */   setPlatform: () => (/* binding */ setPlatform)
 /* harmony export */ });
 /* harmony import */ var _Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 10467);
 
 /*! Capacitor: https://capacitorjs.com/ - MIT License */
+const createCapacitorPlatforms = win => {
+  const defaultPlatformMap = new Map();
+  defaultPlatformMap.set('web', {
+    name: 'web'
+  });
+  const capPlatforms = win.CapacitorPlatforms || {
+    currentPlatform: {
+      name: 'web'
+    },
+    platforms: defaultPlatformMap
+  };
+  const addPlatform = (name, platform) => {
+    capPlatforms.platforms.set(name, platform);
+  };
+  const setPlatform = name => {
+    if (capPlatforms.platforms.has(name)) {
+      capPlatforms.currentPlatform = capPlatforms.platforms.get(name);
+    }
+  };
+  capPlatforms.addPlatform = addPlatform;
+  capPlatforms.setPlatform = setPlatform;
+  return capPlatforms;
+};
+const initPlatforms = win => win.CapacitorPlatforms = createCapacitorPlatforms(win);
+/**
+ * @deprecated Set `CapacitorCustomPlatform` on the window object prior to runtime executing in the web app instead
+ */
+const CapacitorPlatforms = /*#__PURE__*/initPlatforms(typeof globalThis !== 'undefined' ? globalThis : typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : typeof global !== 'undefined' ? global : {});
+/**
+ * @deprecated Set `CapacitorCustomPlatform` on the window object prior to runtime executing in the web app instead
+ */
+const addPlatform = CapacitorPlatforms.addPlatform;
+/**
+ * @deprecated Set `CapacitorCustomPlatform` on the window object prior to runtime executing in the web app instead
+ */
+const setPlatform = CapacitorPlatforms.setPlatform;
+const legacyRegisterWebPlugin = (cap, webPlugin) => {
+  var _a;
+  const config = webPlugin.config;
+  const Plugins = cap.Plugins;
+  if (!(config === null || config === void 0 ? void 0 : config.name)) {
+    // TODO: add link to upgrade guide
+    throw new Error(`Capacitor WebPlugin is using the deprecated "registerWebPlugin()" function, but without the config. Please use "registerPlugin()" instead to register this web plugin."`);
+  }
+  // TODO: add link to upgrade guide
+  console.warn(`Capacitor plugin "${config.name}" is using the deprecated "registerWebPlugin()" function`);
+  if (!Plugins[config.name] || ((_a = config === null || config === void 0 ? void 0 : config.platforms) === null || _a === void 0 ? void 0 : _a.includes(cap.getPlatform()))) {
+    // Add the web plugin into the plugins registry if there already isn't
+    // an existing one. If it doesn't already exist, that means
+    // there's no existing native implementation for it.
+    // - OR -
+    // If we already have a plugin registered (meaning it was defined in the native layer),
+    // then we should only overwrite it if the corresponding web plugin activates on
+    // a certain platform. For example: Geolocation uses the WebPlugin on Android but not iOS
+    Plugins[config.name] = webPlugin;
+  }
+};
 var ExceptionCode;
 (function (ExceptionCode) {
   /**
@@ -1710,14 +1361,21 @@ const getPlatformId = win => {
   }
 };
 const createCapacitor = win => {
+  var _a, _b, _c, _d, _e;
   const capCustomPlatform = win.CapacitorCustomPlatform || null;
   const cap = win.Capacitor || {};
   const Plugins = cap.Plugins = cap.Plugins || {};
-  const getPlatform = () => {
+  /**
+   * @deprecated Use `capCustomPlatform` instead, default functions like registerPlugin will function with the new object.
+   */
+  const capPlatforms = win.CapacitorPlatforms;
+  const defaultGetPlatform = () => {
     return capCustomPlatform !== null ? capCustomPlatform.name : getPlatformId(win);
   };
-  const isNativePlatform = () => getPlatform() !== 'web';
-  const isPluginAvailable = pluginName => {
+  const getPlatform = ((_a = capPlatforms === null || capPlatforms === void 0 ? void 0 : capPlatforms.currentPlatform) === null || _a === void 0 ? void 0 : _a.getPlatform) || defaultGetPlatform;
+  const defaultIsNativePlatform = () => getPlatform() !== 'web';
+  const isNativePlatform = ((_b = capPlatforms === null || capPlatforms === void 0 ? void 0 : capPlatforms.currentPlatform) === null || _b === void 0 ? void 0 : _b.isNativePlatform) || defaultIsNativePlatform;
+  const defaultIsPluginAvailable = pluginName => {
     const plugin = registeredPlugins.get(pluginName);
     if (plugin === null || plugin === void 0 ? void 0 : plugin.platforms.has(getPlatform())) {
       // JS implementation available for the current platform.
@@ -1729,13 +1387,18 @@ const createCapacitor = win => {
     }
     return false;
   };
-  const getPluginHeader = pluginName => {
+  const isPluginAvailable = ((_c = capPlatforms === null || capPlatforms === void 0 ? void 0 : capPlatforms.currentPlatform) === null || _c === void 0 ? void 0 : _c.isPluginAvailable) || defaultIsPluginAvailable;
+  const defaultGetPluginHeader = pluginName => {
     var _a;
     return (_a = cap.PluginHeaders) === null || _a === void 0 ? void 0 : _a.find(h => h.name === pluginName);
   };
+  const getPluginHeader = ((_d = capPlatforms === null || capPlatforms === void 0 ? void 0 : capPlatforms.currentPlatform) === null || _d === void 0 ? void 0 : _d.getPluginHeader) || defaultGetPluginHeader;
   const handleError = err => win.console.error(err);
+  const pluginMethodNoop = (_target, prop, pluginName) => {
+    return Promise.reject(`${pluginName} does not have an implementation of "${prop}".`);
+  };
   const registeredPlugins = new Map();
-  const registerPlugin = (pluginName, jsImplementations = {}) => {
+  const defaultRegisterPlugin = (pluginName, jsImplementations = {}) => {
     const registeredPlugin = registeredPlugins.get(pluginName);
     if (registeredPlugin) {
       console.warn(`Capacitor plugin "${pluginName}" already registered. Cannot register plugins twice.`);
@@ -1857,6 +1520,7 @@ const createCapacitor = win => {
     });
     return proxy;
   };
+  const registerPlugin = ((_e = capPlatforms === null || capPlatforms === void 0 ? void 0 : capPlatforms.currentPlatform) === null || _e === void 0 ? void 0 : _e.registerPlugin) || defaultRegisterPlugin;
   // Add in convertFileSrc for web, it will already be available in native context
   if (!cap.convertFileSrc) {
     cap.convertFileSrc = filePath => filePath;
@@ -1865,24 +1529,51 @@ const createCapacitor = win => {
   cap.handleError = handleError;
   cap.isNativePlatform = isNativePlatform;
   cap.isPluginAvailable = isPluginAvailable;
+  cap.pluginMethodNoop = pluginMethodNoop;
   cap.registerPlugin = registerPlugin;
   cap.Exception = CapacitorException;
   cap.DEBUG = !!cap.DEBUG;
   cap.isLoggingEnabled = !!cap.isLoggingEnabled;
+  // Deprecated props
+  cap.platform = cap.getPlatform();
+  cap.isNative = cap.isNativePlatform();
   return cap;
 };
 const initCapacitorGlobal = win => win.Capacitor = createCapacitor(win);
 const Capacitor = /*#__PURE__*/initCapacitorGlobal(typeof globalThis !== 'undefined' ? globalThis : typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : typeof global !== 'undefined' ? global : {});
 const registerPlugin = Capacitor.registerPlugin;
+/**
+ * @deprecated Provided for backwards compatibility for Capacitor v2 plugins.
+ * Capacitor v3 plugins should import the plugin directly. This "Plugins"
+ * export is deprecated in v3, and will be removed in v4.
+ */
+const Plugins = Capacitor.Plugins;
+/**
+ * Provided for backwards compatibility. Use the registerPlugin() API
+ * instead, and provide the web plugin as the "web" implmenetation.
+ * For example
+ *
+ * export const Example = registerPlugin('Example', {
+ *   web: () => import('./web').then(m => new m.Example())
+ * })
+ *
+ * @deprecated Deprecated in v3, will be removed from v4.
+ */
+const registerWebPlugin = plugin => legacyRegisterWebPlugin(Capacitor, plugin);
 
 /**
  * Base class web plugins should extend.
  */
 class WebPlugin {
-  constructor() {
+  constructor(config) {
     this.listeners = {};
     this.retainedEventArguments = {};
     this.windowListeners = {};
+    if (config) {
+      // TODO: add link to upgrade guide
+      console.warn(`Capacitor WebPlugin "${config.name}" config object was deprecated in v3 and will be removed in v4.`);
+      this.config = config;
+    }
   }
   addListener(eventName, listenerFunc) {
     var _this = this;
@@ -1941,8 +1632,7 @@ class WebPlugin {
     listeners.forEach(listener => listener(data));
   }
   hasListeners(eventName) {
-    var _a;
-    return !!((_a = this.listeners[eventName]) === null || _a === void 0 ? void 0 : _a.length);
+    return !!this.listeners[eventName].length;
   }
   registerWindowListener(windowEventName, pluginEventName) {
     this.windowListeners[pluginEventName] = {
@@ -2034,7 +1724,7 @@ class CapacitorCookiesPluginWeb extends WebPlugin {
         const encodedKey = encode(options.key);
         const encodedValue = encode(options.value);
         // Clean & sanitize options
-        const expires = options.expires ? `; expires=${options.expires.replace('expires=', '')}` : '';
+        const expires = `; expires=${(options.expires || '').replace('expires=', '')}`; // Default is "; expires="
         const path = (options.path || '/').replace('path=', ''); // Default is "path=/"
         const domain = options.url != null && options.url.length > 0 ? `domain=${options.url}` : '';
         document.cookie = `${encodedKey}=${encodedValue || ''}${expires}; path=${path}; ${domain};`;
@@ -13431,7 +13121,7 @@ var _AppRoutingModule;
 
 const routes = [{
   path: 'home',
-  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(990), __webpack_require__.e(5960), __webpack_require__.e(4692), __webpack_require__.e(4727), __webpack_require__.e(4076), __webpack_require__.e(2076), __webpack_require__.e(5055)]).then(__webpack_require__.bind(__webpack_require__, /*! ./home/home.module */ 45055)).then(m => m.HomePageModule)
+  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(990), __webpack_require__.e(5960), __webpack_require__.e(4692), __webpack_require__.e(4076), __webpack_require__.e(2076), __webpack_require__.e(5055)]).then(__webpack_require__.bind(__webpack_require__, /*! ./home/home.module */ 45055)).then(m => m.HomePageModule)
 }, {
   path: '',
   component: _splash_video_splash_video_component__WEBPACK_IMPORTED_MODULE_2__.SplashVideoComponent,
@@ -13452,7 +13142,7 @@ const routes = [{
   // loadChildren: () => import('./tabs/tabs.module').then(m => m.TabsPageModule),
   children: [{
     path: 'home',
-    loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(990), __webpack_require__.e(5960), __webpack_require__.e(4692), __webpack_require__.e(4727), __webpack_require__.e(4076), __webpack_require__.e(2076), __webpack_require__.e(5055)]).then(__webpack_require__.bind(__webpack_require__, /*! ./home/home.module */ 45055)).then(m => m.HomePageModule)
+    loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(990), __webpack_require__.e(5960), __webpack_require__.e(4692), __webpack_require__.e(4076), __webpack_require__.e(2076), __webpack_require__.e(5055)]).then(__webpack_require__.bind(__webpack_require__, /*! ./home/home.module */ 45055)).then(m => m.HomePageModule)
   }, {
     path: 'tabs',
     loadChildren: () => __webpack_require__.e(/*! import() */ 637).then(__webpack_require__.bind(__webpack_require__, /*! ./tabs/tabs.module */ 20637)).then(m => m.TabsPageModule)
@@ -13609,7 +13299,7 @@ const routes = [{
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(6250), __webpack_require__.e(7249)]).then(__webpack_require__.bind(__webpack_require__, /*! ./snack-preference/snack-preference.module */ 67249)).then(m => m.SnackPreferencePageModule)
 }, {
   path: 'payment-details',
-  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(1598), __webpack_require__.e(4727), __webpack_require__.e(2076), __webpack_require__.e(4967)]).then(__webpack_require__.bind(__webpack_require__, /*! ./payment-details/payment-details.module */ 64967)).then(m => m.PaymentDetailsPageModule)
+  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(1598), __webpack_require__.e(2076), __webpack_require__.e(4967)]).then(__webpack_require__.bind(__webpack_require__, /*! ./payment-details/payment-details.module */ 64967)).then(m => m.PaymentDetailsPageModule)
 }, {
   path: 'ease-buzz-page',
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(2076), __webpack_require__.e(369)]).then(__webpack_require__.bind(__webpack_require__, /*! ./ease-buzz-page/ease-buzz-page.module */ 90369)).then(m => m.EaseBuzzPagePageModule)
@@ -13664,6 +13354,9 @@ const routes = [{
 }, {
   path: 'pay-phone-booking',
   loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(72), __webpack_require__.e(5111)]).then(__webpack_require__.bind(__webpack_require__, /*! ./pay-phone-booking/pay-phone-booking.module */ 55111)).then(m => m.PayPhoneBookingPageModule)
+}, {
+  path: 'replace-applied-coupon',
+  loadChildren: () => Promise.all(/*! import() */[__webpack_require__.e(2076), __webpack_require__.e(2671)]).then(__webpack_require__.bind(__webpack_require__, /*! ./replace-applied-coupon/replace-applied-coupon.module */ 52671)).then(m => m.ReplaceAppliedCouponPageModule)
 }];
 class AppRoutingModule {}
 _AppRoutingModule = AppRoutingModule;
@@ -14040,7 +13733,6 @@ function AppComponent_div_50_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_9__["ɵɵelementEnd"]()()()();
   }
 }
-// import {CleverTap} from '@awesome-cordova-plugins/clevertap';
 (0,swiper_element_bundle__WEBPACK_IMPORTED_MODULE_1__.register)();
 class AppComponent {
   constructor(platform,
@@ -14953,32 +14645,34 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   AppModule: () => (/* binding */ AppModule)
 /* harmony export */ });
 /* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @angular/common/http */ 58989);
-/* harmony import */ var _angular_platform_browser__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/platform-browser */ 86169);
-/* harmony import */ var _angular_router__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/router */ 83087);
-/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @ionic/angular */ 74474);
-/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @ionic/angular */ 70600);
-/* harmony import */ var _app_component__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./app.component */ 20092);
-/* harmony import */ var _app_routing_module__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./app-routing.module */ 94114);
-/* harmony import */ var _services_date_service__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./services/date-service */ 18149);
-/* harmony import */ var _services_common_storage__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./services/common-storage */ 96970);
-/* harmony import */ var _services_util_provider__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./services/util-provider */ 81101);
-/* harmony import */ var _services_appdata__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./services/appdata */ 40172);
-/* harmony import */ var _services_loader_service__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./services/loader-service */ 65894);
-/* harmony import */ var _services_api_factory__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./services/api-factory */ 59348);
-/* harmony import */ var _services_authentication__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./services/authentication */ 82491);
-/* harmony import */ var _services_network_service__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./services/network-service */ 3519);
-/* harmony import */ var _services_theme_service__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./services/theme-service */ 99692);
-/* harmony import */ var _services_common_service__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./services/common-service */ 6036);
-/* harmony import */ var _services_exception__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./services/exception */ 91502);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! @angular/common */ 32881);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @angular/common */ 96048);
-/* harmony import */ var _services_validator_service__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./services/validator-service */ 1863);
-/* harmony import */ var _awesome_cordova_plugins_google_analytics_ngx__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! @awesome-cordova-plugins/google-analytics/ngx */ 83716);
-/* harmony import */ var _awesome_cordova_plugins_in_app_browser_ngx__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! @awesome-cordova-plugins/in-app-browser/ngx */ 51670);
-/* harmony import */ var _upi_status_modal_upi_status_modal_component__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./upi-status-modal/upi-status-modal.component */ 17216);
-/* harmony import */ var _angular_platform_browser_animations__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! @angular/platform-browser/animations */ 29650);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _services_operator_token_interceptor__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./services/operator-token.interceptor */ 10906);
+/* harmony import */ var _angular_platform_browser__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/platform-browser */ 86169);
+/* harmony import */ var _angular_router__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/router */ 83087);
+/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @ionic/angular */ 74474);
+/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @ionic/angular */ 70600);
+/* harmony import */ var _app_component__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./app.component */ 20092);
+/* harmony import */ var _app_routing_module__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./app-routing.module */ 94114);
+/* harmony import */ var _services_date_service__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./services/date-service */ 18149);
+/* harmony import */ var _services_common_storage__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./services/common-storage */ 96970);
+/* harmony import */ var _services_util_provider__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./services/util-provider */ 81101);
+/* harmony import */ var _services_appdata__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./services/appdata */ 40172);
+/* harmony import */ var _services_loader_service__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./services/loader-service */ 65894);
+/* harmony import */ var _services_api_factory__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./services/api-factory */ 59348);
+/* harmony import */ var _services_authentication__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./services/authentication */ 82491);
+/* harmony import */ var _services_network_service__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./services/network-service */ 3519);
+/* harmony import */ var _services_theme_service__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./services/theme-service */ 99692);
+/* harmony import */ var _services_common_service__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./services/common-service */ 6036);
+/* harmony import */ var _services_exception__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./services/exception */ 91502);
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! @angular/common */ 32881);
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! @angular/common */ 96048);
+/* harmony import */ var _services_validator_service__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./services/validator-service */ 1863);
+/* harmony import */ var _awesome_cordova_plugins_google_analytics_ngx__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! @awesome-cordova-plugins/google-analytics/ngx */ 83716);
+/* harmony import */ var _awesome_cordova_plugins_in_app_browser_ngx__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! @awesome-cordova-plugins/in-app-browser/ngx */ 51670);
+/* harmony import */ var _upi_status_modal_upi_status_modal_component__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./upi-status-modal/upi-status-modal.component */ 17216);
+/* harmony import */ var _angular_platform_browser_animations__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! @angular/platform-browser/animations */ 29650);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! @angular/core */ 17705);
 var _AppModule;
+
 
 
 
@@ -15010,24 +14704,28 @@ _AppModule = AppModule;
 _AppModule.ɵfac = function AppModule_Factory(__ngFactoryType__) {
   return new (__ngFactoryType__ || _AppModule)();
 };
-_AppModule.ɵmod = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_25__["ɵɵdefineNgModule"]({
+_AppModule.ɵmod = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_26__["ɵɵdefineNgModule"]({
   type: _AppModule,
-  bootstrap: [_app_component__WEBPACK_IMPORTED_MODULE_5__.AppComponent]
+  bootstrap: [_app_component__WEBPACK_IMPORTED_MODULE_6__.AppComponent]
 });
-_AppModule.ɵinj = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_25__["ɵɵdefineInjector"]({
+_AppModule.ɵinj = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_26__["ɵɵdefineInjector"]({
   providers: [{
-    provide: _angular_router__WEBPACK_IMPORTED_MODULE_2__.RouteReuseStrategy,
-    useClass: _ionic_angular__WEBPACK_IMPORTED_MODULE_4__.IonicRouteStrategy
+    provide: _angular_router__WEBPACK_IMPORTED_MODULE_3__.RouteReuseStrategy,
+    useClass: _ionic_angular__WEBPACK_IMPORTED_MODULE_5__.IonicRouteStrategy
   }, {
-    provide: _angular_common__WEBPACK_IMPORTED_MODULE_19__.LocationStrategy,
-    useClass: _angular_common__WEBPACK_IMPORTED_MODULE_18__.HashLocationStrategy
-  }, _services_date_service__WEBPACK_IMPORTED_MODULE_7__.DateService, _services_common_storage__WEBPACK_IMPORTED_MODULE_8__.CommonStorage, _services_date_service__WEBPACK_IMPORTED_MODULE_7__.DateService, _services_util_provider__WEBPACK_IMPORTED_MODULE_9__.UtilProvider, _services_appdata__WEBPACK_IMPORTED_MODULE_10__.AppData, _services_loader_service__WEBPACK_IMPORTED_MODULE_11__.LoaderService, _services_api_factory__WEBPACK_IMPORTED_MODULE_12__.ApiFactory, _services_authentication__WEBPACK_IMPORTED_MODULE_13__.AuthenticationService, _services_network_service__WEBPACK_IMPORTED_MODULE_14__.NetworkService, _services_theme_service__WEBPACK_IMPORTED_MODULE_15__.ThemeService, _services_common_service__WEBPACK_IMPORTED_MODULE_16__.CommonService, _services_exception__WEBPACK_IMPORTED_MODULE_17__.ExceptionProvider, _services_validator_service__WEBPACK_IMPORTED_MODULE_20__.ValidatorService, _angular_common__WEBPACK_IMPORTED_MODULE_18__.DatePipe, _awesome_cordova_plugins_google_analytics_ngx__WEBPACK_IMPORTED_MODULE_21__.GoogleAnalytics, _awesome_cordova_plugins_in_app_browser_ngx__WEBPACK_IMPORTED_MODULE_22__.InAppBrowser],
-  imports: [_angular_platform_browser__WEBPACK_IMPORTED_MODULE_1__.BrowserModule, _angular_platform_browser_animations__WEBPACK_IMPORTED_MODULE_24__.BrowserAnimationsModule, _angular_common__WEBPACK_IMPORTED_MODULE_18__.CommonModule, _ionic_angular__WEBPACK_IMPORTED_MODULE_3__.IonicModule.forRoot(), _app_routing_module__WEBPACK_IMPORTED_MODULE_6__.AppRoutingModule, _angular_common_http__WEBPACK_IMPORTED_MODULE_0__.HttpClientModule]
+    provide: _angular_common__WEBPACK_IMPORTED_MODULE_20__.LocationStrategy,
+    useClass: _angular_common__WEBPACK_IMPORTED_MODULE_19__.HashLocationStrategy
+  }, _services_date_service__WEBPACK_IMPORTED_MODULE_8__.DateService, _services_common_storage__WEBPACK_IMPORTED_MODULE_9__.CommonStorage, _services_date_service__WEBPACK_IMPORTED_MODULE_8__.DateService, _services_util_provider__WEBPACK_IMPORTED_MODULE_10__.UtilProvider, _services_appdata__WEBPACK_IMPORTED_MODULE_11__.AppData, _services_loader_service__WEBPACK_IMPORTED_MODULE_12__.LoaderService, _services_api_factory__WEBPACK_IMPORTED_MODULE_13__.ApiFactory, _services_authentication__WEBPACK_IMPORTED_MODULE_14__.AuthenticationService, _services_network_service__WEBPACK_IMPORTED_MODULE_15__.NetworkService, _services_theme_service__WEBPACK_IMPORTED_MODULE_16__.ThemeService, _services_common_service__WEBPACK_IMPORTED_MODULE_17__.CommonService, _services_exception__WEBPACK_IMPORTED_MODULE_18__.ExceptionProvider, _services_validator_service__WEBPACK_IMPORTED_MODULE_21__.ValidatorService, _angular_common__WEBPACK_IMPORTED_MODULE_19__.DatePipe, _awesome_cordova_plugins_google_analytics_ngx__WEBPACK_IMPORTED_MODULE_22__.GoogleAnalytics, _awesome_cordova_plugins_in_app_browser_ngx__WEBPACK_IMPORTED_MODULE_23__.InAppBrowser, {
+    provide: _angular_common_http__WEBPACK_IMPORTED_MODULE_0__.HTTP_INTERCEPTORS,
+    useClass: _services_operator_token_interceptor__WEBPACK_IMPORTED_MODULE_1__.OperatorTokenInterceptor,
+    multi: true
+  }],
+  imports: [_angular_platform_browser__WEBPACK_IMPORTED_MODULE_2__.BrowserModule, _angular_platform_browser_animations__WEBPACK_IMPORTED_MODULE_25__.BrowserAnimationsModule, _angular_common__WEBPACK_IMPORTED_MODULE_19__.CommonModule, _ionic_angular__WEBPACK_IMPORTED_MODULE_4__.IonicModule.forRoot(), _app_routing_module__WEBPACK_IMPORTED_MODULE_7__.AppRoutingModule, _angular_common_http__WEBPACK_IMPORTED_MODULE_0__.HttpClientModule]
 });
 (function () {
-  (typeof ngJitMode === "undefined" || ngJitMode) && _angular_core__WEBPACK_IMPORTED_MODULE_25__["ɵɵsetNgModuleScope"](AppModule, {
-    declarations: [_app_component__WEBPACK_IMPORTED_MODULE_5__.AppComponent, _upi_status_modal_upi_status_modal_component__WEBPACK_IMPORTED_MODULE_23__.UpiStatusModalComponent],
-    imports: [_angular_platform_browser__WEBPACK_IMPORTED_MODULE_1__.BrowserModule, _angular_platform_browser_animations__WEBPACK_IMPORTED_MODULE_24__.BrowserAnimationsModule, _angular_common__WEBPACK_IMPORTED_MODULE_18__.CommonModule, _ionic_angular__WEBPACK_IMPORTED_MODULE_3__.IonicModule, _app_routing_module__WEBPACK_IMPORTED_MODULE_6__.AppRoutingModule, _angular_common_http__WEBPACK_IMPORTED_MODULE_0__.HttpClientModule]
+  (typeof ngJitMode === "undefined" || ngJitMode) && _angular_core__WEBPACK_IMPORTED_MODULE_26__["ɵɵsetNgModuleScope"](AppModule, {
+    declarations: [_app_component__WEBPACK_IMPORTED_MODULE_6__.AppComponent, _upi_status_modal_upi_status_modal_component__WEBPACK_IMPORTED_MODULE_24__.UpiStatusModalComponent],
+    imports: [_angular_platform_browser__WEBPACK_IMPORTED_MODULE_2__.BrowserModule, _angular_platform_browser_animations__WEBPACK_IMPORTED_MODULE_25__.BrowserAnimationsModule, _angular_common__WEBPACK_IMPORTED_MODULE_19__.CommonModule, _ionic_angular__WEBPACK_IMPORTED_MODULE_4__.IonicModule, _app_routing_module__WEBPACK_IMPORTED_MODULE_7__.AppRoutingModule, _angular_common_http__WEBPACK_IMPORTED_MODULE_0__.HttpClientModule]
   });
 })();
 
@@ -15267,13 +14965,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! rxjs/operators */ 96354);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! rxjs/operators */ 62087);
 /* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! rxjs */ 18530);
-/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! rxjs */ 18810);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/core */ 17705);
-/* harmony import */ var _authentication__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./authentication */ 82491);
-/* harmony import */ var _util_provider__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./util-provider */ 81101);
-/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./appdata */ 40172);
-/* harmony import */ var _network_service__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./network-service */ 3519);
-/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./common-storage */ 96970);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! rxjs */ 7673);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! rxjs */ 18810);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _authentication__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./authentication */ 82491);
+/* harmony import */ var _util_provider__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./util-provider */ 81101);
+/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./appdata */ 40172);
+/* harmony import */ var _network_service__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./network-service */ 3519);
+/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./common-storage */ 96970);
 
 var _ApiFactory;
 
@@ -15410,8 +15109,8 @@ class ApiFactory {
   getAvaiableRoutes(path) {
     return this.getUrl(this.prepareApi('api/available_routes/', path + '&is_customer_app=true'));
   }
-  getTermsAndConditionsWithCancellationPolicies() {
-    return this.getUrl(this.prepareApi('api/cancellation_policies.json'));
+  getTermsAndConditionsWithCancellationPolicies(resId = '') {
+    return this.getUrl(this.prepareApi('api/cancellation_policies.json?res_id=' + resId));
   }
   getTermsAndConditions() {
     return this.getUrl(this.prepareApi('mobile_terms'));
@@ -15443,12 +15142,15 @@ class ApiFactory {
     console.log('getUrlWithoutHeaders result:', result); // Inspect the returned value
     return result.pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res)); // Make sure it's an observable
   }
-  validateCoupon(code, email, special_coupon) {
+  validateCoupon(code, email, special_coupon, onwardseatNumbers, reservationId, seatNumbersReturn = '', isReturnTrip = false, returnReservationId = '') {
     let path = '';
     if (this.emailCheck.test(email)) {
-      path = "?coupon_code=" + code + "&email_id=" + email + "&is_special_discount_coupon=" + special_coupon;
+      path = "?coupon_code=" + code + "&email_id=" + email + "&is_special_discount_coupon=" + special_coupon + "&seat_nos=" + onwardseatNumbers + "&reservation_id=" + reservationId;
     } else if (this.numberCheck.test(email)) {
-      path = "?coupon_code=" + code + "&email_id=" + email + "&is_special_discount_coupon=" + special_coupon;
+      path = "?coupon_code=" + code + "&email_id=" + email + "&is_special_discount_coupon=" + special_coupon + "&seat_nos=" + onwardseatNumbers + "&reservation_id=" + reservationId;
+    }
+    if (isReturnTrip) {
+      path = path + "&return_reservation_id=" + returnReservationId + "&return_seat_nos=" + seatNumbersReturn;
     }
     return this.getUrl(this.prepareApi('api/validate_coupon_code.json', path)).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => {
       return res;
@@ -15589,7 +15291,7 @@ class ApiFactory {
       errMsg = `Server-side error: ${error.status} - ${error.statusText || ''}`;
     }
     console.error('Error:', errMsg, error);
-    return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)(() => {
+    return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)(() => {
       var _error$error;
       return {
         status: error.status || 0,
@@ -15607,7 +15309,7 @@ class ApiFactory {
           headers
         }).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15621,7 +15323,7 @@ class ApiFactory {
       if (status) {
         return _this2.http.post(url, data, config).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this2.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15635,7 +15337,7 @@ class ApiFactory {
       if (status) {
         return _this3.http.post(url, details).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this3.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15649,7 +15351,7 @@ class ApiFactory {
       if (status) {
         return _this4.http.get(url).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.timeout)(30000), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.catchError)(_this4.handleError));
       } else {
-        return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.throwError)({
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_7__.throwError)({
           status: 0,
           message: 'Check your Wi-Fi or mobile data connection and try again.'
         });
@@ -15733,7 +15435,11 @@ class ApiFactory {
     return this.getUrl(this.prepareApi('api2/customer_account_transactions.json?auth_token=' + this.authenticate.token));
   }
   addMoneyToWallet(amount, paymentType, platformNum) {
-    return this.getUrl(this.prepareApi('api2/add_money_to_wallet.json?auth_token=' + this.authenticate.token + "&amount=" + amount + "&pay_gay_type=" + paymentType + "&native_app_type=" + platformNum + "&is_mobile_app=true"));
+    if (paymentType == '32-22-PHONEPE_V2') {
+      return this.getUrl(this.prepareApi('api2/add_money_to_wallet.json?auth_token=' + this.authenticate.token + "&amount=" + amount + "&pay_gay_type=" + paymentType + "&native_app_type=" + platformNum + "&is_mobile_app=true" + "&is_required_pay_flow=true" + "&is_upi_app_present=true" + "&is_payment_intent_flow=true"));
+    } else {
+      return this.getUrl(this.prepareApi('api2/add_money_to_wallet.json?auth_token=' + this.authenticate.token + "&amount=" + amount + "&pay_gay_type=" + paymentType + "&native_app_type=" + platformNum + "&is_mobile_app=true"));
+    }
   }
   getPassengerDetails(mobile) {
     return this.getUrl(this.prepareApi('api2/get_passenger_info?search_value=' + mobile));
@@ -15803,6 +15509,12 @@ class ApiFactory {
     return this.postUrl(this.prepareApi('api/profile_pic_update.json?'), data);
   }
   getprofileData() {
+    if (!this.authenticate.token) {
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_6__.of)({
+        code: 401,
+        message: 'Session expired. Please login again.'
+      });
+    }
     return this.getUrl(this.prepareApi('api/personal_info.json?auth_token=' + this.authenticate.token)).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(res => res) // Use pipe with map operator
     );
   }
@@ -15922,12 +15634,15 @@ class ApiFactory {
   getTicketDetailsForPhoneBook(pnrNo, phoneNumber, isPhoneBooking) {
     return this.getUrl(this.prepareApi('customer/api/ticket_details.json?', 'ticket_number=' + pnrNo + '&phone_number=' + phoneNumber + '&is_phone_booking=' + isPhoneBooking));
   }
+  checkMobileRestrictionForBooking(mobile) {
+    return this.getUrl(this.prepareApi('/api/validate_blacklisted_mobile_number.json?mobile_number=' + mobile + '&is_customer_app=true'));
+  }
 }
 _ApiFactory = ApiFactory;
 _ApiFactory.ɵfac = function ApiFactory_Factory(__ngFactoryType__) {
-  return new (__ngFactoryType__ || _ApiFactory)(_angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_1__.HttpClient), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_authentication__WEBPACK_IMPORTED_MODULE_8__.AuthenticationService), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_util_provider__WEBPACK_IMPORTED_MODULE_9__.UtilProvider), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_10__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_network_service__WEBPACK_IMPORTED_MODULE_11__.NetworkService), _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_12__.CommonStorage));
+  return new (__ngFactoryType__ || _ApiFactory)(_angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_1__.HttpClient), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_authentication__WEBPACK_IMPORTED_MODULE_9__.AuthenticationService), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_util_provider__WEBPACK_IMPORTED_MODULE_10__.UtilProvider), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_11__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_network_service__WEBPACK_IMPORTED_MODULE_12__.NetworkService), _angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_13__.CommonStorage));
 };
-_ApiFactory.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵdefineInjectable"]({
+_ApiFactory.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_8__["ɵɵdefineInjectable"]({
   token: _ApiFactory,
   factory: _ApiFactory.ɵfac
 });
@@ -15950,9 +15665,9 @@ var _AppData;
 
 class AppData {
   constructor() {
-    this.APP_ID = "com.ios.shyamolibus";
-    this.IOS_ID = "com.ios.shyamolibus"; // Keep original iOS bundle ID
-    this.APP_NAME = "Shyamoli Paribahan";
+    this.APP_ID = "com.ios.sairktravels";
+    this.IOS_ID = "com.ios.sairktravels"; // Keep original iOS bundle ID
+    this.APP_NAME = "Sai RK Travels";
     this.ONE_SIGNAL_APP_ID = "";
     this.SENDER_ID = "";
     //At a time one country needs to be selected
@@ -15960,12 +15675,12 @@ class AppData {
     this.isAfrica = false;
     this.isIndia = true;
     //At a time one platform needs to be selected
-    this.isIOS = true; // For making ios build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
+    this.isIOS = false; // For making ios build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
     this.isANDROID = false; // For making android build change <base href="./"> to <base href="/"> otherwise keep it <base href="/"> in index.html page
-    this.isWEBAPP = false; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
+    this.isWEBAPP = true; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
     //Mobile web or IOS version can change from here
-    this.mobileWebVersion = "20.07.26"; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
-    this.iosVersion = "19.9";
+    this.mobileWebVersion = "26.11.26"; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
+    this.iosVersion = "1.0";
     this.androidVersion = "26.2";
     this.IsVideoSplash = false; // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
     // this.BASE_URL = location.origin + '/';  // For making www folder or mobweb build change <base href="/"> to <base href="./"> otherwise keep it <base href="/"> in index.html page
@@ -15981,7 +15696,7 @@ class AppData {
     // this.BASE_URL = "https://lxmi.ticketsimply.co.in/";
     // this.BASE_URL = "https://btb-qa1.ticketsimply.co.in/";
     // this.BASE_URL = "https://mst-mob.ticketsimply.co.in/"
-    this.BASE_URL = "https://sppl-qa1.ticketsimply.co.in/";
+    //  this.BASE_URL = "https://cbus.charteredbus.in/"
     // this.BASE_URL = "https://www.tsrtconline.site/";
     // this.BASE_URL = "https://sppl-mob.ticketsimply.co.in/"; // cbus theme
     // this.BASE_URL = "https://rylr-mob.ticketsimply.co.in/"; // cbus theme
@@ -16009,8 +15724,8 @@ class AppData {
     // this.BASE_URL = "https://www.networktravels.com/";
     // this.BASE_URL = "https://yast-qa7.ticketsimply.co.in/";
     // this.BASE_URL = "https://www.morningstartravels.in/";
-    // this.BASE_URL = "https://mstbus.ticketsimply.com/";
-    // this.BASE_URL = "https://www.shivayaelite.com/" 
+    // this.BASE_URL = "https://sppl-mob.ticketsimply.co.in/";
+    this.BASE_URL = "https://jpsb-qa1.ticketsimply.co.in/";
   }
   baseUrl() {
     return this.BASE_URL;
@@ -16626,6 +16341,14 @@ class CommonService {
       };
       paymentTypes.push(paytmHash);
     }
+    if (localData !== null && localData !== void 0 && localData.is_phonepev2_pay_bitla_enabled) {
+      paymentTypes.length = 0; // Clear the list and add only Paytm
+      let phonePeHash = {
+        id: this.globalData.PHONEPE_V2_PAY_BITLA_ID,
+        name: 'PhonePe V2'
+      };
+      paymentTypes.push(phonePeHash);
+    }
     for (let i = 0; i < paymentTypes.length; i++) {
       if (paymentTypes[i].name && paymentTypes[i].name.toUpperCase().indexOf('EBS') < 0) {
         if (i === 1 || i === 0) {
@@ -16788,7 +16511,10 @@ class CommonService {
       head_office_name: localData !== null && localData !== void 0 && localData.head_office_name ? localData.head_office_name : '',
       display_offer_coupon_discount_in_public_side: localData !== null && localData !== void 0 && localData.display_offer_coupon_discount_in_public_side ? localData.display_offer_coupon_discount_in_public_side : false,
       hideGstText: (localData === null || localData === void 0 ? void 0 : localData.hide_inclusive_of_all_tax_text_from_srp) || false,
-      isPaytmIframeEnabled: (localData === null || localData === void 0 ? void 0 : localData.is_paytm_iframe_enabled) || false
+      isPaytmIframeEnabled: (localData === null || localData === void 0 ? void 0 : localData.is_paytm_iframe_enabled) || false,
+      allow_default_selection_as_refund_to_original_payment_on_e_ticket: (localData === null || localData === void 0 ? void 0 : localData.allow_default_selection_as_refund_to_original_payment_on_e_ticket) || false,
+      isPhonePeV2PayBitlaEnabled: (localData === null || localData === void 0 ? void 0 : localData.is_phonepev2_pay_bitla_enabled) || false,
+      allowSingleDiscountRuleOnB2CBooking: (localData === null || localData === void 0 ? void 0 : localData.allow_single_discount_rule_on_b2c_booking) || false
       // -----------------------------------end---------------------------------------------------------------------
     };
     let metaData = preparedData;
@@ -17765,6 +17491,7 @@ class GlobalDataService {
       boardingStage: null,
       droppingStage: null,
       totalBookingAmount: 0,
+      totalBookingAmountAfterDiscount: 0,
       inclTransactionChargesAmount: null,
       inclGSTAmount: null,
       netBookingAmount: null,
@@ -17812,6 +17539,7 @@ class GlobalDataService {
     this.BOARDING_DETAILS_RET = {};
     this.DROPPING_DETAILS_RET = {};
     this.PAYTM_IFRAME_ID = '32-21-PAYTM_IFRAME-PAYTM_IFRAME';
+    this.PHONEPE_V2_PAY_BITLA_ID = '32-22-PHONEPE_V2';
   }
 }
 _GlobalDataService = GlobalDataService;
@@ -17996,6 +17724,266 @@ _NetworkService.ɵfac = function NetworkService_Factory(__ngFactoryType__) {
 _NetworkService.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineInjectable"]({
   token: _NetworkService,
   factory: _NetworkService.ɵfac
+});
+
+/***/ },
+
+/***/ 10906
+/*!********************************************************!*\
+  !*** ./src/app/services/operator-token.interceptor.ts ***!
+  \********************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   OperatorTokenInterceptor: () => (/* binding */ OperatorTokenInterceptor)
+/* harmony export */ });
+/* harmony import */ var _Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./node_modules/@babel/runtime/helpers/esm/asyncToGenerator.js */ 10467);
+/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @angular/common/http */ 58989);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! rxjs */ 19724);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! rxjs */ 7673);
+/* harmony import */ var rxjs__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! rxjs */ 18810);
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! rxjs/operators */ 99437);
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! rxjs/operators */ 96354);
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! rxjs/operators */ 44668);
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! rxjs/operators */ 25558);
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! rxjs/operators */ 62087);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./appdata */ 40172);
+
+var _OperatorTokenInterceptor;
+
+
+
+
+
+
+class OperatorTokenInterceptor {
+  constructor(httpBackend, appData) {
+    this.appData = appData;
+    this.tokenRequest$ = null;
+    this.tokenUnavailable = false;
+    this.rawHttp = new _angular_common_http__WEBPACK_IMPORTED_MODULE_1__.HttpClient(httpBackend);
+  }
+  intercept(req, next) {
+    if (!this.needsOperatorToken(req.url)) {
+      return next.handle(req);
+    }
+    return this.sendWithToken(req, next, false);
+  }
+  sendWithToken(req, next, isRetry) {
+    return this.authorize(req).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_8__.switchMap)(authorized => next.handle(authorized)), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_5__.catchError)(err => {
+      if (!isRetry && this.isOperatorTokenError(err)) {
+        this.clearStoredToken();
+        return this.sendWithToken(req, next, true);
+      }
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_4__.throwError)(() => err);
+    }));
+  }
+  authorize(req) {
+    if (this.tokenUnavailable || !this.hasWebCrypto()) {
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_3__.of)(req);
+    }
+    return this.getOperatorAccessToken().pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_8__.switchMap)(token => {
+      if (!token) {
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_3__.of)(req);
+      }
+      const baseUrl = this.baseUrl();
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_2__.from)(this.encryptOperatorToken(token, this.subdomainOf(baseUrl), this.customerAuthToken(req))).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_6__.map)(wire => req.clone({
+        setHeaders: {
+          Authorization: `Bearer ${wire}`
+        }
+      })));
+    }), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_5__.catchError)(() => {
+      this.tokenUnavailable = true;
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_3__.of)(req);
+    }));
+  }
+  // ---- token fetch + cache -------------------------------------------------
+  getOperatorAccessToken() {
+    const baseUrl = this.baseUrl();
+    const cached = this.readStoredToken(baseUrl);
+    if (cached) {
+      return (0,rxjs__WEBPACK_IMPORTED_MODULE_3__.of)(cached);
+    }
+    if (!this.tokenRequest$) {
+      this.tokenRequest$ = this.rawHttp.get(baseUrl + OperatorTokenInterceptor.TOKEN_PATH, {
+        headers: {
+          'X-Client-Platform': this.clientPlatform()
+        }
+      }).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_9__.timeout)(OperatorTokenInterceptor.FETCH_TIMEOUT_MS), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_6__.map)(res => {
+        const token = res && res.access_token ? String(res.access_token) : null;
+        if (token) {
+          this.storeToken(token, baseUrl);
+        } else {
+          this.tokenUnavailable = true;
+        }
+        this.tokenRequest$ = null;
+        return token;
+      }), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_5__.catchError)(() => {
+        this.tokenUnavailable = true;
+        this.tokenRequest$ = null;
+        return (0,rxjs__WEBPACK_IMPORTED_MODULE_3__.of)(null);
+      }), (0,rxjs_operators__WEBPACK_IMPORTED_MODULE_7__.shareReplay)(1));
+    }
+    return this.tokenRequest$;
+  }
+  readStoredToken(baseUrl) {
+    try {
+      const raw = sessionStorage.getItem(OperatorTokenInterceptor.STORAGE_KEY);
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      if (data && data.token && data.apiUrl === baseUrl && Date.now() - Number(data.fetchedAt) < OperatorTokenInterceptor.REUSE_MS) {
+        return data.token;
+      }
+    } catch (e) {
+      // storage unavailable or corrupt: fall through to a fresh fetch
+    }
+    return null;
+  }
+  storeToken(token, baseUrl) {
+    try {
+      sessionStorage.setItem(OperatorTokenInterceptor.STORAGE_KEY, JSON.stringify({
+        token,
+        apiUrl: baseUrl,
+        fetchedAt: Date.now()
+      }));
+    } catch (e) {
+      // ignore
+    }
+  }
+  clearStoredToken() {
+    try {
+      sessionStorage.removeItem(OperatorTokenInterceptor.STORAGE_KEY);
+    } catch (e) {
+      // ignore
+    }
+  }
+  // ---- encryption ----------------------------------------------------------
+  encryptOperatorToken(token, subdomain, authToken) {
+    var _this = this;
+    return (0,_Users_inzamamul_Documents_OfficeProjects_ionic_ts_operator_capacitor_ts_operator_capacitor_node_modules_babel_runtime_helpers_esm_asyncToGenerator_js__WEBPACK_IMPORTED_MODULE_0__["default"])(function* () {
+      const enc = new TextEncoder();
+      const keyBytes = yield crypto.subtle.digest('SHA-256', enc.encode(authToken || token));
+      const key = yield crypto.subtle.importKey('raw', keyBytes, {
+        name: 'AES-GCM'
+      }, false, ['encrypt']);
+      const iv = crypto.getRandomValues(new Uint8Array(12));
+      const plaintext = [token, subdomain, OperatorTokenInterceptor.BINDING_CONSTANT, _this.serverHour(), authToken].join('|');
+      // WebCrypto returns ciphertext with the 16-byte tag appended.
+      const sealed = new Uint8Array(yield crypto.subtle.encrypt({
+        name: 'AES-GCM',
+        iv,
+        tagLength: 128
+      }, key, enc.encode(plaintext)));
+      const wire = new Uint8Array(iv.length + sealed.length);
+      wire.set(iv, 0);
+      wire.set(sealed, iv.length);
+      let binary = '';
+      for (let i = 0; i < wire.length; i++) binary += String.fromCharCode(wire[i]);
+      return btoa(binary);
+    })();
+  }
+  /** Current hour in IST (UTC+05:30, no DST), 00-23. TS validates against its own (IST) clock. */
+  serverHour() {
+    const istMs = Date.now() + (5 * 60 + 30) * 60 * 1000;
+    return String(new Date(istMs).getUTCHours()).padStart(2, '0');
+  }
+  customerAuthToken(req) {
+    const header = req.headers.get('auth-token');
+    if (header) return header;
+    const fromBody = this.authTokenFromBody(req.body);
+    if (fromBody) return fromBody;
+    const fromParams = req.params.get('auth_token');
+    if (fromParams) return fromParams;
+    try {
+      const fromQuery = new URL(req.url).searchParams.get('auth_token');
+      if (fromQuery) return fromQuery;
+    } catch (e) {
+      // ignore
+    }
+    return '';
+  }
+  authTokenFromBody(body) {
+    if (!body) return '';
+    try {
+      if (typeof FormData !== 'undefined' && body instanceof FormData) {
+        const v = body.get('auth_token');
+        return typeof v === 'string' ? v : '';
+      }
+      if (typeof body === 'string') {
+        const trimmed = body.trim();
+        if (trimmed.startsWith('{')) {
+          const parsed = JSON.parse(trimmed);
+          return parsed && parsed.auth_token ? String(parsed.auth_token) : '';
+        }
+        return new URLSearchParams(trimmed).get('auth_token') || '';
+      }
+      if (typeof body === 'object' && body.auth_token) {
+        return String(body.auth_token);
+      }
+    } catch (e) {
+      // ignore unparsable bodies
+    }
+    return '';
+  }
+  // ---- helpers -------------------------------------------------------------
+  needsOperatorToken(url) {
+    const baseUrl = this.baseUrl();
+    if (!baseUrl || !url) return false;
+    try {
+      const target = new URL(url, baseUrl);
+      if (target.origin !== new URL(baseUrl).origin) return false;
+      return !target.pathname.replace(/^\/+/, '').startsWith(OperatorTokenInterceptor.TOKEN_PATH);
+    } catch (e) {
+      return false;
+    }
+  }
+  isOperatorTokenError(err) {
+    if (!(err instanceof _angular_common_http__WEBPACK_IMPORTED_MODULE_1__.HttpErrorResponse) || err.status !== 401) return false;
+    let body = err.error;
+    if (typeof body === 'string') {
+      try {
+        body = JSON.parse(body);
+      } catch (e) {
+        return false;
+      }
+    }
+    return !!body && (body.error === 'token_missing' || body.error === 'invalid_token');
+  }
+  /** First label of the API host, same as TS request.host.split(".").first. */
+  subdomainOf(baseUrl) {
+    try {
+      return new URL(baseUrl).hostname.split('.')[0];
+    } catch (e) {
+      return '';
+    }
+  }
+  baseUrl() {
+    return this.appData && this.appData.baseUrl && this.appData.baseUrl() || '';
+  }
+  clientPlatform() {
+    if (this.appData && this.appData.isIOS) return 'ios';
+    if (this.appData && this.appData.isANDROID) return 'android';
+    return 'mweb';
+  }
+  hasWebCrypto() {
+    return typeof crypto !== 'undefined' && !!crypto.subtle && typeof TextEncoder !== 'undefined';
+  }
+}
+_OperatorTokenInterceptor = OperatorTokenInterceptor;
+_OperatorTokenInterceptor.TOKEN_PATH = 'api/operator_access_token';
+_OperatorTokenInterceptor.STORAGE_KEY = 'operatorAccessToken';
+_OperatorTokenInterceptor.REUSE_MS = 10 * 60 * 1000;
+_OperatorTokenInterceptor.FETCH_TIMEOUT_MS = 10000;
+_OperatorTokenInterceptor.BINDING_CONSTANT = '71588';
+_OperatorTokenInterceptor.ɵfac = function OperatorTokenInterceptor_Factory(__ngFactoryType__) {
+  return new (__ngFactoryType__ || _OperatorTokenInterceptor)(_angular_core__WEBPACK_IMPORTED_MODULE_10__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_1__.HttpBackend), _angular_core__WEBPACK_IMPORTED_MODULE_10__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_11__.AppData));
+};
+_OperatorTokenInterceptor.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_10__["ɵɵdefineInjectable"]({
+  token: _OperatorTokenInterceptor,
+  factory: _OperatorTokenInterceptor.ɵfac
 });
 
 /***/ },
@@ -18645,16 +18633,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _capacitor_toast__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @capacitor/toast */ 89489);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! rxjs/operators */ 99437);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! rxjs/operators */ 96354);
-/* harmony import */ var _awesome_cordova_plugins_clevertap__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @awesome-cordova-plugins/clevertap */ 41068);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/core */ 17705);
-/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/common/http */ 58989);
-/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @ionic/angular */ 74474);
-/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! @ionic/angular */ 70600);
-/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./appdata */ 40172);
-/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./common-storage */ 96970);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/core */ 17705);
+/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/common/http */ 58989);
+/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @ionic/angular */ 74474);
+/* harmony import */ var _ionic_angular__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! @ionic/angular */ 70600);
+/* harmony import */ var _appdata__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./appdata */ 40172);
+/* harmony import */ var _common_storage__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./common-storage */ 96970);
 
 var _UtilProvider;
-
 
 
 
@@ -18941,16 +18927,8 @@ class UtilProvider {
     }
   }
   showConsoleLog(identifier, logs) {}
-  cleverTapEvent(eventName, data, isUserLogin = false, is_profile_update = false) {
-    if (is_profile_update) {
-      _awesome_cordova_plugins_clevertap__WEBPACK_IMPORTED_MODULE_5__.CleverTap.profileSet(data);
-    } else if (isUserLogin) {
-      _awesome_cordova_plugins_clevertap__WEBPACK_IMPORTED_MODULE_5__.CleverTap.onUserLogin(data);
-    } else {
-      _awesome_cordova_plugins_clevertap__WEBPACK_IMPORTED_MODULE_5__.CleverTap.recordEventWithNameAndProps(eventName, data);
-    }
-    _awesome_cordova_plugins_clevertap__WEBPACK_IMPORTED_MODULE_5__.CleverTap.setDebugLevel(3);
-  }
+  // CleverTap SDK removed. Kept as a no-op so existing call sites compile unchanged.
+  cleverTapEvent(eventName, data, isUserLogin = false, is_profile_update = false) {}
   generateSid() {
     const now = new Date();
     const pad = (n, length) => {
@@ -18969,9 +18947,9 @@ class UtilProvider {
 }
 _UtilProvider = UtilProvider;
 _UtilProvider.ɵfac = function UtilProvider_Factory(__ngFactoryType__) {
-  return new (__ngFactoryType__ || _UtilProvider)(_angular_core__WEBPACK_IMPORTED_MODULE_6__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_7__.HttpClient), _angular_core__WEBPACK_IMPORTED_MODULE_6__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_8__.AlertController), _angular_core__WEBPACK_IMPORTED_MODULE_6__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_9__.Platform), _angular_core__WEBPACK_IMPORTED_MODULE_6__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_10__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_6__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_11__.CommonStorage), _angular_core__WEBPACK_IMPORTED_MODULE_6__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_8__.ToastController));
+  return new (__ngFactoryType__ || _UtilProvider)(_angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_6__.HttpClient), _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_7__.AlertController), _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_8__.Platform), _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵinject"](_appdata__WEBPACK_IMPORTED_MODULE_9__.AppData), _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵinject"](_common_storage__WEBPACK_IMPORTED_MODULE_10__.CommonStorage), _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵinject"](_ionic_angular__WEBPACK_IMPORTED_MODULE_7__.ToastController));
 };
-_UtilProvider.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_6__["ɵɵdefineInjectable"]({
+_UtilProvider.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵdefineInjectable"]({
   token: _UtilProvider,
   factory: _UtilProvider.ɵfac
 });
@@ -38322,6 +38300,86 @@ function isSubscriber(value) {
 
 /***/ },
 
+/***/ 92771
+/*!**************************************************************!*\
+  !*** ./node_modules/rxjs/dist/esm/internal/ReplaySubject.js ***!
+  \**************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   ReplaySubject: () => (/* binding */ ReplaySubject)
+/* harmony export */ });
+/* harmony import */ var _Subject__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./Subject */ 18530);
+/* harmony import */ var _scheduler_dateTimestampProvider__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./scheduler/dateTimestampProvider */ 86129);
+
+
+class ReplaySubject extends _Subject__WEBPACK_IMPORTED_MODULE_0__.Subject {
+  constructor(_bufferSize = Infinity, _windowTime = Infinity, _timestampProvider = _scheduler_dateTimestampProvider__WEBPACK_IMPORTED_MODULE_1__.dateTimestampProvider) {
+    super();
+    this._bufferSize = _bufferSize;
+    this._windowTime = _windowTime;
+    this._timestampProvider = _timestampProvider;
+    this._buffer = [];
+    this._infiniteTimeWindow = true;
+    this._infiniteTimeWindow = _windowTime === Infinity;
+    this._bufferSize = Math.max(1, _bufferSize);
+    this._windowTime = Math.max(1, _windowTime);
+  }
+  next(value) {
+    const {
+      isStopped,
+      _buffer,
+      _infiniteTimeWindow,
+      _timestampProvider,
+      _windowTime
+    } = this;
+    if (!isStopped) {
+      _buffer.push(value);
+      !_infiniteTimeWindow && _buffer.push(_timestampProvider.now() + _windowTime);
+    }
+    this._trimBuffer();
+    super.next(value);
+  }
+  _subscribe(subscriber) {
+    this._throwIfClosed();
+    this._trimBuffer();
+    const subscription = this._innerSubscribe(subscriber);
+    const {
+      _infiniteTimeWindow,
+      _buffer
+    } = this;
+    const copy = _buffer.slice();
+    for (let i = 0; i < copy.length && !subscriber.closed; i += _infiniteTimeWindow ? 1 : 2) {
+      subscriber.next(copy[i]);
+    }
+    this._checkFinalizedStatuses(subscriber);
+    return subscription;
+  }
+  _trimBuffer() {
+    const {
+      _bufferSize,
+      _timestampProvider,
+      _buffer,
+      _infiniteTimeWindow
+    } = this;
+    const adjustedBufferSize = (_infiniteTimeWindow ? 1 : 2) * _bufferSize;
+    _bufferSize < Infinity && adjustedBufferSize < _buffer.length && _buffer.splice(0, _buffer.length - adjustedBufferSize);
+    if (!_infiniteTimeWindow) {
+      const now = _timestampProvider.now();
+      let last = 0;
+      for (let i = 1; i < _buffer.length && _buffer[i] <= now; i += 2) {
+        last = i;
+      }
+      last && _buffer.splice(0, last + 1);
+    }
+  }
+}
+//# sourceMappingURL=ReplaySubject.js.map
+
+/***/ },
+
 /***/ 78399
 /*!**********************************************************!*\
   !*** ./node_modules/rxjs/dist/esm/internal/Scheduler.js ***!
@@ -40059,6 +40117,146 @@ function scanInternals(accumulator, seed, hasSeed, emitOnNext, emitBeforeComplet
   };
 }
 //# sourceMappingURL=scanInternals.js.map
+
+/***/ },
+
+/***/ 97647
+/*!****************************************************************!*\
+  !*** ./node_modules/rxjs/dist/esm/internal/operators/share.js ***!
+  \****************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   share: () => (/* binding */ share)
+/* harmony export */ });
+/* harmony import */ var _observable_innerFrom__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../observable/innerFrom */ 58750);
+/* harmony import */ var _Subject__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../Subject */ 18530);
+/* harmony import */ var _Subscriber__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../Subscriber */ 62998);
+/* harmony import */ var _util_lift__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ../util/lift */ 39974);
+
+
+
+
+function share(options = {}) {
+  const {
+    connector = () => new _Subject__WEBPACK_IMPORTED_MODULE_1__.Subject(),
+    resetOnError = true,
+    resetOnComplete = true,
+    resetOnRefCountZero = true
+  } = options;
+  return wrapperSource => {
+    let connection;
+    let resetConnection;
+    let subject;
+    let refCount = 0;
+    let hasCompleted = false;
+    let hasErrored = false;
+    const cancelReset = () => {
+      resetConnection === null || resetConnection === void 0 ? void 0 : resetConnection.unsubscribe();
+      resetConnection = undefined;
+    };
+    const reset = () => {
+      cancelReset();
+      connection = subject = undefined;
+      hasCompleted = hasErrored = false;
+    };
+    const resetAndUnsubscribe = () => {
+      const conn = connection;
+      reset();
+      conn === null || conn === void 0 ? void 0 : conn.unsubscribe();
+    };
+    return (0,_util_lift__WEBPACK_IMPORTED_MODULE_3__.operate)((source, subscriber) => {
+      refCount++;
+      if (!hasErrored && !hasCompleted) {
+        cancelReset();
+      }
+      const dest = subject = subject !== null && subject !== void 0 ? subject : connector();
+      subscriber.add(() => {
+        refCount--;
+        if (refCount === 0 && !hasErrored && !hasCompleted) {
+          resetConnection = handleReset(resetAndUnsubscribe, resetOnRefCountZero);
+        }
+      });
+      dest.subscribe(subscriber);
+      if (!connection && refCount > 0) {
+        connection = new _Subscriber__WEBPACK_IMPORTED_MODULE_2__.SafeSubscriber({
+          next: value => dest.next(value),
+          error: err => {
+            hasErrored = true;
+            cancelReset();
+            resetConnection = handleReset(reset, resetOnError, err);
+            dest.error(err);
+          },
+          complete: () => {
+            hasCompleted = true;
+            cancelReset();
+            resetConnection = handleReset(reset, resetOnComplete);
+            dest.complete();
+          }
+        });
+        (0,_observable_innerFrom__WEBPACK_IMPORTED_MODULE_0__.innerFrom)(source).subscribe(connection);
+      }
+    })(wrapperSource);
+  };
+}
+function handleReset(reset, on, ...args) {
+  if (on === true) {
+    reset();
+    return;
+  }
+  if (on === false) {
+    return;
+  }
+  const onSubscriber = new _Subscriber__WEBPACK_IMPORTED_MODULE_2__.SafeSubscriber({
+    next: () => {
+      onSubscriber.unsubscribe();
+      reset();
+    }
+  });
+  return (0,_observable_innerFrom__WEBPACK_IMPORTED_MODULE_0__.innerFrom)(on(...args)).subscribe(onSubscriber);
+}
+//# sourceMappingURL=share.js.map
+
+/***/ },
+
+/***/ 44668
+/*!**********************************************************************!*\
+  !*** ./node_modules/rxjs/dist/esm/internal/operators/shareReplay.js ***!
+  \**********************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   shareReplay: () => (/* binding */ shareReplay)
+/* harmony export */ });
+/* harmony import */ var _ReplaySubject__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../ReplaySubject */ 92771);
+/* harmony import */ var _share__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./share */ 97647);
+
+
+function shareReplay(configOrBufferSize, windowTime, scheduler) {
+  let bufferSize;
+  let refCount = false;
+  if (configOrBufferSize && typeof configOrBufferSize === 'object') {
+    ({
+      bufferSize = Infinity,
+      windowTime = Infinity,
+      refCount = false,
+      scheduler
+    } = configOrBufferSize);
+  } else {
+    bufferSize = configOrBufferSize !== null && configOrBufferSize !== void 0 ? configOrBufferSize : Infinity;
+  }
+  return (0,_share__WEBPACK_IMPORTED_MODULE_1__.share)({
+    connector: () => new _ReplaySubject__WEBPACK_IMPORTED_MODULE_0__.ReplaySubject(bufferSize, windowTime, scheduler),
+    resetOnError: true,
+    resetOnComplete: false,
+    resetOnRefCountZero: refCount
+  });
+}
+//# sourceMappingURL=shareReplay.js.map
 
 /***/ },
 

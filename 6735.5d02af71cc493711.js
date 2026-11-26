@@ -7777,7 +7777,7 @@ class BookingDetailsPage {
     window.open(url, "_system", "location=yes,enableViewportScale=yes,hidden=no");
     /*window.PreviewAnyFile.previewPath(
            error => console.error("open failed", error)
-      ,url
+           ,url
     );*/
     // const target = '_system'; // Opens in the system browser
     // const options = 'location=yes';
@@ -7788,9 +7788,16 @@ class BookingDetailsPage {
   }
   ticketInvoice() {
     if (this.ticketDetails.sharing_pdf_link != '') {
-      var _this$ticketDetails$s3;
+      var _this$ticketDetails, _this$ticketDetails2;
       // let newText = this.ticketDetails.sharing_pdf_link.replace('.jpsb-qa1.', '.');
-      let newText = (_this$ticketDetails$s3 = this.ticketDetails.sharing_pdf_link_ios) !== null && _this$ticketDetails$s3 !== void 0 ? _this$ticketDetails$s3 : this.ticketDetails.sharing_pdf_link;
+      let newText = '';
+      if ((_this$ticketDetails = this.ticketDetails) !== null && _this$ticketDetails !== void 0 && _this$ticketDetails.sharing_pdf_link_ios && ((_this$ticketDetails2 = this.ticketDetails) === null || _this$ticketDetails2 === void 0 ? void 0 : _this$ticketDetails2.sharing_pdf_link_ios) != '') {
+        var _this$ticketDetails3;
+        newText = (_this$ticketDetails3 = this.ticketDetails) === null || _this$ticketDetails3 === void 0 ? void 0 : _this$ticketDetails3.sharing_pdf_link_ios;
+      } else {
+        var _this$ticketDetails4;
+        newText = (_this$ticketDetails4 = this.ticketDetails) === null || _this$ticketDetails4 === void 0 ? void 0 : _this$ticketDetails4.sharing_pdf_link;
+      }
       if (this.appData.isIOS) {
         this.downloadinIOS(newText);
       } else {
@@ -7853,10 +7860,10 @@ class BookingDetailsPage {
     }
   }
   taxInvoiceOnWards() {
-    var _this$ticketDetails, _this$ticketDetails2, _this$ticketDetails3, _this$ticketDetails4, _this$ticketDetails5, _this$ticketDetails6;
-    let travelDate = (_this$ticketDetails = this.ticketDetails) !== null && _this$ticketDetails !== void 0 && (_this$ticketDetails = _this$ticketDetails.onward) !== null && _this$ticketDetails !== void 0 && _this$ticketDetails.travel_date ? (_this$ticketDetails2 = this.ticketDetails) === null || _this$ticketDetails2 === void 0 || (_this$ticketDetails2 = _this$ticketDetails2.onward) === null || _this$ticketDetails2 === void 0 ? void 0 : _this$ticketDetails2.travel_date : (_this$ticketDetails3 = this.ticketDetails) === null || _this$ticketDetails3 === void 0 || (_this$ticketDetails3 = _this$ticketDetails3.onward) === null || _this$ticketDetails3 === void 0 ? void 0 : _this$ticketDetails3.travel_date;
-    let pnr = ((_this$ticketDetails4 = this.ticketDetails) === null || _this$ticketDetails4 === void 0 || (_this$ticketDetails4 = _this$ticketDetails4.onward) === null || _this$ticketDetails4 === void 0 ? void 0 : _this$ticketDetails4.ticket_number) || this.bookingDetails.pnr_number || this.bookingDetails.ticket_number || this.bookingDetails.pnrNumber;
-    let mobile = ((_this$ticketDetails5 = this.ticketDetails) === null || _this$ticketDetails5 === void 0 || (_this$ticketDetails5 = _this$ticketDetails5.onward) === null || _this$ticketDetails5 === void 0 || (_this$ticketDetails5 = _this$ticketDetails5.passenger_details[0]) === null || _this$ticketDetails5 === void 0 ? void 0 : _this$ticketDetails5.mobile) || ((_this$ticketDetails6 = this.ticketDetails) === null || _this$ticketDetails6 === void 0 ? void 0 : _this$ticketDetails6.passenger_details[0].cus_mobile);
+    var _this$ticketDetails5, _this$ticketDetails6, _this$ticketDetails7, _this$ticketDetails8, _this$ticketDetails9, _this$ticketDetails0;
+    let travelDate = (_this$ticketDetails5 = this.ticketDetails) !== null && _this$ticketDetails5 !== void 0 && (_this$ticketDetails5 = _this$ticketDetails5.onward) !== null && _this$ticketDetails5 !== void 0 && _this$ticketDetails5.travel_date ? (_this$ticketDetails6 = this.ticketDetails) === null || _this$ticketDetails6 === void 0 || (_this$ticketDetails6 = _this$ticketDetails6.onward) === null || _this$ticketDetails6 === void 0 ? void 0 : _this$ticketDetails6.travel_date : (_this$ticketDetails7 = this.ticketDetails) === null || _this$ticketDetails7 === void 0 || (_this$ticketDetails7 = _this$ticketDetails7.onward) === null || _this$ticketDetails7 === void 0 ? void 0 : _this$ticketDetails7.travel_date;
+    let pnr = ((_this$ticketDetails8 = this.ticketDetails) === null || _this$ticketDetails8 === void 0 || (_this$ticketDetails8 = _this$ticketDetails8.onward) === null || _this$ticketDetails8 === void 0 ? void 0 : _this$ticketDetails8.ticket_number) || this.bookingDetails.pnr_number || this.bookingDetails.ticket_number || this.bookingDetails.pnrNumber;
+    let mobile = ((_this$ticketDetails9 = this.ticketDetails) === null || _this$ticketDetails9 === void 0 || (_this$ticketDetails9 = _this$ticketDetails9.onward) === null || _this$ticketDetails9 === void 0 || (_this$ticketDetails9 = _this$ticketDetails9.passenger_details[0]) === null || _this$ticketDetails9 === void 0 ? void 0 : _this$ticketDetails9.mobile) || ((_this$ticketDetails0 = this.ticketDetails) === null || _this$ticketDetails0 === void 0 ? void 0 : _this$ticketDetails0.passenger_details[0].cus_mobile);
     var path = 'ticket_number=' + pnr + '&journey_date=' + travelDate + '&email_or_phone_number=' + mobile;
     this.apiFactory.downloadTaxInvoice(path).subscribe(res => {
       if (res.status && res.status == 200) {

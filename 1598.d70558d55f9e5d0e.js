@@ -270,7 +270,7 @@ function AddMoneyWalletPage_ng_container_0_ion_content_10_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtextInterpolate1"]("", ctx_r1.currencySym, " 1000");
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", ctx_r1.pgLength > "1" && !ctx_r1.metaData.isPaytmIframeEnabled);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", ctx_r1.pgLength > "1" && !ctx_r1.metaData.isPhonePeV2PayBitlaEnabled && !ctx_r1.metaData.isPaytmIframeEnabled);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", !ctx_r1.paymentStart);
   }
@@ -494,7 +494,7 @@ function AddMoneyWalletPage_ng_container_1_ion_content_8_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtwoWayProperty"]("ngModel", ctx_r1.amount);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", ctx_r1.pgLength > "0" && !ctx_r1.metaData.isPaytmIframeEnabled);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", ctx_r1.pgLength > "0" && !ctx_r1.metaData.isPhonePeV2PayBitlaEnabled && !ctx_r1.metaData.isPaytmIframeEnabled);
   }
 }
 function AddMoneyWalletPage_ng_container_1_div_9_Template(rf, ctx) {
@@ -910,7 +910,7 @@ function AddMoneyWalletPage_ng_container_3_ion_content_8_Template(rf, ctx) {
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵtwoWayProperty"]("ngModel", ctx_r1.amount);
     _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", !ctx_r1.metaData.isPaytmIframeEnabled);
+    _angular_core__WEBPACK_IMPORTED_MODULE_5__["ɵɵproperty"]("ngIf", !ctx_r1.metaData.isPaytmIframeEnabled && !ctx_r1.metaData.isPhonePeV2PayBitlaEnabled);
   }
 }
 function AddMoneyWalletPage_ng_container_3_div_9_Template(rf, ctx) {
@@ -1397,6 +1397,48 @@ class AddMoneyWalletPage {
               };
               WLCheckout.open(options, paymentCallback, errorCallback);
             }
+          } else if (_this2.paymentType == '32-22-PHONEPE_V2') {
+            const payFlowUrl = res === null || res === void 0 ? void 0 : res.pay_flow;
+            if (payFlowUrl) {
+              let browser;
+              let paymentCompleted = false;
+              if (_this2.appData.isWEBAPP) {
+                browser = _this2.iab.create(payFlowUrl, '_self', {
+                  location: 'no',
+                  toolbar: 'no'
+                });
+              } else {
+                browser = _this2.iab.create(payFlowUrl, '_blank', {
+                  location: 'no',
+                  toolbar: 'no',
+                  phonepepopup: 'yes'
+                });
+              }
+              browser.on('loadstart').subscribe(event => {
+                const currentUrl = event.url;
+                if (currentUrl.indexOf('add-money-wallet-confirm') > -1) {
+                  paymentCompleted = true;
+                  _this2.viewTicket = true;
+                  _this2.paymentFailed = false;
+                  _this2.firebaseAnalyticsService.logCustomEvent('payment_success', {
+                    page: 'Add Money Wallet'
+                  });
+                  browser.close();
+                  _this2.modalCtrl.dismiss('success');
+                } else if (currentUrl.indexOf('add-money-wallet-cancel') > -1 || currentUrl.indexOf('failed') > -1) {
+                  paymentCompleted = true;
+                  _this2.viewTicket = false;
+                  _this2.paymentFailed = true;
+                  browser.close();
+                  _this2.modalCtrl.dismiss();
+                }
+              });
+              browser.on('exit').subscribe(() => {
+                if (!paymentCompleted) {
+                  _this2.modalCtrl.dismiss();
+                }
+              });
+            }
           } else if (_this2.paymentType == '60' && res.is_phonepe_v2_payment) {
             if (!_this2.appData.isWEBAPP && (_this2.appData.isANDROID || _this2.appData.isIOS)) {
               const payload = {
@@ -1437,6 +1479,12 @@ class AddMoneyWalletPage {
               });
             } else if (_this2.appData.isWEBAPP) {
               if (res.payment_link) _this2.openInNewTab(res.payment_link);else _this2.util.showToast("Payment link not found");
+            }
+          } else if (_this2.paymentType == '63') {
+            if (res.is_cc_avenue_icici_direct_payment && res.payment_url) {
+              _this2.goToCCavenuePayment(res);
+            } else {
+              _this2.util.showToast(res.message);
             }
           } else if (res.payment_url && _this2.paymentType != "26" && _this2.paymentType != "37") {
             // this.commonService.gTrack("addwalletsuccess")
@@ -2083,6 +2131,75 @@ class AddMoneyWalletPage {
       this.timerInterval = null;
     }
     this.timer = 0;
+  }
+  goToCCavenuePayment(data) {
+    console.log("CC Avenue Payment Data: ", data);
+    if (this.appData.isIOS || this.appData.isANDROID) {
+      this.startIospayment(data);
+    } else if (this.appData.isWEBAPP) {
+      this.startWebPayment(data);
+    }
+  }
+  startIospayment(data) {
+    const htmlContent = `
+    <html>
+      <body onload="document.forms[0].submit();">
+        <form method="POST" action="${data.payment_url}">
+          <input type="hidden" name="encRequest" value="${data.encRequest}" />
+          <input type="hidden" name="access_code" value="${data.access_code}" />
+        </form>
+      </body>
+    </html>
+    `;
+    const browser = this.iab.create('data:text/html;base64,' + btoa(htmlContent), '_blank', {
+      location: 'no',
+      clearcache: 'yes',
+      clearsessioncache: 'yes'
+    });
+    console.log("Browser opened for CC Avenue Payment");
+    browser.on('loadstart').subscribe(event => {
+      const url = event.url;
+      if (url.includes('add-money-wallet-confirm')) {
+        browser.close();
+        this.firebaseAnalyticsService.logCustomEvent('payment_success', {
+          page: 'Add Money Wallet'
+        });
+        this.modalCtrl.dismiss('success');
+      } else if (url.includes('add-money-wallet-cancel') || url.includes('sessionTimeOut')) {
+        browser.close();
+        this.paymentFailed = true;
+        this.viewTicket = false;
+      }
+    });
+    browser.on('loadstop').subscribe(event => {
+      console.log('Page loaded: ', event.url);
+    });
+    browser.on('exit').subscribe(() => {
+      console.log('Browser closed');
+    });
+  }
+  startWebPayment(data) {
+    this.submitViaPopup(data.payment_url, data.encRequest, data.access_code);
+  }
+  submitViaPopup(url, encRequest, accessCode) {
+    const formHtml = `
+      <html>
+        <body onload="document.forms[0].submit()">
+          <form method="POST" action="${url}">
+            <input type="hidden" name="encRequest" value="${encRequest}" />
+            <input type="hidden" name="access_code" value="${accessCode}" />
+          </form>
+        </body>
+      </html>
+    `;
+    const blob = new Blob([formHtml], {
+      type: 'text/html'
+    });
+    const blobUrl = URL.createObjectURL(blob);
+    const newWindow = window.open(blobUrl);
+    if (!newWindow) {
+      alert('Popup blocked. Please allow popups for this site.');
+    }
   }
 }
 _AddMoneyWalletPage = AddMoneyWalletPage;
